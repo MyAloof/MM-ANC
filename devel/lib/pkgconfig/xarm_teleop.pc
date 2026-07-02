@@ -1,0 +1,8 @@
+prefix=/mnt/d/linux_program/catkin_ws/devel
+
+Name: xarm_teleop
+Description: Description of xarm_teleop
+Version: 1.0.0
+Cflags: -I/mnt/d/linux_program/catkin_ws/src/xarm_teleop/include
+Libs: -L${prefix}/lib 
+Requires: roscpp std_msgs sensor_msgs

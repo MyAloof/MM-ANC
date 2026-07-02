@@ -1,0 +1,8 @@
+prefix=/mnt/d/linux_program/catkin_ws/devel
+
+Name: auto_demo
+Description: Description of auto_demo
+Version: 0.0.1
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

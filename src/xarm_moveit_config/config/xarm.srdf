@@ -1,0 +1,116 @@
+<?xml version="1.0" ?>
+<robot name="xarm">
+    <group name="gripper">
+        <joint name="gripper_1_joint" />
+        <joint name="gripper_2_joint" />
+    </group>
+    <group name="xarm">
+        <joint name="arm_1_joint" />
+        <joint name="arm_2_joint" />
+        <joint name="arm_3_joint" />
+        <joint name="arm_4_joint" />
+        <joint name="arm_5_joint" />
+        <joint name="arm_6_joint" />
+    </group>
+    <group_state name="Open_gripper" group="gripper">
+        <joint name="gripper_1_joint" value="0.68" />
+        <joint name="gripper_2_joint" value="0.68" />
+    </group_state>
+    <group_state name="Close_gripper" group="gripper">
+        <joint name="gripper_1_joint" value="0" />
+        <joint name="gripper_2_joint" value="0" />
+    </group_state>
+    <group_state name="Home" group="xarm">
+        <joint name="arm_1_joint" value="0" />
+        <joint name="arm_2_joint" value="0" />
+        <joint name="arm_3_joint" value="0" />
+        <joint name="arm_4_joint" value="0" />
+        <joint name="arm_5_joint" value="0" />
+        <joint name="arm_6_joint" value="0" />
+    </group_state>
+    <group_state name="Down" group="xarm">
+        <joint name="arm_1_joint" value="0" />
+        <joint name="arm_2_joint" value="-1" />
+        <joint name="arm_3_joint" value="0" />
+        <joint name="arm_4_joint" value="-1.5" />
+        <joint name="arm_5_joint" value="0" />
+        <joint name="arm_6_joint" value="-0.55" />
+    </group_state>
+    <group_state name="Handeye_Calibration" group="xarm">
+        <joint name="arm_1_joint" value="-0.3" />
+        <joint name="arm_2_joint" value="-1" />
+        <joint name="arm_3_joint" value="0" />
+        <joint name="arm_4_joint" value="-1.4" />
+        <joint name="arm_5_joint" value="0" />
+        <joint name="arm_6_joint" value="0.5003" />
+    </group_state>
+
+    <end_effector name="hand" parent_link="arm_6_link" group="gripper" parent_group="xarm"/>
+    
+    <virtual_joint name="virtual_joint" type="fixed" parent_frame="map" child_link="dummy_link" />
+
+    <disable_collisions link1="arm_1_link" link2="arm_2_link" reason="Adjacent" />
+    <disable_collisions link1="arm_1_link" link2="arm_3_link" reason="Never" />
+    <disable_collisions link1="arm_1_link" link2="arm_4_link" reason="Never" />
+    <disable_collisions link1="arm_1_link" link2="arm_5_link" reason="Never" />
+    <disable_collisions link1="arm_1_link" link2="arm_6_link" reason="Never" />
+    <disable_collisions link1="arm_1_link" link2="base_link" reason="Adjacent" />
+    <disable_collisions link1="arm_1_link" link2="gripper_1_link" reason="Never" />
+    <disable_collisions link1="arm_1_link" link2="gripper_2_link" reason="Never" />
+    <disable_collisions link1="arm_2_link" link2="arm_3_link" reason="Adjacent" />
+    <disable_collisions link1="arm_2_link" link2="arm_4_link" reason="Never" />
+    <disable_collisions link1="arm_2_link" link2="arm_5_link" reason="Never" />
+    <disable_collisions link1="arm_2_link" link2="arm_6_link" reason="Never" />
+    <disable_collisions link1="arm_2_link" link2="gripper_1_link" reason="Never" />
+    <disable_collisions link1="arm_2_link" link2="gripper_2_link" reason="Never" />
+    <disable_collisions link1="arm_3_link" link2="arm_4_link" reason="Adjacent" />
+    <disable_collisions link1="arm_3_link" link2="arm_5_link" reason="Never" />
+    <disable_collisions link1="arm_3_link" link2="arm_6_link" reason="Never" />
+    <disable_collisions link1="arm_3_link" link2="gripper_1_link" reason="Never" />
+    <disable_collisions link1="arm_3_link" link2="gripper_2_link" reason="Never" />
+    <disable_collisions link1="arm_4_link" link2="arm_5_link" reason="Adjacent" />
+    <disable_collisions link1="arm_4_link" link2="arm_6_link" reason="Never" />
+    <disable_collisions link1="arm_4_link" link2="base_link" reason="Never" />
+    <disable_collisions link1="arm_4_link" link2="gripper_1_link" reason="Never" />
+    <disable_collisions link1="arm_4_link" link2="gripper_2_link" reason="Never" />
+    <disable_collisions link1="arm_5_link" link2="arm_6_link" reason="Adjacent" />
+    <disable_collisions link1="arm_5_link" link2="gripper_1_link" reason="Never" />
+    <disable_collisions link1="arm_5_link" link2="gripper_2_link" reason="Never" />
+    <disable_collisions link1="arm_6_link" link2="gripper_1_link" reason="Adjacent" />
+    <disable_collisions link1="arm_6_link" link2="gripper_2_link" reason="Adjacent" />
+    <disable_collisions link1="gripper_1_link" link2="gripper_2_link" reason="Never" />
+
+    <disable_collisions link1="camera_link" link2="arm_5_link" reason="Never" />
+    <disable_collisions link1="camera_link" link2="arm_6_link" reason="Adjacent" />
+    <disable_collisions link1="camera_link" link2="gripper_1_link" reason="Never" />
+    <disable_collisions link1="camera_link" link2="gripper_2_link" reason="Never" />
+
+    <disable_collisions link1="chassis_link" link2="dummy_link" reason="Adjacent" />
+    <disable_collisions link1="chassis_link" link2="base_link" reason="Adjacent" />
+    <disable_collisions link1="chassis_link" link2="arm_1_link" reason="Never" />
+    <disable_collisions link1="chassis_link" link2="arm_2_link" reason="Never" />
+    <disable_collisions link1="chassis_link" link2="arm_3_link" reason="Never" />
+    
+    <disable_collisions link1="lidar_link" link2="chassis_link" reason="Adjacent" />
+    <disable_collisions link1="lidar_link" link2="base_link" reason="Never" />
+    <disable_collisions link1="lidar_link" link2="arm_1_link" reason="Never" />
+    <disable_collisions link1="lidar_link" link2="arm_2_link" reason="Never" />
+
+    <disable_collisions link1="fl_steer_link" link2="chassis_link" reason="Adjacent" />
+    <disable_collisions link1="fr_steer_link" link2="chassis_link" reason="Adjacent" />
+    <disable_collisions link1="rl_steer_link" link2="chassis_link" reason="Adjacent" />
+    <disable_collisions link1="rr_steer_link" link2="chassis_link" reason="Adjacent" />
+    <disable_collisions link1="wheel_fl" link2="fl_steer_link" reason="Adjacent" />
+    <disable_collisions link1="wheel_fr" link2="fr_steer_link" reason="Adjacent" />
+    <disable_collisions link1="wheel_rl" link2="rl_steer_link" reason="Adjacent" />
+    <disable_collisions link1="wheel_rr" link2="rr_steer_link" reason="Adjacent" />
+    
+    <disable_collisions link1="wheel_fl" link2="chassis_link" reason="Never" />
+    <disable_collisions link1="wheel_fr" link2="chassis_link" reason="Never" />
+    <disable_collisions link1="wheel_rl" link2="chassis_link" reason="Never" />
+    <disable_collisions link1="wheel_rr" link2="chassis_link" reason="Never" />
+    <disable_collisions link1="wheel_fl" link2="base_link" reason="Never" />
+    <disable_collisions link1="wheel_fr" link2="base_link" reason="Never" />
+    <disable_collisions link1="wheel_rl" link2="base_link" reason="Never" />
+    <disable_collisions link1="wheel_rr" link2="base_link" reason="Never" />
+</robot>

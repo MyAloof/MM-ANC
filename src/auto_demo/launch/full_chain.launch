@@ -1,0 +1,27 @@
+<launch>
+  <param name="use_sim_time" value="true"/>
+
+  <include file="$(find auto_demo)/launch/grasp_sim.launch">
+    <arg name="world_name" value="$(find xarm_gazebo)/worlds/desk.world" />
+  </include>
+
+  <node pkg="xarm_pick_place" type="pick_place_demo" name="pick_place_demo" output="screen"/>
+
+  <include file="$(find auto_demo)/launch/nav_stack.launch"/>
+
+  <node pkg="auto_demo" type="yolov8_detector.py" name="yolov8_detector" output="screen"/>
+
+  <node pkg="auto_demo" type="full_chain_coordinator.py" name="full_chain_coordinator" output="screen">
+    <param name="nav_frame" value="odom"/>
+    <param name="target_x" value="0.8"/>
+    <param name="target_y" value="0.0"/>
+    
+    <param name="pick_frame" value="base_link"/>
+    <param name="pick_x" value="0.45"/>
+    <param name="pick_y" value="0.0"/>
+    <param name="pick_z" value="0.10"/>
+    <param name="do_place" value="false"/>
+  </node>
+
+  <rosparam file="$(find auto_demo)/config/integrated_params.yaml" command="load" />
+</launch>

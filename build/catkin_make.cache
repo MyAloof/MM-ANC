@@ -1,0 +1,2 @@
+aliyun:ar_track_alvar:aruco_ros:auto_demo:darknet_ros:easy_handeye:librealsense:map_1:nav_demo:ork:realsense-ros:usb_cam:vision_visp:world:xarm:xarm_code:xarm_description:xarm_driver:xarm_gazebo:xarm_moveit_config:xarm_pick_place:xarm_teleop:xarm_tutorials:yolo_detection
+-DCATKIN_DEVEL_PREFIX=/mnt/d/linux_program/catkin_ws/devel -DCMAKE_INSTALL_PREFIX=/mnt/d/linux_program/catkin_ws/install -G Unix Makefiles

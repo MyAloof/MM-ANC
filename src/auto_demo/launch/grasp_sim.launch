@@ -1,0 +1,15 @@
+<launch>
+  <!-- Gazebo world with xArm robot -->
+  <arg name="world_name" default="$(find xarm_gazebo)/worlds/auto_vrep_scene.world"/>
+  <include file="$(find xarm_gazebo)/launch/xarm_gazebo.launch">
+    <arg name="world_name" value="$(arg world_name)"/>
+  </include>
+
+  <!-- MoveIt for planning/control -->
+  <include file="$(find xarm_moveit_config)/launch/demo.launch"/>
+
+  <!-- Pick and place server (no external perception) -->
+  <node pkg="xarm_pick_place" type="server_pick_place" name="server_pick_place" output="screen"/>
+</launch>
+
+

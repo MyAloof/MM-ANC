@@ -1,0 +1,8 @@
+prefix=/mnt/d/linux_program/catkin_ws/devel
+
+Name: map_1
+Description: Description of map_1
+Version: 1.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

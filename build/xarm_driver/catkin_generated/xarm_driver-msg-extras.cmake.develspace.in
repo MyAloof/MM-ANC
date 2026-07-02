@@ -1,0 +1,2 @@
+set(xarm_driver_MESSAGE_FILES "/mnt/d/linux_program/catkin_ws/src/xarm_driver/msg/MotorStatus.msg;/mnt/d/linux_program/catkin_ws/src/xarm_driver/msg/SingleJointControl.msg;/mnt/d/linux_program/catkin_ws/src/xarm_driver/msg/JointLocation.msg")
+set(xarm_driver_SERVICE_FILES "/mnt/d/linux_program/catkin_ws/src/xarm_driver/srv/CommandPose.srv;/mnt/d/linux_program/catkin_ws/src/xarm_driver/srv/CommandJoint.srv;/mnt/d/linux_program/catkin_ws/src/xarm_driver/srv/CallVersion.srv")

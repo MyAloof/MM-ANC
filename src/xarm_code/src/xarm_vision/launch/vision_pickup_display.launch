@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<launch>
+    <!-- 1. start the robot -->
+    <include file="$(find xarm_driver)/launch/xarm_driver.launch" />
+    <include file="$(find xarm_moveit_config)/launch/xarm_moveit_planning_execution.launch" />
+
+    <!-- 2. start the Realsense415 -->
+    <include file="$(find realsense2_camera)/launch/rs_rgbd.launch" />
+
+    <!-- 3. publish TF between base_link and camera_link -->
+    <arg name="eye_on_hand" doc="eye-on-hand instead of eye-on-base" default="false"/>
+    <arg name="namespace_prefix" default="xarm_realsense_handeyecalibration" />
+    <arg if="$(arg eye_on_hand)" name="namespace" value="$(arg namespace_prefix)_eye_on_hand" />
+    <arg unless="$(arg eye_on_hand)" name="namespace" value="$(arg namespace_prefix)_eye_on_base" />
+
+    <!--it is possible to override the link names saved in the yaml file in case of name clashes, for example-->
+    <arg if="$(arg eye_on_hand)" name="robot_effector_frame" default="" />
+    <arg unless="$(arg eye_on_hand)" name="robot_base_frame" default="" />
+    <arg name="tracking_base_frame" default="" />
+    
+    <arg name="inverse" default="false" />
+    
+    <!--publish hand-eye calibration-->
+    <group ns="$(arg namespace)">
+        <param name="eye_on_hand" value="$(arg eye_on_hand)" />
+        <param unless="$(arg eye_on_hand)" name="robot_base_frame" value="$(arg robot_base_frame)" />
+        <param if="$(arg eye_on_hand)" name="robot_effector_frame" value="$(arg robot_effector_frame)" />
+        <param name="tracking_base_frame" value="$(arg tracking_base_frame)" />
+        <param name="inverse" value="$(arg inverse)" />
+        <node name="$(anon handeye_publisher)" pkg="xarm_vision" type="pub_camera_TF.py" output="screen"/>
+    </group>
+
+    <arg name="marker_size" default="4.5" />
+    <arg name="max_new_marker_error" default="0.08" />
+    <arg name="max_track_error" default="0.05" />
+
+    <arg name="cam_image_topic" default="/camera/depth_registered/points" />
+    <arg name="cam_info_topic" default="/camera/depth/camera_info" />
+    <arg name="output_frame" default="/base_link" />
+
+
+    <!-- 4. start the ar_track_alvar node -->
+    <node name="ar_track_alvar" pkg="ar_track_alvar" type="individualMarkers" respawn="false" output="screen">
+        <param name="marker_size"           type="double" value="$(arg marker_size)" />
+        <param name="max_new_marker_error"  type="double" value="$(arg max_new_marker_error)" />
+        <param name="max_track_error"       type="double" value="$(arg max_track_error)" />
+        <param name="output_frame"          type="string" value="$(arg output_frame)" />
+        <remap from="camera_image"  to="$(arg cam_image_topic)" />
+        <remap from="camera_info"   to="$(arg cam_info_topic)" />
+    </node>
+
+    <!-- 5. start the Rviz -->
+    <node name="rviz" pkg="rviz" type="rviz" args="-d $(find xarm_vision)/rviz/ar_tag_pick.rviz" />
+
+    <!-- 6. start the Cycle pickup node -->
+    <node name="ar_track_and_pick" pkg="xarm_vision" type="cycle_vision_pickup.py" output="screen"/>
+
+    <node name="rqt_reconfigure" pkg="rqt_reconfigure" type="rqt_reconfigure" output="screen"/>
+
+
+</launch>

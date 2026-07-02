@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /mnt/d/linux_program/catkin_ws/devel/setup.sh

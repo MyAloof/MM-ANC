@@ -1,0 +1,15 @@
+<launch>
+    <!-- 启动相机与物体识别节点-->
+    <include file="$(find realsense-ros)/launch/rs_camera.launch"/>
+    <include file="$(find darknet_ros)/launch/darknet_ros.launch"/>
+    <include file="$(find aruco_ros)/launch/aruco_marker_publisher.launch"/>
+
+    <!-- 导航模块-->
+    <include file="$(find navigation_demo)/scripts/start_navigation.launch"/>
+    <!-- 机械臂/MoveIt-->
+    <include file="$(find xarm_moveit_config)/launch/demo.launch"/>
+    <node pkg="xarm_pick_place" type="pick_place_demo" name="pick_place_demo" output="screen"/>
+
+    <!-- 统一参数文件加载-->
+    <rosparam file="$(find auto_demo)/config/integrated_params.yaml" command="load" />
+</launch>

@@ -1,0 +1,19 @@
+<package>
+    <name>xarm_code</name>
+    <version>1.0.0</version>
+    <description>
+        --------------------------------------------------------------------------
+        A group of ROS packages for robotic arm teachingg.
+        --------------------------------------------------------------------------
+    </description>
+    <author>Xiaoyun Wang</author>
+    <maintainer email="wangxiaoyun@iscas.ac.cn">Rocwang</maintainer>
+    <license>BSD</license>
+    <url>http://www.droid.ac.cn</url>
+    <buildtool_depend>catkin</buildtool_depend>
+    <run_depend>urdf_demo</run_depend>
+    <run_depend>myarm_description</run_depend>
+    <export>
+        <metapackage/>
+    </export>
+</package>

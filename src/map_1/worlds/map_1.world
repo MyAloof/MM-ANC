@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="map_1_world">
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <model name="map_1">
+      <static>true</static>
+      <link name="link">
+
+        <pose>0 -1.2 -0.08 0 0 0</pose>
+
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>file:///mnt/d/linux_program/catkin_ws/src/map_1/meshes/base_link.STL</uri>
+            </mesh>
+          </geometry>
+          <scale>80 80 80</scale>
+        </visual>
+
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>file:///mnt/d/linux_program/catkin_ws/src/map_1/meshes/base_link.STL</uri>
+            </mesh>
+          </geometry>
+          <scale>80 80 80</scale>
+        </collision>
+      </link>
+    </model>
+  <plugin name="collision_map_creator" filename="libcollision_map_creator.so" />
+  </world>
+</sdf>

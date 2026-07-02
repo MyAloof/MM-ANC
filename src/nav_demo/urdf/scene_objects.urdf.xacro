@@ -1,0 +1,125 @@
+<?xml version="1.0"?>
+<robot name="scene_objects" xmlns:xacro="http://wiki.ros.org/xacro">
+
+  <gazebo>
+    <static>true</static>
+  </gazebo>
+
+  <xacro:macro name="dummy_inertia">
+    <inertial>
+      <mass value="1.0"/>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <inertia ixx="0.01" ixy="0.0" ixz="0.0" iyy="0.01" iyz="0.0" izz="0.01"/>
+    </inertial>
+  </xacro:macro>
+
+  <material name="rviz_wood"><color rgba="0.8 0.6 0.4 1.0"/></material>
+  <material name="rviz_blue"><color rgba="0.0 0.5 1.0 1.0"/></material>
+  <material name="rviz_red"><color rgba="1.0 0.0 0.0 1.0"/></material>
+
+  <link name="objects_world_link"/>
+
+  <xacro:property name="table1_x" value="-5.22" /> 
+  <xacro:property name="table1_y" value="6.38" /> 
+  
+  <xacro:property name="table2_x" value="0.73" /> 
+  <xacro:property name="table2_y" value="3.05" /> 
+
+  <xacro:macro name="table" params="prefix x y">
+    <link name="${prefix}_center"><xacro:dummy_inertia/></link>
+    <joint name="${prefix}_center_joint" type="fixed">
+      <parent link="objects_world_link"/>
+      <child link="${prefix}_center"/>
+      <origin xyz="${x} ${y} 0" rpy="0 0 0"/>
+    </joint>
+
+    <link name="${prefix}_top">
+      <xacro:dummy_inertia/>
+      <visual>
+        <origin xyz="0 0 0.475" rpy="0 0 0"/>
+        <geometry><box size="0.6 0.6 0.05"/></geometry>
+        <material name="rviz_wood"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0.475" rpy="0 0 0"/>
+        <geometry><box size="0.6 0.6 0.05"/></geometry>
+      </collision>
+    </link>
+    <joint name="${prefix}_top_joint" type="fixed">
+      <parent link="${prefix}_center"/>
+      <child link="${prefix}_top"/>
+    </joint>
+
+    <xacro:macro name="leg" params="suffix dx dy">
+      <link name="${prefix}_leg_${suffix}">
+        <xacro:dummy_inertia/>
+        <visual>
+          <origin xyz="${dx} ${dy} 0.225" rpy="0 0 0"/>
+          <geometry><box size="0.05 0.05 0.45"/></geometry>
+          <material name="rviz_wood"/>
+        </visual>
+        <collision>
+          <origin xyz="${dx} ${dy} 0.225" rpy="0 0 0"/>
+          <geometry><box size="0.05 0.05 0.45"/></geometry>
+        </collision>
+      </link>
+      <joint name="${prefix}_leg_${suffix}_joint" type="fixed">
+        <parent link="${prefix}_center"/>
+        <child link="${prefix}_leg_${suffix}"/>
+      </joint>
+    </xacro:macro>
+
+    <xacro:leg suffix="1" dx="0.25" dy="0.25"/>
+    <xacro:leg suffix="2" dx="0.25" dy="-0.25"/>
+    <xacro:leg suffix="3" dx="-0.25" dy="0.25"/>
+    <xacro:leg suffix="4" dx="-0.25" dy="-0.25"/>
+
+    <gazebo reference="${prefix}_top"><material>Gazebo/Wood</material></gazebo>
+    <gazebo reference="${prefix}_leg_1"><material>Gazebo/Wood</material></gazebo>
+    <gazebo reference="${prefix}_leg_2"><material>Gazebo/Wood</material></gazebo>
+    <gazebo reference="${prefix}_leg_3"><material>Gazebo/Wood</material></gazebo>
+    <gazebo reference="${prefix}_leg_4"><material>Gazebo/Wood</material></gazebo>
+  </xacro:macro>
+
+  <xacro:table prefix="table1" x="${table1_x}" y="${table1_y}"/>
+  <xacro:table prefix="table2" x="${table2_x}" y="${table2_y}"/>
+
+  <link name="bottle_link">
+    <xacro:dummy_inertia/>
+    <visual>
+      <origin xyz="0 0 0.6" rpy="0 0 0"/> 
+      <geometry><cylinder radius="0.035" length="0.2"/></geometry>
+      <material name="rviz_blue"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.6" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.035" length="0.2"/></geometry>
+    </collision>
+  </link>
+  <joint name="bottle_joint" type="fixed">
+    <parent link="table1_center"/>
+    <child link="bottle_link"/>
+    <origin xyz="0 -0.15 0" rpy="0 0 0"/> 
+  </joint>
+  <gazebo reference="bottle_link"><material>Gazebo/Blue</material></gazebo>
+
+  <link name="apple_link">
+    <xacro:dummy_inertia/>
+    <visual>
+      <origin xyz="0 0 0.54" rpy="0 0 0"/> 
+      <geometry><sphere radius="0.04"/></geometry>
+      <material name="rviz_red"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.54" rpy="0 0 0"/>
+      <geometry><sphere radius="0.04"/></geometry>
+    </collision>
+  </link>
+  <joint name="apple_joint" type="fixed">
+    <parent link="table2_center"/>
+    <child link="apple_link"/>
+    <origin xyz="0 -0.15 0" rpy="0 0 0"/> 
+  </joint>
+  <gazebo reference="apple_link"><material>Gazebo/Red</material></gazebo>
+
+</robot>

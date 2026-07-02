@@ -1,0 +1,13 @@
+# config/global_planner_params.yaml
+GlobalPlanner:
+  # 核心设置
+  use_dijkstra: true          # false 使用 A* 算法 (更快), true 使用 Dijkstra (保证最优)
+  use_grid_path: false         # false 使用梯度下降生成平滑路径, true 沿栅格中心走
+  allow_unknown: true          # 允许路径穿过未知区域
+  default_tolerance: 0.5       # 目标点容差 (米)
+  
+  # 代价权重 (可根据需要调整)
+  lethal_cost: 253
+  neutral_cost: 50
+  cost_factor: 3.0
+  publish_potential: true      # 发布势场图 (用于调试 RViz)

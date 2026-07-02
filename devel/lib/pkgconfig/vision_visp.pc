@@ -1,0 +1,8 @@
+prefix=/mnt/d/linux_program/catkin_ws/devel
+
+Name: vision_visp
+Description: Description of vision_visp
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,15 @@
+<launch>
+  <!-- Gazebo empty world -->
+  <include file="$(find gazebo_ros)/launch/empty_world.launch"/>
+
+  <!-- Load arm-only URDF to parameter server -->
+  <param name="robot_description" command="$(find xacro)/xacro --inorder '$(find xarm_description)/urdf/arm.urdf.xacro'" />
+
+  <!-- Spawn arm into Gazebo -->
+  <node name="spawn_gazebo_model" pkg="gazebo_ros" type="spawn_model" args="-urdf -param robot_description -model xarm_arm_only -z 0" output="screen" />
+
+  <!-- MoveIt planning/control -->
+  <include file="$(find xarm_moveit_config)/launch/demo.launch"/>
+</launch>
+
+

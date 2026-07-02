@@ -1,0 +1,25 @@
+camera_frame: "camera_link"
+workspace_min: [-0.4, -0.3, 0.0]
+workspace_max: [0.4, 0.3, 0.75]
+object_detection_topic: "/darknet_ros/bounding_boxes"
+pick_place_grasp_height: 0.15
+grasp_planner: "moveit"
+navigation_goal_topic: "/move_base_simple/goal"
+aruco_frame_id: "aruco_marker_frame"
+
+# YOLOv8 detector params
+camera_topic: /arm_cam/image_raw
+confidence_threshold: 0.5
+nms_threshold: 0.45
+
+# NLP intents to goals mapping
+nlp_frame_id: base_link
+pick_place_target_frame: camera_link
+
+# MoveIt planner default
+planner_id: RRTConnectkConfigDefault
+
+# Grasp control
+approach_distance: 0.08
+retreat_distance: 0.10
+lift_distance: 0.15

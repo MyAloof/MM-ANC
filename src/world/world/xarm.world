@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="xarm_world">
+
+    <!-- 光源 -->
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- 地面 -->
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <!-- 地图模型 -->
+    <model name="xarm_world">
+      <static>true</static>
+      <link name="link">
+
+        <!-- 调整高度，避免穿透地面 -->
+        <pose>0 0 -0.08 0 0 0</pose>
+
+        <!-- 视觉 -->
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>file:///home/zly/catkin_ws/src//world/base_link.STL</uri>
+            </mesh>
+          </geometry>
+          <scale>80 80 80</scale>
+        </visual>
+
+        <!-- 碰撞 -->
+        <collision name="collision">
+          <geometry>
+            <mesh>
+              <uri>file:///home/zly/catkin_ws/src/world/meshes/base_link.STL</uri>
+            </mesh>
+          </geometry>
+          <scale>80 80 80</scale>
+        </collision>
+      </link>
+    </model>
+
+  </world>
+</sdf>

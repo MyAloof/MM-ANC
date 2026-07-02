@@ -1,0 +1,8 @@
+prefix=/mnt/d/linux_program/catkin_ws/install
+
+Name: xarm_code
+Description: Description of xarm_code
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

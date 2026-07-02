@@ -1,0 +1,24 @@
+<launch>
+  <!-- 自动生成Gazebo world并加载（请确保先运行gen_gazebo_world.py）-->
+  <arg name="world_name" default="$(find xarm_gazebo)/worlds/auto_vrep_scene.world"/>
+  <include file="$(find xarm_gazebo)/launch/xarm_gazebo.launch">
+    <arg name="world_name" value="$(arg world_name)"/>
+  </include>
+
+  <!-- MoveIt! 控制与规划 -->
+  <include file="$(find xarm_moveit_config)/launch/demo.launch"/>
+
+  <!-- 暂不依赖 navigation_demo：仅运行Gazebo+MoveIt+感知+抓取控制 -->
+  <!-- 可后续替换为 move_base + A* 的导航栈 -->
+
+  <!-- 感知识别：YOLOv8节点 -->
+  <node pkg="auto_demo" type="yolov8_detector.py" name="yolov8_detector" output="screen"/>
+
+  <!-- 云端AI：阿里云NLP与意图转目标 -->
+  <node pkg="auto_demo" type="nlp_intent_to_goal.py" name="nlp_intent_to_goal" output="screen"/>
+
+  <!-- 自动抓取任务控制主控(集成moveit、视觉、目标调度) -->
+  <node pkg="auto_demo" type="auto_grasp_control.py" name="auto_grasp_control" output="screen"/>
+
+  <rosparam file="$(find auto_demo)/config/integrated_params.yaml" command="load" />
+</launch>

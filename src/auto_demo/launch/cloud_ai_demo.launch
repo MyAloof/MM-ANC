@@ -1,0 +1,15 @@
+<launch>
+  <!-- 启动深度摄像头节点（根据实际型号和包名选用）-->
+  <include file="$(find realsense-ros)/launch/rs_camera.launch"/>
+
+  <!-- 启动本地YOLO识别系统 -->
+  <include file="$(find darknet_ros)/launch/darknet_ros.launch"/>
+
+  <!-- 自动抓取主控（本地YOLO+阿里云云端） -->
+  <node pkg="auto_demo" type="auto_grasp_control.py" name="auto_grasp_control" output="screen" launch-prefix="python"/>
+
+  <!-- 参数加载（如有）-->
+  <rosparam file="$(find auto_demo)/config/integrated_params.yaml" command="load" />
+
+  <!-- 相关的话题/参数映射视具体情况可以补充-->
+</launch>

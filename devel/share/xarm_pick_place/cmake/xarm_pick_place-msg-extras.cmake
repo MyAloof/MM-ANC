@@ -1,0 +1,2 @@
+set(xarm_pick_place_MESSAGE_FILES "")
+set(xarm_pick_place_SERVICE_FILES "/mnt/d/linux_program/catkin_ws/src/xarm_pick_place/srv/AddObject.srv;/mnt/d/linux_program/catkin_ws/src/xarm_pick_place/srv/TargetPickPose.srv;/mnt/d/linux_program/catkin_ws/src/xarm_pick_place/srv/TargetPlacePose.srv;/mnt/d/linux_program/catkin_ws/src/xarm_pick_place/srv/RemoveObjects.srv;/mnt/d/linux_program/catkin_ws/src/xarm_pick_place/srv/ArmControl.srv;/mnt/d/linux_program/catkin_ws/src/xarm_pick_place/srv/PlanBenchmark.srv")

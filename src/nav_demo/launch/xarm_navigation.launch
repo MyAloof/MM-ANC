@@ -1,0 +1,117 @@
+<?xml version="1.0"?>
+<launch>
+  <param name="/use_sim_time" value="true"/>
+
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(find map_1)/worlds/map_1.world"/>
+    <arg name="paused" value="false"/>
+    <arg name="use_sim_time" value="true"/>
+    <arg name="gui" value="true"/>
+    <arg name="headless" value="false"/>
+    <arg name="debug" value="false"/>
+  </include>
+
+  <param name="robot_description" command="$(find xacro)/xacro $(find nav_demo)/urdf/gazebo_xarm.urdf.xacro"/>
+
+  <node name="robot_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher" output="screen">
+    <param name="publish_frequency" value="50.0"/>
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <node name="chassis_joint_state_relay" pkg="topic_tools" type="relay" args="/chassis/joint_states /joint_states" output="screen" />
+  <node name="spawn_urdf" pkg="gazebo_ros" type="spawn_model"
+        args="-param robot_description -urdf -model xarm_robot -z 0.1" output="screen"/>
+
+  <rosparam file="$(find xarm_moveit_config)/config/ros_controllers.yaml" command="load"/>
+  <rosparam>
+    xarm_controller:
+      type: position_controllers/JointTrajectoryController
+      joints:
+        - arm_1_joint
+        - arm_2_joint
+        - arm_3_joint
+        - arm_4_joint
+        - arm_5_joint
+        - arm_6_joint
+      constraints:
+        goal_time: 2.0
+        stopped_velocity_tolerance: 0.5
+        arm_1_joint: {trajectory: 100.0, goal: 100.0}
+        arm_2_joint: {trajectory: 100.0, goal: 100.0}
+        arm_3_joint: {trajectory: 100.0, goal: 100.0}
+        arm_4_joint: {trajectory: 100.0, goal: 100.0}
+        arm_5_joint: {trajectory: 100.0, goal: 100.0}
+        arm_6_joint: {trajectory: 100.0, goal: 100.0}
+        
+    gripper_controller:
+      type: position_controllers/JointTrajectoryController
+      joints:
+        - gripper_1_joint
+      constraints:
+        goal_time: 2.0
+        gripper_1_joint: {trajectory: 100.0, goal: 100.0}
+        
+    # Gazebo 专属的关节状态发布器 (负责机械臂状态)
+    joint_state_controller:
+      type: joint_state_controller/JointStateController
+      publish_rate: 50
+      
+    gazebo_ros_control:
+      pid_gains:
+        arm_1_joint: {p: 10000.0, i: 100.0, d: 500.0}
+        arm_2_joint: {p: 12000.0, i: 100.0, d: 500.0} 
+        arm_3_joint: {p: 10000.0, i: 100.0, d: 500.0}
+        arm_4_joint: {p: 5000.0, i: 50.0, d: 200.0}
+        arm_5_joint: {p: 5000.0, i: 50.0, d: 200.0}
+        arm_6_joint: {p: 2000.0, i: 10.0, d: 100.0}
+        gripper_1_joint: {p: 1000.0, i: 1.0, d: 10.0}
+  </rosparam>
+
+  <node name="arm_controller_spawner" pkg="controller_manager" type="spawner" respawn="false"
+        output="screen" args="xarm_controller gripper_controller joint_state_controller"/>
+
+  <param name="scene_description" command="$(find xacro)/xacro $(find nav_demo)/urdf/scene_objects.urdf.xacro"/>
+  
+  <node name="spawn_scene" pkg="gazebo_ros" type="spawn_model" 
+        args="-param scene_description -urdf -model scene_objects -z 0.0" output="screen"/>
+  
+  <node name="scene_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher" output="screen">
+    <remap from="robot_description" to="scene_description"/>
+    <remap from="joint_states" to="scene_joint_states_dummy"/>
+  </node>
+  
+  <node pkg="tf2_ros" type="static_transform_publisher" name="scene_tf_broadcaster" 
+        args="0 0 0 0 0 0 map objects_world_link" />
+
+  <node name="map_server" pkg="map_server" type="map_server"
+        args="$(find nav_demo)/maps/map_new.yaml" output="screen" respawn="false"/>
+
+  <node pkg="tf2_ros" type="static_transform_publisher" name="fake_amcl_tf" args="0 0 0 0 0 0 map odom" />
+  <node pkg="move_base" type="move_base" name="move_base" output="screen" respawn="false">
+    <rosparam file="$(find nav_demo)/config/costmap_common_params.yaml" command="load" ns="global_costmap"/>
+    <rosparam file="$(find nav_demo)/config/costmap_common_params.yaml" command="load" ns="local_costmap"/>
+    <rosparam file="$(find nav_demo)/config/local_costmap_params.yaml" command="load"/>
+    <rosparam file="$(find nav_demo)/config/global_costmap_params.yaml" command="load"/>
+    <rosparam file="$(find nav_demo)/config/global_planner_params.yaml" command="load"/>
+    <param name="GlobalPlanner/use_dijkstra" value="true" /> 
+    <param name="GlobalPlanner/use_grid_path" value="false" /> 
+    <rosparam file="$(find nav_demo)/config/teb_local_planner_params.yaml" command="load"/>
+    
+    <param name="base_global_planner" value="global_planner/GlobalPlanner"/>
+    <param name="planner_frequency" value="2.0"/>
+    <param name="planner_patience" value="5.0"/>
+    
+    <param name="global_costmap/robot_base_frame" value="dummy_link"/>
+    <param name="local_costmap/robot_base_frame" value="dummy_link"/>
+
+    <param name="base_local_planner" value="teb_local_planner/TebLocalPlannerROS"/>
+    <param name="controller_frequency" value="5.0"/>
+    <param name="controller_patience" value="15.0"/>
+  </node>
+
+  <arg name="launch_rviz" default="true"/>
+  <group if="$(arg launch_rviz)">
+    <node pkg="rviz" type="rviz" name="rviz" output="screen" args="-d $(find nav_demo)/xarm.rviz" />
+  </group>
+
+</launch>

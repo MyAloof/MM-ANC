@@ -1,0 +1,25 @@
+#=========================================
+# 全局代价地图配置 (global_costmap_params.yaml)
+#=========================================
+
+global_costmap:
+  # 坐标系设置
+  global_frame: map
+  # ★ 核心修复：统一为 dummy_link，与 local_costmap 和 costmap_common 保持一致
+  robot_base_frame: dummy_link
+
+  # 频率设置
+  update_frequency: 5.0      # 更新频率 (Hz)
+  publish_frequency: 2.0     # 发布频率 (Hz)
+
+  # TF 容忍度
+  transform_tolerance: 0.5    # 等待 TF 变换的最长时间 (秒)
+
+  # 插件列表
+  # 注意：name 必须与 costmap_common_params.yaml 中的层名称对应
+  plugins:
+   - {name: static_layer,            type: "costmap_2d::StaticLayer"}
+   - {name: obstacle_layer,          type: "costmap_2d::ObstacleLayer"} 
+   - {name: inflation_layer,         type: "costmap_2d::InflationLayer"}
+  # 可选：如果需要滚动窗口（随机器人移动），设置为 true
+  # rolling_window: false

@@ -1,0 +1,11 @@
+# Service: GetObjectPose
+# 接收自然语言物体名称，返回该物体在 base_frame 下的 3D 坐标
+string object_name    # 要检测的物体名称（如 "apple", "bottle", "person"）
+float32 timeout       # 检测超时时间（秒）
+---
+bool success          # 检测是否成功
+string class_name     # 实际检测到的类别
+float32 x             # 物体在 base_frame 下的 X 坐标（米）
+float32 y             # 物体在 base_frame 下的 Y 坐标（米）
+float32 z             # 物体在 base_frame 下的 Z 坐标（米）
+float32 confidence     # 检测置信度

@@ -1,0 +1,8 @@
+prefix=/mnt/d/linux_program/catkin_ws/devel
+
+Name: librealsense
+Description: Description of librealsense
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

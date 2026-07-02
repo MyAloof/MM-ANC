@@ -1,0 +1,14 @@
+<launch>
+  <!-- 激光定位与AMCL-->
+  <include file="$(find navigation_demo)/scripts/start_amcl.launch"/>
+  <!-- DWA规划器和底盘控制-->
+  <include file="$(find navigation_demo)/scripts/start_dwa.launch"/>
+  <!-- teb_local_planner (如有)-->
+  <include file="$(find navigation_demo)/scripts/start_teb.launch"/>
+  <!-- 自动A*路径规划-->
+  <include file="$(find navigation_demo)/scripts/a_star.launch"/>
+
+  <param name="base_frame_id" value="base_link"/>
+  <param name="odom_frame_id" value="odom"/>
+  <!-- 其他全局参数按需添加-->
+</launch>

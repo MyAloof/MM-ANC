@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="paused" default="false"/>
+  <arg name="use_sim_time" default="true"/>
+  <arg name="gui" default="true"/>
+  <arg name="headless" default="false"/>
+  <arg name="debug" default="false"/>
+  <arg name="world_name" default="worlds/empty.world"/>
+  
+  <!-- startup simulated world -->
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(arg world_name)"/>
+    <arg name="debug" value="$(arg debug)" />
+    <arg name="gui" value="$(arg gui)" />
+    <arg name="paused" value="$(arg paused)"/>
+    <arg name="use_sim_time" value="$(arg use_sim_time)"/>
+    <arg name="headless" value="$(arg headless)"/>
+  </include>
+
+  <!-- Load robot urdf to param server -->
+  <param name="robot_description" command="$(find xacro)/xacro --inorder '$(find xarm_description)/urdf/gazebo_xarm.urdf.xacro'" />
+
+  <!-- push robot_description to factory and spawn robot in gazebo -->
+  <node name="spawn_gazebo_model" pkg="gazebo_ros" type="spawn_model" args="-urdf -param robot_description -model robot -z 0" respawn="false" output="screen" />
+
+  <!-- Load gazebo_ros_control configuration -->
+  <rosparam file="$(find xarm_gazebo)/config/gazebo_controller.yaml" command="load" />
+
+  <!-- Load joint controller configuration parameters to parameter server -->
+  <rosparam file="$(find xarm_gazebo)/config/xarm_gazebo_joint_states.yaml" command="load"/>
+
+  <!-- Start joint state controller -->
+  <node name="joint_controller_spawner" pkg="controller_manager" type="spawner" respawn="false"
+        output="screen" args="joint_state_controller" />
+
+  <rosparam file="$(find xarm_gazebo)/config/xarm_gazebo_trajectory_control.yaml" command="load"/>
+
+  <!-- Start arm controllers with a small delay -->
+  <node name="arm_controller_spawner" pkg="controller_manager" type="spawner" respawn="false"
+        output="screen"  args="xarm_controller gripper_controller"/>
+
+  <!-- 加载V-REP Demo场景目标物体URDF至Gazebo param server并spawn -->
+  <param name="scene_objects_description" command="$(find xacro)/xacro --inorder '$(find xarm_description)/urdf/vrep_scenario_objects.urdf.xacro'" />
+  <node name="spawn_scene_objects" pkg="gazebo_ros" type="spawn_model" args="-urdf -param scene_objects_description -model vrep_objects -z 0" respawn="false" output="screen" />
+
+</launch>

@@ -1,0 +1,20 @@
+<launch>
+  <!-- 统一导航入口：请根据你实际的导航子launch存在情况进行调整 -->
+  <arg name="use_amcl" default="true"/>
+  <arg name="use_dwa" default="true"/>
+  <arg name="use_teb" default="false"/>
+  <arg name="use_astar" default="true"/>
+
+  <group if="$(arg use_amcl)">
+  <include file="/home/martin/catkin_ws/src/navigation_demo/scripts/start_amcl.launch"/>
+  </group>
+  <group if="$(arg use_dwa)">
+  <include file="/home/martin/catkin_ws/src/navigation_demo/scripts/start_dwa.launch"/>
+  </group>
+  <group if="$(arg use_teb)">
+  <include file="/home/martin/catkin_ws/src/navigation_demo/scripts/start_teb.launch"/>
+  </group>
+  <group if="$(arg use_astar)">
+  <include file="/home/martin/catkin_ws/src/navigation_demo/scripts/a_star.launch"/>
+  </group>
+</launch>

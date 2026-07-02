@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<launch>
+
+  <!-- 启动一个空的 Gazebo 世界 -->
+  <include file="$(find gazebo_ros)/launch/empty_world.launch" />
+
+  <!-- 静态 TF（可留可删，对地图影响不大） -->
+  <node
+    name="tf_footprint_base"
+    pkg="tf"
+    type="static_transform_publisher"
+    args="0 0 0 0 0 0 base_link base_footprint 40" />
+
+  <!-- 把 URDF 地图刷进 Gazebo -->
+  <node
+    name="spawn_map"
+    pkg="gazebo_ros"
+    type="spawn_model"
+    args="-file $(find map_1)/urdf/map_1.urdf -urdf -model map_1"
+    output="screen" />
+
+</launch>
+
