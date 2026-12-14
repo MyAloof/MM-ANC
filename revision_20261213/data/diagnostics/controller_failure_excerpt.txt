@@ -1,0 +1,2 @@
+[33m[WARN] [1797210647.609940087, 53.647000000]: Controller 'xarm_controller' failed with error PATH_TOLERANCE_VIOLATED: arm_3_joint path error -0.500024[0m
+[33m[WARN] [1797210647.610272187, 53.647000000]: Controller handle xarm_controller reports status ABORTED[0m

@@ -1,0 +1,4 @@
+<sdf version="1.6"><world name="revision_contact_pilot">
+  <include><uri>model://sun</uri></include>
+  <include><uri>model://ground_plane</uri></include>
+</world></sdf>

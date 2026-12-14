@@ -1,0 +1,8 @@
+gazebo_ros_control:
+  pid_gains:
+    arm_1_joint: {p: 400.0, i: 0.0, d: 100.0, i_clamp: 0.0}
+    arm_2_joint: {p: 400.0, i: 0.0, d: 100.0, i_clamp: 0.0}
+    arm_3_joint: {p: 400.0, i: 0.0, d: 100.0, i_clamp: 0.0}
+    arm_4_joint: {p: 400.0, i: 0.0, d: 100.0, i_clamp: 0.0}
+    arm_5_joint: {p: 400.0, i: 0.0, d: 100.0, i_clamp: 0.0}
+    arm_6_joint: {p: 400.0, i: 0.0, d: 100.0, i_clamp: 0.0}

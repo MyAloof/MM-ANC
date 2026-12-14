@@ -1,0 +1,41 @@
+{
+  "C2": {
+    "in_distribution": {
+      "calls": 30,
+      "unique_instructions": 10,
+      "schema_valid": 30,
+      "sequence_correct": 30,
+      "mean_latency_s": 5.296666666666667e-06,
+      "sd_latency_s": 2.8151662330207485e-06
+    },
+    "external_adapted_english": {
+      "calls": 30,
+      "unique_instructions": 10,
+      "schema_valid": 30,
+      "sequence_correct": 27,
+      "mean_latency_s": 1.851e-05,
+      "sd_latency_s": 4.349324442191945e-05
+    }
+  },
+  "C1": {
+    "status": "not_run",
+    "reason": "DashScope Arrearage; user declined service restoration"
+  },
+  "execution": "not_run for both conditions",
+  "paired_tests": "not estimable without C1; repetitions are nested within 20 commands",
+  "source_sha256": "e34bff5c40c30b91da3165d637e3eef884834193da2f100c26d986a9198df09f",
+  "baseline_sha256": "68ce670b2f8ed4902a710b32e65eaa4eeb714fd495ccd66a3c3b5d61e38689bb",
+  "instructions_sha256": "c6ac7f3b51678285a13524bb2f63fe98d6e9efce5f53fffd3aba430d81ebaeb2",
+  "runtime": {
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.31",
+    "python": "3.10.20",
+    "pytorch": "2.10.0+cu128",
+    "cuda": true
+  },
+  "limitations": [
+    "External English clauses were selected and slot-adapted; not a verbatim benchmark replication.",
+    "ID commands are Chinese; language and distribution shift are confounded.",
+    "The independent source was not authored by the prompt designer, but source pretraining overlap is unknown.",
+    "No full-stack execution or valid LLM response was produced."
+  ]
+}

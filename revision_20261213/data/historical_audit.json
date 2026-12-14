@@ -1,0 +1,222 @@
+{
+  "sources": {
+    "chassis_multiscenario_stats.csv": {
+      "sha256": "f630a905d1988e600f010a5d1b13317bba95c29ebe5d82f220f205b9a45e9976",
+      "rows": 180
+    },
+    "academic_algorithm_benchmark.csv": {
+      "sha256": "5dfc621aae44aa577085d10efa6024cd8e552b54bc50a63dda81aecfb7c537e3",
+      "rows": 150
+    }
+  },
+  "navigation": [
+    {
+      "scenario": "S1_OpenSpace",
+      "algorithm": "Baseline_TEB",
+      "n": 30,
+      "mean_cm": 6.348475069232567,
+      "sd_cm": 2.1127829363146744,
+      "median_cm": 6.4686209159238,
+      "removed": [],
+      "error_outliers": [],
+      "time_outliers": [],
+      "all_n": 30,
+      "all_mean_cm": 6.348475069232567,
+      "all_sd_cm": 2.1127829363146744
+    },
+    {
+      "scenario": "S1_OpenSpace",
+      "algorithm": "Ablation_OpenLoop",
+      "n": 28,
+      "mean_cm": 8.365460944194615,
+      "sd_cm": 1.8937550084546708,
+      "median_cm": 8.113829335704999,
+      "removed": [
+        19,
+        27
+      ],
+      "error_outliers": [
+        19,
+        27
+      ],
+      "time_outliers": [],
+      "all_n": 30,
+      "all_mean_cm": 8.406364538347002,
+      "all_sd_cm": 2.250860918175153
+    },
+    {
+      "scenario": "S1_OpenSpace",
+      "algorithm": "Ours_PID",
+      "n": 30,
+      "mean_cm": 0.7783105591814224,
+      "sd_cm": 0.17160493734159804,
+      "median_cm": 0.8506080681195849,
+      "removed": [],
+      "error_outliers": [],
+      "time_outliers": [],
+      "all_n": 30,
+      "all_mean_cm": 0.7783105591814224,
+      "all_sd_cm": 0.17160493734159804
+    },
+    {
+      "scenario": "S2_NearObstacle",
+      "algorithm": "Baseline_TEB",
+      "n": 29,
+      "mean_cm": 2.78798571973466,
+      "sd_cm": 1.503684189635103,
+      "median_cm": 2.52133755678828,
+      "removed": [
+        4
+      ],
+      "error_outliers": [
+        4
+      ],
+      "time_outliers": [],
+      "all_n": 30,
+      "all_mean_cm": 2.976656988239961,
+      "all_sd_cm": 1.803054012206815
+    },
+    {
+      "scenario": "S2_NearObstacle",
+      "algorithm": "Ablation_OpenLoop",
+      "n": 30,
+      "mean_cm": 4.731379565085399,
+      "sd_cm": 2.8062904397212707,
+      "median_cm": 3.4387001974394353,
+      "removed": [],
+      "error_outliers": [],
+      "time_outliers": [],
+      "all_n": 30,
+      "all_mean_cm": 4.731379565085399,
+      "all_sd_cm": 2.8062904397212707
+    },
+    {
+      "scenario": "S2_NearObstacle",
+      "algorithm": "Ours_PID",
+      "n": 26,
+      "mean_cm": 0.8013722715803969,
+      "sd_cm": 0.059566794528805804,
+      "median_cm": 0.783940312068115,
+      "removed": [
+        1,
+        7,
+        16,
+        24
+      ],
+      "error_outliers": [
+        7,
+        16,
+        24
+      ],
+      "time_outliers": [
+        1,
+        7
+      ],
+      "all_n": 30,
+      "all_mean_cm": 0.750347729377534,
+      "all_sd_cm": 0.1504061728144617
+    }
+  ],
+  "planner": {
+    "success_counts": [
+      27,
+      31,
+      28
+    ],
+    "Q": 4.333333333333333,
+    "p_chi2": 0.11455884399268772,
+    "p_exact": 0.17695473251028807,
+    "permutations": 729,
+    "pairwise": [
+      {
+        "a": "RRTConnect",
+        "b": "PRM",
+        "n10": 0,
+        "n01": 4,
+        "p": 0.125,
+        "p_holm": 0.375
+      },
+      {
+        "a": "RRTConnect",
+        "b": "FMT",
+        "n10": 2,
+        "n01": 3,
+        "p": 1.0,
+        "p_holm": 1
+      },
+      {
+        "a": "PRM",
+        "b": "FMT",
+        "n10": 3,
+        "n01": 0,
+        "p": 0.25,
+        "p_holm": 0.5
+      }
+    ],
+    "all_failure": 19,
+    "all_success": 25,
+    "mixed_coordinates": [
+      {
+        "Iteration_ID": 6,
+        "RRTConnect": 0,
+        "PRM": 1,
+        "FMT": 1,
+        "Target_X": 0.362,
+        "Target_Y": 0.019,
+        "Target_Z": 0.11,
+        "n_success": 2
+      },
+      {
+        "Iteration_ID": 9,
+        "RRTConnect": 1,
+        "PRM": 1,
+        "FMT": 0,
+        "Target_X": 0.384,
+        "Target_Y": 0.001,
+        "Target_Z": 0.11,
+        "n_success": 2
+      },
+      {
+        "Iteration_ID": 15,
+        "RRTConnect": 0,
+        "PRM": 1,
+        "FMT": 0,
+        "Target_X": 0.407,
+        "Target_Y": -0.018,
+        "Target_Z": 0.11,
+        "n_success": 1
+      },
+      {
+        "Iteration_ID": 19,
+        "RRTConnect": 1,
+        "PRM": 1,
+        "FMT": 0,
+        "Target_X": 0.384,
+        "Target_Y": -0.016,
+        "Target_Z": 0.11,
+        "n_success": 2
+      },
+      {
+        "Iteration_ID": 24,
+        "RRTConnect": 0,
+        "PRM": 1,
+        "FMT": 1,
+        "Target_X": 0.385,
+        "Target_Y": 0.001,
+        "Target_Z": 0.11,
+        "n_success": 2
+      },
+      {
+        "Iteration_ID": 25,
+        "RRTConnect": 0,
+        "PRM": 1,
+        "FMT": 1,
+        "Target_X": 0.404,
+        "Target_Y": -0.013,
+        "Target_Z": 0.11,
+        "n_success": 2
+      }
+    ],
+    "outcome_limit": "Boolean service outcome does not encode timeout or failure stage. Planner labels are as logged; the current caller sets a ROS parameter but the server does not explicitly setPlannerId."
+  }
+}

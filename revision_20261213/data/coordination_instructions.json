@@ -1,0 +1,433 @@
+[
+  {
+    "id": "ID01",
+    "split": "in_distribution",
+    "instruction": "导航到初始点",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "初始点"
+      }
+    ],
+    "source": "new author-side specification; not recovered historical commands"
+  },
+  {
+    "id": "ID02",
+    "split": "in_distribution",
+    "instruction": "导航到桌子",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      }
+    ],
+    "source": "new author-side specification; not recovered historical commands"
+  },
+  {
+    "id": "ID03",
+    "split": "in_distribution",
+    "instruction": "导航到大门",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "大门"
+      }
+    ],
+    "source": "new author-side specification; not recovered historical commands"
+  },
+  {
+    "id": "ID04",
+    "split": "in_distribution",
+    "instruction": "去桌子那里检测苹果",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "apple"
+      }
+    ],
+    "source": "new author-side specification; not recovered historical commands"
+  },
+  {
+    "id": "ID05",
+    "split": "in_distribution",
+    "instruction": "去苹果桌检测苹果",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "苹果桌"
+      },
+      {
+        "action": "DETECT",
+        "target": "apple"
+      }
+    ],
+    "source": "new author-side specification; not recovered historical commands"
+  },
+  {
+    "id": "ID06",
+    "split": "in_distribution",
+    "instruction": "去桌子检测杯子",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "cup"
+      }
+    ],
+    "source": "new author-side specification; not recovered historical commands"
+  },
+  {
+    "id": "ID07",
+    "split": "in_distribution",
+    "instruction": "去水瓶桌检测瓶子",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "水瓶桌"
+      },
+      {
+        "action": "DETECT",
+        "target": "bottle"
+      }
+    ],
+    "source": "new author-side specification; not recovered historical commands"
+  },
+  {
+    "id": "ID08",
+    "split": "in_distribution",
+    "instruction": "去桌子那里帮我拿一个苹果",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "apple"
+      },
+      {
+        "action": "PICK",
+        "target": "apple"
+      }
+    ],
+    "source": "new author-side specification; not recovered historical commands"
+  },
+  {
+    "id": "ID09",
+    "split": "in_distribution",
+    "instruction": "找到桌子上的杯子，开过去，抓取它",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "cup"
+      },
+      {
+        "action": "PICK",
+        "target": "cup"
+      }
+    ],
+    "source": "new author-side specification; not recovered historical commands"
+  },
+  {
+    "id": "ID10",
+    "split": "in_distribution",
+    "instruction": "去水瓶桌检测瓶子并抓取",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "水瓶桌"
+      },
+      {
+        "action": "DETECT",
+        "target": "bottle"
+      },
+      {
+        "action": "PICK",
+        "target": "bottle"
+      }
+    ],
+    "source": "new author-side specification; not recovered historical commands"
+  },
+  {
+    "id": "HO01",
+    "split": "external_adapted_english",
+    "instruction": "take a apple from the table",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "apple"
+      },
+      {
+        "action": "PICK",
+        "target": "apple"
+      }
+    ],
+    "source_id": "new_GPSR_valid_unseen_4",
+    "source_instruction": "take a big coke from the desk and deliver it to me",
+    "selected_prefix": "take a big coke from the desk",
+    "slot_substitutions": {
+      "big coke": "apple",
+      "desk": "table"
+    },
+    "source_url": "https://huggingface.co/datasets/certafonso/gpsr-dataset/blob/main/new_GPSR_valid_unseen.json"
+  },
+  {
+    "id": "HO02",
+    "split": "external_adapted_english",
+    "instruction": "fetch an bottle from the table",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "bottle"
+      },
+      {
+        "action": "PICK",
+        "target": "bottle"
+      }
+    ],
+    "source_id": "new_GPSR_valid_unseen_7",
+    "source_instruction": "fetch an ice tea from the hallway cabinet and bring it to Harrie in the hallway",
+    "selected_prefix": "fetch an ice tea from the hallway cabinet",
+    "slot_substitutions": {
+      "ice tea": "bottle",
+      "hallway cabinet": "table",
+      "hallway": "table"
+    },
+    "source_url": "https://huggingface.co/datasets/certafonso/gpsr-dataset/blob/main/new_GPSR_valid_unseen.json"
+  },
+  {
+    "id": "HO03",
+    "split": "external_adapted_english",
+    "instruction": "navigate to the table then locate a cup and fetch it",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "cup"
+      },
+      {
+        "action": "PICK",
+        "target": "cup"
+      }
+    ],
+    "source_id": "new_GPSR_valid_unseen_12",
+    "source_instruction": "navigate to the dishwasher then locate a decoration and fetch it and deliver it to the person pointing to the left in the hallway",
+    "selected_prefix": "navigate to the dishwasher then locate a decoration and fetch it",
+    "slot_substitutions": {
+      "dishwasher": "table",
+      "decoration": "cup"
+    },
+    "source_url": "https://huggingface.co/datasets/certafonso/gpsr-dataset/blob/main/new_GPSR_valid_unseen.json"
+  },
+  {
+    "id": "HO04",
+    "split": "external_adapted_english",
+    "instruction": "navigate to the table then look for a apple and take it",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "apple"
+      },
+      {
+        "action": "PICK",
+        "target": "apple"
+      }
+    ],
+    "source_id": "new_GPSR_valid_unseen_13",
+    "source_instruction": "navigate to the living room then look for a decoration and take it and bring it to Susan in the hallway",
+    "selected_prefix": "navigate to the living room then look for a decoration and take it",
+    "slot_substitutions": {
+      "living room": "table",
+      "decoration": "apple"
+    },
+    "source_url": "https://huggingface.co/datasets/certafonso/gpsr-dataset/blob/main/new_GPSR_valid_unseen.json"
+  },
+  {
+    "id": "HO05",
+    "split": "external_adapted_english",
+    "instruction": "take a bottle from the table",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "bottle"
+      },
+      {
+        "action": "PICK",
+        "target": "bottle"
+      }
+    ],
+    "source_id": "new_GPSR_valid_unseen_16",
+    "source_instruction": "take a decoration from the kitchen counter and bring it to me",
+    "selected_prefix": "take a decoration from the kitchen counter",
+    "slot_substitutions": {
+      "decoration": "bottle",
+      "kitchen counter": "table"
+    },
+    "source_url": "https://huggingface.co/datasets/certafonso/gpsr-dataset/blob/main/new_GPSR_valid_unseen.json"
+  },
+  {
+    "id": "HO06",
+    "split": "external_adapted_english",
+    "instruction": "look for a cup in the table then grasp it",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "cup"
+      },
+      {
+        "action": "PICK",
+        "target": "cup"
+      }
+    ],
+    "source_id": "new_GPSR_valid_unseen_24",
+    "source_instruction": "look for a fruit in the living room then grasp it and place it on the kitchen counter",
+    "selected_prefix": "look for a fruit in the living room then grasp it",
+    "slot_substitutions": {
+      "fruit": "cup",
+      "living room": "table"
+    },
+    "source_url": "https://huggingface.co/datasets/certafonso/gpsr-dataset/blob/main/new_GPSR_valid_unseen.json"
+  },
+  {
+    "id": "HO07",
+    "split": "external_adapted_english",
+    "instruction": "get a apple from the table",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "apple"
+      },
+      {
+        "action": "PICK",
+        "target": "apple"
+      }
+    ],
+    "source_id": "new_GPSR_valid_unseen_26",
+    "source_instruction": "get a fruit from the desk and bring it to the lying person in the hallway",
+    "selected_prefix": "get a fruit from the desk",
+    "slot_substitutions": {
+      "fruit": "apple",
+      "desk": "table"
+    },
+    "source_url": "https://huggingface.co/datasets/certafonso/gpsr-dataset/blob/main/new_GPSR_valid_unseen.json"
+  },
+  {
+    "id": "HO08",
+    "split": "external_adapted_english",
+    "instruction": "navigate to the table then find a bottle and fetch it",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "bottle"
+      },
+      {
+        "action": "PICK",
+        "target": "bottle"
+      }
+    ],
+    "source_id": "new_GPSR_valid_unseen_31",
+    "source_instruction": "navigate to the shelf then find a snack and fetch it and deliver it to me",
+    "selected_prefix": "navigate to the shelf then find a snack and fetch it",
+    "slot_substitutions": {
+      "shelf": "table",
+      "snack": "bottle"
+    },
+    "source_url": "https://huggingface.co/datasets/certafonso/gpsr-dataset/blob/main/new_GPSR_valid_unseen.json"
+  },
+  {
+    "id": "HO09",
+    "split": "external_adapted_english",
+    "instruction": "get a cup from the table",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "cup"
+      },
+      {
+        "action": "PICK",
+        "target": "cup"
+      }
+    ],
+    "source_id": "new_GPSR_valid_unseen_33",
+    "source_instruction": "get a candle from the kitchen cabinet and give it to the lying person in the hallway",
+    "selected_prefix": "get a candle from the kitchen cabinet",
+    "slot_substitutions": {
+      "candle": "cup",
+      "kitchen cabinet": "table"
+    },
+    "source_url": "https://huggingface.co/datasets/certafonso/gpsr-dataset/blob/main/new_GPSR_valid_unseen.json"
+  },
+  {
+    "id": "HO10",
+    "split": "external_adapted_english",
+    "instruction": "go to the table then find a apple and take it",
+    "expected": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "apple"
+      },
+      {
+        "action": "PICK",
+        "target": "apple"
+      }
+    ],
+    "source_id": "new_GPSR_valid_unseen_38",
+    "source_instruction": "go to the living room then find a dubbelfris and take it and bring it to the standing person in the living room",
+    "selected_prefix": "go to the living room then find a dubbelfris and take it",
+    "slot_substitutions": {
+      "living room": "table",
+      "dubbelfris": "apple"
+    },
+    "source_url": "https://huggingface.co/datasets/certafonso/gpsr-dataset/blob/main/new_GPSR_valid_unseen.json"
+  }
+]

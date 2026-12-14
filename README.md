@@ -1,258 +1,119 @@
-# LLM-Augmented Mobile Manipulation System with Component-Level Ablation Analysis
+# MM-ANC: simulated mobile manipulation
 
-[![ROS](https://img.shields.io/badge/ROS-Noetic-blue)](http://wiki.ros.org/noetic)
-[![Gazebo](https://img.shields.io/badge/Gazebo-11.1-orange)](http://gazebosim.org/)
-[![Python](https://img.shields.io/badge/Python-3.10-green)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+This project combines language task coordination, autonomous navigation, YOLO perception and MoveIt manipulation in ROS/Gazebo. **All experimental work is simulation-only. No physical-robot results or historical experiment videos are available.**
 
-An integrated mobile manipulation framework combining LLM-based natural language coordination (Qwen-7B), autonomous navigation (TEB + P-controller), YOLOv8 visual perception, and MoveIt! motion planning. Features a rigorous component-level ablation methodology with statistical validation across 180+ trials.
+## Manuscript and revision status
 
-## Paper
+**Where the Contribution Is Decided: An Interface-Level Ablation of a Simulated Mobile Manipulation Stack**
 
-This repository accompanies the paper:
+Changjiang Jiang, Haotian Ma, Shuang Wang, Mingyu He, Zihan Zeng, Yutong Li, Jiahao Bai, Yifei Chen and Liaoyuan Zhu.
 
-> **Component-Level Ablation Analysis of an Integrated Mobile Manipulation System: Statistical Validation of a Two-Stage Terminal Positioning Strategy**
+The manuscript is being revised for **Robotics (MDPI)**. This is an incomplete working revision, not an accepted or published article. No publication DOI, Zenodo DOI or `v1.0-submission` release has been assigned. The repository commit records this evidence audit; it is not a claim that all submission requirements have been met.
 
-**Key Results:**
-- P-controller reduces terminal positioning error from **6.35 cm → 0.78 cm** in open space (Cohen's *d* = 3.72)
-- Sub-centimeter accuracy (**0.79 ± 0.06 cm**) near obstacles without visual servoing
-- On-demand GPU scheduling reduces perception power consumption by **47%**
-- End-to-end pick-and-place success rate: **90.0%** (45/50 trials)
+This README supersedes earlier unsupported claims about 47% GPU power savings, a verified 90% end-to-end success rate, and a completed seven-detector comparison.
 
-## System Architecture
+## What the available records establish
 
-```
-┌─────────────────────────────────────────────┐
-│         Coordination Layer (Qwen-7B)         │
-│   NLP → Task Decomposition → ROS Actions     │
-├─────────────────────────────────────────────┤
-│       ROS Communication Layer (Noetic)       │
-│   Topics / Services / TF2 / actionlib        │
-├──────────────────┬──────────┬────────────────┤
-│   Navigation     │  Vision  │  Manipulation  │
-│   AMCL + TEB     │  YOLOv8  │  MoveIt!       │
-│   + P-Controller │  + Depth │  + RRT/PRM/FMT │
-└──────────────────┴──────────┴────────────────┘
-```
+The [revision audit package](revision_20261213/) contains the recovered navigation and planning CSVs, explicit exclusion masks, paired analysis, plotting source and a new scripted parsing baseline. Checksums and evidence limits are in [the audit manifest](revision_20261213/data/evidence_manifest.json).
 
-### Two-Stage Terminal Positioning Strategy
+### Navigation: 180 historical rows
 
-1. **TEB Local Planner:** Navigates to approach point (0.3 m before target)
-2. **Gain-Scheduled P-Controller:** Closed-loop fine positioning with deceleration zone
+Error is measured in the controller's **odometry frame**, not by independent world-frame metrology. `Ours_PID` is the historical label for the scheduled proportional controller; it does not imply active integral or derivative terms.
 
-```
-v = k_p(d) · d    (d ≥ 0.20 m: k_p = 0.8)
-v = [0.4 + 0.4·(d/0.20)] · d    (d < 0.20 m: linear gain ramp-down)
-ω = 0.8 · e_θ
-```
+| Scenario | Logged condition | Retained n / 30 | Error, mean ± SD (cm) | d against TEB |
+|---|---|---:|---:|---:|
+| Open space | Baseline_TEB | 30 | 6.35 ± 2.11 | — |
+| Open space | Ablation_OpenLoop | 28 | 8.37 ± 1.89 | — |
+| Open space | Ours_PID | 30 | 0.78 ± 0.17 | 3.72 |
+| Near obstacle | Baseline_TEB | 29 | 2.79 ± 1.50 | — |
+| Near obstacle | Ablation_OpenLoop | 30 | 4.73 ± 2.81 | — |
+| Near obstacle | Ours_PID | 26 | **0.80 ± 0.06** | **1.87** |
 
-## Directory Structure
+The retained sets require a disclosure: five groups match two-sided error-IQR filtering; near-obstacle Ours_PID uses the union of a lower-error fence and an upper-time fence. Its excluded trial IDs are **1, 7, 16, 24**; trial **22 is retained**. These are reconstructed historical masks, not a preregistered uniform rule. All 30 near-obstacle Ours_PID rows give **0.75035 ± 0.15041 cm**. [Figure 5](revision_20261213/figures/figure5.pdf) displays all 180 observations.
 
-```
-catkin_ws/
-├── src/
-│   ├── yolo_detection/          # YOLOv8 vision detection node (Python)
-│   │   ├── scripts/
-│   │   │   ├── yolo_detector.py # Main detector with ROI median depth
-│   │   │   └── object_detect.py # Standalone inference script
-│   │   └── srv/                 # ROS service definitions
-│   ├── xarm_pick_place/         # Pick-and-place motion planning
-│   │   ├── launch/
-│   │   │   └── ai_pick_nav.launch  # Main system launch file
-│   │   └── src/
-│   │       └── rrt_pick_server.cpp  # RRT-based grasp planning server
-│   ├── nav_demo/                # Navigation + robot URDF
-│   │   ├── urdf/
-│   │   │   └── gazebo_arm.urdf.xacro  # Full robot model with sensors
-│   │   └── launch/
-│   ├── xarm_code/               # xArm manipulation + vision utilities
-│   │   └── src/
-│   │       └── xarm_vision/     # Color/AR-tag detection pipelines
-│   ├── aliyun/                  # LLM task manager (Qwen-7B via Alibaba Cloud API)
-│   ├── realsense-ros/           # RealSense D415/D435 camera drivers
-│   ├── darknet_ros/             # YOLOv3 darknet detector (deprecated)
-│   └── auto_demo/               # Integrated demo + parameter configs
-├── scripts/
-│   └── ablation_exp/            # Ablation experiment scripts
-│       ├── arm/                 # Motion planning benchmark
-│       ├── chassis/             # Navigation ablation (180 trials)
-│       ├── vision/              # 7-model detector comparison
-│       ├── results/             # CSV data + LaTeX tables + figures
-│       └── generate_report.py   # Statistical report generator
-└── polished_paper.tex           # LaTeX manuscript source
-```
+The inspected harness uses a fixed scenario/condition/trial order and `time.time()` for elapsed time. Historical clock traces, seeds and reset trajectories were not recovered. Elapsed times must not be described as verified simulation-clock durations.
 
-## Prerequisites
+### Planning service: 150 historical rows at 50 shared coordinates
 
-| Component | Version / Hardware |
+| Logged condition label | Recorded service success |
+|---|---:|
+| RRTConnect | 27/50 |
+| PRM | 31/50 |
+| FMT | 28/50 |
+
+These are paired coordinate outcomes: **19 all-unsuccessful, 25 all-successful and 6 discordant** triples. Cochran Q = 4.333; asymptotic p = 0.1146; exact conditional permutation p = **0.1770** (729 assignments). Exploratory exact McNemar p-values after Holm correction are 0.375, 1.000 and 0.500 for RRTConnect–PRM, RRTConnect–FMT and PRM–FMT, respectively. A nonsignificant result does not demonstrate equivalence.
+
+The current caller sets a planner parameter, but the inspected pickup server does not explicitly select that planner. The executed algorithm identity was not independently logged. Results therefore describe **recorded labels**, not a verified causal comparison of three algorithms. Service success also does not demonstrate object acquisition.
+
+[Figure 7(c)](revision_20261213/figures/figure7c.pdf) includes unsuccessful attempts inside the previously claimed boundary. Discordant X coordinates are 0.362, 0.384, 0.407, 0.384, 0.385 and 0.404 m. Boolean-only logs cannot distinguish planning failure, timeout or execution abort. The dashed 0.408 m line is a historical reference, not a universal workspace limit. [Complete revised Figure 7](revision_20261213/figures/figure7.pdf) is also available.
+
+### Supplement 2A: parsing baseline only
+
+The frozen deterministic parser was evaluated on ten newly specified Chinese commands and ten external English clauses adapted from [certafonso/gpsr-dataset](https://huggingface.co/datasets/certafonso/gpsr-dataset). Prefix restriction and slot replacement are recorded alongside original text and source IDs. This is not a verbatim full GPSR benchmark, and language is confounded with distribution shift.
+
+| Split | Unique commands | Schema-valid calls | Exact-sequence calls | Correct unique commands |
+|---|---:|---:|---:|---:|
+| Specified Chinese | 10 | 30/30 | 30/30 | 10/10 |
+| Adapted external English | 10 | 30/30 | 27/30 | 9/10 |
+
+Three repeats per command are nested observations. Mean local parser latency was 5.30 ± 2.82 µs and 18.51 ± 43.49 µs, respectively; these are not robot execution times. Full inputs, outputs and timings are in [coordination_parse_trials.csv](revision_20261213/data/coordination_parse_trials.csv).
+
+The actual cloud client requests **`qwen-plus`**, not a pinned Qwen-7B checkpoint. It specifies `result_format="message"` and omits temperature, top_p and max_tokens. Effective historical decoding settings, server quantization and checkpoint revision are unknown. The service check returned `Arrearage`; no valid LLM-on sample was obtained and that condition remains blocked. No cloud accuracy, paired model comparison, task completion rate, end-to-end cost or intervention count is estimated. **The intended 120-trial full-stack 2A experiment is incomplete.**
+
+### Supplement 2B and detector evidence
+
+No historical video or episode trace supports relabeling the claimed 50 end-to-end trials. New contact pilots used a freely movable 30 g object and pose logging, but joint-trajectory execution aborted before a validated lift-and-hold episode. These diagnostics are not 50 formal end-to-end trials. **Secure/Marginal/Fail counts remain unmeasured.** The [2B protocol and diagnostic record](revision_20261213/EXPERIMENT_2B.md) states the criteria and execution blocker.
+
+The original detector-training split, augmentation, fine-tuning configuration, target-present denominator and per-frame predictions were not recovered. Available YOLO checkpoints are 80-class COCO models. Several legacy detector wrapper names also do not match their described architectures. The historical detector table, filtering-benefit claim and 47% power-saving claim are therefore withheld.
+
+## Project map
+
+| Path | Role |
 |---|---|
-| OS | Ubuntu 20.04 |
-| ROS | Noetic (desktop-full) |
-| Gazebo | 11.1.0 |
-| Python | 3.10 (Miniconda recommended) |
-| CUDA | RTX 5060 (or any CUDA-capable GPU) |
-| LLM | Qwen-7B via Alibaba Cloud API |
+| `src/aliyun` | DashScope client, JSON task parsing and dispatch |
+| `src/map_1` | Mapping/navigation assets |
+| `src/nav_demo` | Navigation configuration and integrated simulator URDF |
+| `src/xarm_description` | Robot descriptions and meshes |
+| `src/xarm_gazebo` | Gazebo controllers and simulation configuration |
+| `src/xarm_pick_place` | MoveIt pickup services and integration launch files |
+| `src/yolo_detection` | RGB/depth perception and detection service |
+| `scripts/ablation_exp` | Historical experiment harnesses; audit caveats above apply |
+| `revision_20261213` | Evidence audit, corrected plots and new baseline records |
 
-### Python Dependencies
+## Environment and reproduction
 
-```bash
-pip install ultralytics opencv-python numpy rospy
-pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
-```
+New experimental work uses **WSL Ubuntu + Miniconda environment `pytorch` + PyTorch**. The measured environment was Python 3.10.20, PyTorch 2.10.0+cu128, CUDA available on an RTX 5060, ROS Noetic and Gazebo 11. No Windows-native experimental results are substituted.
 
-### ROS Dependencies
-
-```bash
-sudo apt install ros-noetic-moveit ros-noetic-teb-local-planner \
-  ros-noetic-amcl ros-noetic-gmapping ros-noetic-ar-track-alvar \
-  ros-noetic-find-object-2d ros-noetic-realsense2-camera \
-  ros-noetic-tf2 ros-noetic-cv-bridge
-```
-
-## Quick Start
-
-### 1. Clone and Build
+Clone the repository as a workspace; do not clone it over an existing workspace's `src` directory:
 
 ```bash
-cd ~/catkin_ws
-git clone https://github.com/YOUR_USERNAME/llm-mobile-manipulation.git src
-catkin_make
-source devel/setup.bash
+# In WSL; choose a new, empty destination.
+git clone https://github.com/MyAloof/MM-ANC.git ~/MM-ANC
+cd ~/MM-ANC
+source /opt/ros/noetic/setup.bash
+source ~/miniconda3/etc/profile.d/conda.sh
+conda activate pytorch
 ```
 
-### 2. Launch Full System
+To reproduce the **recorded-data analysis and plots** with NumPy, pandas, SciPy and Matplotlib installed in that environment:
 
 ```bash
-# Start the integrated AI pick-and-place pipeline
-roslaunch xarm_pick_place ai_pick_nav.launch
+python revision_20261213/scripts/audit_data.py
+python revision_20261213/scripts/plot_revision.py
+# A new local parsing measurement, saved separately from the archived run:
+python revision_20261213/scripts/replay_baseline.py
 ```
 
-This launches:
-- Gazebo simulation with differential-drive chassis + xArm 6-DOF manipulator
-- AMCL localization + A* global planner + TEB local planner
-- YOLOv8n detector with on-demand GPU scheduling
-- MoveIt! motion planning for grasp execution
-- Qwen-7B LLM task coordinator
+Source files and results have hashes in the manifest. Jitter in the figures changes display positions only. The published observations are not synthesized.
 
-### 3. Issue Natural Language Commands
+ROS dependencies are declared in the package manifests and normally resolved with `rosdep install --from-paths src --ignore-src -r -y`, followed by `catkin_make` and `source devel/setup.bash`. A clean clone/build and the integrated `ai_pick_nav.launch` have **not** passed a complete end-to-end reproduction in this revision: launch-argument consistency, controller tracking, movable scene objects and perception grounding still require validation. The launch file is an integration entry point, not a guarantee of a working full-stack benchmark. `rospy` comes from ROS Noetic; do not install it as an arbitrary PyPI dependency.
 
-```bash
-# Chinese instruction example
-rostopic pub /llm_command std_msgs/String "data: '去桌子那里，找到杯子并抓取'"
-```
+The language client should read credentials from `DASHSCOPE_API_KEY`. No credential is included in the audit package. A working service is required before the LLM-on arm can run; API billing errors must be recorded as service unavailability, not model mistakes.
 
-## How 3D Object Coordinates Are Obtained
+## Data availability and citation
 
-The visual perception pipeline uses a **Gazebo depth camera** + **2D detection → 3D back-projection** approach (not ground truth):
+The revision package publishes two raw historical CSVs (180 navigation / 150 planning rows), derived masks and paired outcomes, frozen instructions, baseline outputs, prompt text, figure sources and PDF/SVG figures. Current project URDF/configuration files remain in their source directories; hashes identify the local snapshot inspected. They do not establish the unrecorded historical simulator configuration.
 
-1. **Sensor:** Gazebo OpenNI Kinect plugin (`libgazebo_ros_openni_kinect.so`) provides synchronized RGB + depth images at 640×480, 30 fps
-2. **Detection:** YOLOv8n runs on RGB images to produce 2D bounding boxes
-3. **Depth Extraction:** ROI median depth is computed within each bounding box (robust to depth-edge artifacts)
-4. **Pinhole Back-Projection:** `x_c = (cx - cx_K) * z_c / fx`, `y_c = (cy - cy_K) * z_c / fy`
-5. **TF Transform:** Camera frame → base_link via TF2 lookup at runtime
+Missing historical detector and end-to-end data are not claimed to be released. A submission tag and archival DOI should be created only for a reviewed, complete release; neither is fabricated here. Cite the manuscript as an unpublished working draft if necessary, with the actual title and authors above. Do not cite it as a Robotica or Robotics publication.
 
-```python
-# Core 3D computation (yolo_detector.py, lines 113–144)
-z_c = self._get_median_depth(depth_img, x1, y1, x2, y2)  # ROI median depth
-x_c = (cx - cx_K) * z_c / fx  # pinhole back-projection
-y_c = (cy - cy_K) * z_c / fy
-pt_base = R * [x_c, y_c, z_c] + T  # TF transform to base_link
-```
-
-## Component-Level Ablation Experiments
-
-### Experiment 1: Chassis Navigation (180 trials)
-
-Compares three control strategies across two scenarios:
-- **Baseline_TEB:** Pure TEB with default `xy_goal_tolerance = 0.10 m`
-- **Ablation_OpenLoop:** TEB + open-loop forward push (feedback removed)
-- **Ours (P-controller):** TEB + closed-loop gain-scheduled P-controller
-
-| Scenario | Algorithm | N | Error (cm) | Cohen's d |
-|---|---|---|---|---|
-| S1_OpenSpace | Baseline_TEB | 30 | 6.35 ± 2.11 | – |
-| S1_OpenSpace | Ours (P-controller) | 30 | **0.78 ± 0.17** | **3.72** |
-| S2_NearObstacle | Baseline_TEB | 29 | 2.79 ± 1.50 | – |
-| S2_NearObstacle | Ours (P-controller) | 26 | **0.79 ± 0.06** | **1.88** |
-
-### Experiment 2: Vision Detection (7 models)
-
-| Model | mAP@0.5 | Latency (ms) | FPS | Detection Rate |
-|---|---|---|---|---|
-| **YOLOv8n** | 0.78 | **15.4** | 64.9 | **87.9%** |
-| YOLOv8s | 0.82 | 21.8 | 45.8 | 88.3% |
-| YOLOv8m | 0.86 | 35.2 | 28.4 | 88.7% |
-| SSD300 | 0.72 | 12.1 | 82.6 | 82.4% |
-| EfficientDet-D0 | 0.76 | 18.7 | 53.4 | 84.1% |
-| CNN-Fast | 0.52 | 9.8 | 102.0 | 79.3% |
-| RNN-Fast | 0.48 | 11.2 | 89.2 | 78.5% |
-
-### Experiment 3: Motion Planning (3 algorithms)
-
-| Algorithm | Success Rate | Planning Time (s) | χ² test |
-|---|---|---|---|
-| RRT-Connect | 27/50 (54%) | 0.44 ± 0.21 | |
-| PRM | 31/50 (62%) | 0.47 ± 0.19 | |
-| FMT | 28/50 (56%) | 0.55 ± 0.31 | *p* = 0.70 |
-
-> **Finding:** All failures occur at workspace boundary (X ≥ 0.408 m) — planner choice contributes no statistically distinguishable effect.
-
-### Experiment 4: LLM Coordination (qualitative)
-
-| Complexity | Commands | Parse Success | Latency (s) |
-|---|---|---|---|
-| Single-step | 3 | 9/9 (100%) | 1.52 ± 0.31 |
-| Two-step | 4 | 12/12 (100%) | 1.91 ± 0.38 |
-| Three-step | 3 | 9/9 (100%) | 2.06 ± 0.45 |
-
-## Reproducing Ablation Results
-
-```bash
-# Navigation ablation
-python scripts/ablation_exp/chassis/chassis_ablation.py
-
-# Vision model comparison
-python scripts/ablation_exp/vision/vision_ablation.py
-
-# Motion planning benchmark
-python scripts/ablation_exp/arm/arm_ablation.py
-
-# Generate statistical report + figures
-python scripts/ablation_exp/generate_report.py
-```
-
-Results are saved to `scripts/ablation_exp/results/` with:
-- Raw CSV data files
-- LaTeX-formatted statistical tables
-- Publication-ready figures (PDF + PNG)
-
-## Key Design Principles
-
-1. **Separate navigation from positioning** — TEB handles obstacle-aware approach; P-controller provides sub-centimeter terminal accuracy
-2. **Event-driven perception** — GPU wakes only on detection requests; 47% power reduction without functional degradation
-3. **Component-level validation** — Per-component effect sizes (Cohen's *d*) reveal which modules truly matter
-
-## Citation
-
-```bibtex
-@article{martin2024component,
-  title={Component-Level Ablation Analysis of an Integrated Mobile Manipulation System:
-         Statistical Validation of a Two-Stage Terminal Positioning Strategy},
-  author={Martin and Second Author},
-  journal={Robotica},
-  year={2024},
-  note={Under review}
-}
-```
-
-## License
-
-MIT License — see [LICENSE](LICENSE) for details.
-
-## Acknowledgments
-
-- [ROS Navigation Stack](http://wiki.ros.org/navigation)
-- [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics)
-- [MoveIt! Motion Planning Framework](https://moveit.ai/)
-- [Qwen-7B (Alibaba Cloud)](https://github.com/QwenLM/Qwen)
-- [Gazebo Simulator](http://gazebosim.org/)
+The project [LICENSE](LICENSE) applies as stated there. External dataset terms are documented at the linked source; the adapted corpus retains its provenance. ROS, Gazebo, MoveIt, Ultralytics and Qwen/DashScope are upstream dependencies rather than authors of these experimental claims.

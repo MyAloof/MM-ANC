@@ -1,0 +1,41 @@
+{
+  "audit_date_local": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "scope": "simulation-only; incomplete manuscript revision",
+  "source_snapshot_sha256": {
+    "src/aliyun/scripts/llm_task_manager.py": "016f4100f717658601f1aebb1a7337723642ec65f83ee2c8e59cdf9a300d61a8",
+    "src/yolo_detection/scripts/yolo_detector.py": "ad74a06a29d7f57bbdfc7444785329140c6b1b627ed8569a4f40cf9c87694680",
+    "src/xarm_pick_place/src/rrt_pick_server.cpp": "971c8d568da464b174af97bd9389411958d44ddd090ce77c6f8ae3503fee023c",
+    "src/xarm_pick_place/launch/ai_pick_nav.launch": "d944e26b13d2f095ed593dafeda3f277d4f1c096ef382110ffff2380627b64d2",
+    "src/nav_demo/launch/xarm_navigation.launch": "eecba9618756b1068c452b251ef334006df272b576abe1baf828eabbd4727aca",
+    "src/nav_demo/urdf/gazebo_arm.urdf.xacro": "29b03471de9361973881985451116b6a6ea66a4530edf53915d6be39222e2234",
+    "src/xarm_gazebo/config/gazebo_controller.yaml": "e52032042b7f3c62189d4df66b597c2a906d1a7c3d7d675f0a32ceebb066fae4",
+    "src/xarm_gazebo/config/xarm_gazebo_trajectory_control.yaml": "efc5df36c20cc3b47edabfcd886d49cb5271dc6fe7b09db72ecee478abaf557c",
+    "scripts/ablation_exp/arm/arm_ablation.py": "d04e5f7d4850fb79e42c8d10b71a2e91eb526f3c09e249699d2be98fbca8676c",
+    "scripts/ablation_exp/chassis/chassis_ablation.py": "1d561dc447745e114c6981e0eff5707939b5aa436f794236b7372aea21efbe8c"
+  },
+  "raw_data_sha256": {
+    "academic_algorithm_benchmark.csv": "5dfc621aae44aa577085d10efa6024cd8e552b54bc50a63dda81aecfb7c537e3",
+    "chassis_multiscenario_stats.csv": "f630a905d1988e600f010a5d1b13317bba95c29ebe5d82f220f205b9a45e9976"
+  },
+  "frozen_baseline_sha256": "68ce670b2f8ed4902a710b32e65eaa4eeb714fd495ccd66a3c3b5d61e38689bb",
+  "frozen_instructions_sha256": "c6ac7f3b51678285a13524bb2f63fe98d6e9efce5f53fffd3aba430d81ebaeb2",
+  "original_manuscript_sha256": "a4b96367f9442dff9b21f373f3e5c6894730d3c2262490f096becf701dd1ec6a",
+  "limitations": [
+    "No independently dated historical simulator configuration.",
+    "No detector-training record or target-present denominator recovered.",
+    "No historical end-to-end episode traces or videos recovered.",
+    "No executed planner IDs or stage-specific outcome codes in the planning CSV.",
+    "LLM-on unavailable (Arrearage); user elected to retain blocker.",
+    "2B formal sample incomplete; contact pilots are diagnostics only."
+  ],
+  "diagnostic_configuration": {
+    "contact_v3": "original controller configuration",
+    "contact_v4_pd": "independent PD override P400 I0 D100; no historical inference"
+  },
+  "external_corpus": {
+    "url": "https://huggingface.co/datasets/certafonso/gpsr-dataset/resolve/main/new_GPSR_valid_unseen.json",
+    "sha256": "e34bff5c40c30b91da3165d637e3eef884834193da2f100c26d986a9198df09f",
+    "selection": "10 supported prefixes with explicit slot substitutions; not verbatim full benchmark"
+  }
+}
