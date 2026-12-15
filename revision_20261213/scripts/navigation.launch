@@ -1,0 +1,31 @@
+<launch>
+  <node name='revision_chassis_relay' pkg='topic_tools' type='relay' args='/chassis/joint_states /joint_states'/>
+  <node pkg='tf2_ros' type='static_transform_publisher' name='revision_map' args='0 0 0 0 0 0 map odom'/>
+  <node pkg='move_base' type='move_base' name='move_base' output='screen'>
+    <rosparam file='$(find nav_demo)/config/costmap_common_params.yaml' ns='global_costmap'/>
+    <rosparam file='$(find nav_demo)/config/costmap_common_params.yaml' ns='local_costmap'/>
+    <rosparam file='$(find nav_demo)/config/local_costmap_params.yaml'/>
+    <rosparam file='$(find nav_demo)/config/global_planner_params.yaml'/>
+    <rosparam file='$(find nav_demo)/config/teb_local_planner_params.yaml'/>
+    <rosparam>
+      global_costmap:
+        global_frame: map
+        robot_base_frame: dummy_link
+        static_map: false
+        rolling_window: true
+        track_unknown_space: false
+        width: 8
+        height: 8
+        resolution: 0.05
+        plugins:
+          - {name: obstacle_layer, type: 'costmap_2d::ObstacleLayer'}
+          - {name: inflation_layer, type: 'costmap_2d::InflationLayer'}
+      base_global_planner: global_planner/GlobalPlanner
+      base_local_planner: teb_local_planner/TebLocalPlannerROS
+      controller_frequency: 5.0
+      planner_frequency: 2.0
+      recovery_behavior_enabled: false
+    </rosparam>
+    <param name='GlobalPlanner/use_dijkstra' value='true'/>
+  </node>
+</launch>

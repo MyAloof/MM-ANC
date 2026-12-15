@@ -1,0 +1,157 @@
+{
+  "torch": "2.10.0+cu128",
+  "torchvision": "0.25.0+cu128",
+  "ultralytics": "8.4.26",
+  "training": 0,
+  "validation": 0,
+  "test": 98,
+  "fine_tuning_epochs": 0,
+  "lr": null,
+  "augmentation": false,
+  "confidence": 0.1,
+  "IoU": 0.5,
+  "classes": "COCO; apple, bottle, cup geometry proxies",
+  "input": "RGB; YOLO ndarray converted to BGR per predictor convention",
+  "models": {
+    "YOLOv8n": {
+      "file": "yolov8n.pt",
+      "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+      "n": 98,
+      "localized": 71,
+      "raw_correct": 0,
+      "mapped_correct": 41,
+      "by_class": {
+        "apple": {
+          "n": 71,
+          "localized": 71,
+          "raw_correct": 0,
+          "mapped_correct": 41
+        },
+        "bottle": {
+          "n": 15,
+          "localized": 0,
+          "raw_correct": 0,
+          "mapped_correct": 0
+        },
+        "cup": {
+          "n": 12,
+          "localized": 0,
+          "raw_correct": 0,
+          "mapped_correct": 0
+        }
+      }
+    },
+    "YOLOv8s": {
+      "file": "yolov8s.pt",
+      "sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+      "n": 98,
+      "localized": 0,
+      "raw_correct": 0,
+      "mapped_correct": 0,
+      "by_class": {
+        "apple": {
+          "n": 71,
+          "localized": 0,
+          "raw_correct": 0,
+          "mapped_correct": 0
+        },
+        "bottle": {
+          "n": 15,
+          "localized": 0,
+          "raw_correct": 0,
+          "mapped_correct": 0
+        },
+        "cup": {
+          "n": 12,
+          "localized": 0,
+          "raw_correct": 0,
+          "mapped_correct": 0
+        }
+      }
+    },
+    "YOLOv8m": {
+      "file": "yolov8m.pt",
+      "sha256": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+      "n": 98,
+      "localized": 67,
+      "raw_correct": 0,
+      "mapped_correct": 58,
+      "by_class": {
+        "apple": {
+          "n": 71,
+          "localized": 58,
+          "raw_correct": 0,
+          "mapped_correct": 58
+        },
+        "bottle": {
+          "n": 15,
+          "localized": 0,
+          "raw_correct": 0,
+          "mapped_correct": 0
+        },
+        "cup": {
+          "n": 12,
+          "localized": 9,
+          "raw_correct": 0,
+          "mapped_correct": 0
+        }
+      }
+    },
+    "SSD300 VGG16": {
+      "file": "ssd300_vgg16_coco-b556d3b4.pth",
+      "sha256": "b556d3b43ab6c3f63d81bfb8835fe8756ac22da664357da100dccf96b6a6b42d",
+      "n": 98,
+      "localized": 72,
+      "raw_correct": 0,
+      "mapped_correct": 71,
+      "by_class": {
+        "apple": {
+          "n": 71,
+          "localized": 71,
+          "raw_correct": 0,
+          "mapped_correct": 71
+        },
+        "bottle": {
+          "n": 15,
+          "localized": 1,
+          "raw_correct": 0,
+          "mapped_correct": 0
+        },
+        "cup": {
+          "n": 12,
+          "localized": 0,
+          "raw_correct": 0,
+          "mapped_correct": 0
+        }
+      }
+    },
+    "Faster R-CNN MobileNetV3 Large FPN": {
+      "file": "fasterrcnn_mobilenet_v3_large_fpn-fb6a3cc7.pth",
+      "sha256": "fb6a3cc702b1df54c18a44b26708cd083614211062d0c36d2ca7bf9270df3533",
+      "n": 98,
+      "localized": 64,
+      "raw_correct": 0,
+      "mapped_correct": 0,
+      "by_class": {
+        "apple": {
+          "n": 71,
+          "localized": 43,
+          "raw_correct": 0,
+          "mapped_correct": 0
+        },
+        "bottle": {
+          "n": 15,
+          "localized": 9,
+          "raw_correct": 0,
+          "mapped_correct": 0
+        },
+        "cup": {
+          "n": 12,
+          "localized": 12,
+          "raw_correct": 0,
+          "mapped_correct": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "service_success": false,
+  "elapsed_wall_s": 7.719548113993369,
+  "samples": 146,
+  "initial_z": 0.5298460001011741,
+  "max_z": 0.5298460001011741,
+  "final_z": 0.5298443353496528,
+  "max_lift_m": 0.0
+}

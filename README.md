@@ -10,11 +10,11 @@ Changjiang Jiang, Haotian Ma, Shuang Wang, Mingyu He, Zihan Zeng, Yutong Li, Jia
 
 The manuscript is being revised for **Robotics (MDPI)**. This is an incomplete working revision, not an accepted or published article. No publication DOI, Zenodo DOI or `v1.0-submission` release has been assigned. The repository commit records this evidence audit; it is not a claim that all submission requirements have been met.
 
-This README supersedes earlier unsupported claims about 47% GPU power savings, a verified 90% end-to-end success rate, and a completed seven-detector comparison.
+Only results with recoverable evidence or new measurements are reported below.
 
 ## What the available records establish
 
-The [revision audit package](revision_20261213/) contains the recovered navigation and planning CSVs, explicit exclusion masks, paired analysis, plotting source and a new scripted parsing baseline. Checksums and evidence limits are in [the audit manifest](revision_20261213/data/evidence_manifest.json).
+The [revision audit package](revision_20261213/) contains the recovered navigation and planning CSVs, explicit exclusion masks, paired analysis, plotting source and new simulated execution and detector records. Checksums and evidence limits are in [the audit manifest](revision_20261213/data/evidence_manifest.json).
 
 ### Navigation: 180 historical rows
 
@@ -47,24 +47,42 @@ The current caller sets a planner parameter, but the inspected pickup server doe
 
 [Figure 7(c)](revision_20261213/figures/figure7c.pdf) includes unsuccessful attempts inside the previously claimed boundary. Discordant X coordinates are 0.362, 0.384, 0.407, 0.384, 0.385 and 0.404 m. Boolean-only logs cannot distinguish planning failure, timeout or execution abort. The dashed 0.408 m line is a historical reference, not a universal workspace limit. [Complete revised Figure 7](revision_20261213/figures/figure7.pdf) is also available.
 
-### Supplement 2A: parsing baseline only
+### Supplement 2A: scripted coordination and ROS execution
 
-The frozen deterministic parser was evaluated on ten newly specified Chinese commands and ten external English clauses adapted from [certafonso/gpsr-dataset](https://huggingface.co/datasets/certafonso/gpsr-dataset). Prefix restriction and slot replacement are recorded alongside original text and source IDs. This is not a verbatim full GPSR benchmark, and language is confounded with distribution shift.
+The parser was frozen before evaluation. Ten specified Chinese commands and ten English clauses adapted from [certafonso/gpsr-dataset](https://huggingface.co/datasets/certafonso/gpsr-dataset) were each repeated three times. Original clauses, source IDs, prefix selection and slot substitutions are recorded in [the corpus](revision_20261213/data/coordination_instructions.json). Language and task mix differ between groups. Repeated calls are not independent linguistic items.
 
-| Split | Unique commands | Schema-valid calls | Exact-sequence calls | Correct unique commands |
+| Group | Correct unique commands | Exact sequences | Completed attempts | Time to termination, wall s (mean ± SD) |
 |---|---:|---:|---:|---:|
-| Specified Chinese | 10 | 30/30 | 30/30 | 10/10 |
-| Adapted external English | 10 | 30/30 | 27/30 | 9/10 |
+| Specified Chinese | 10/10 | 30/30 | 7/30 | 1.61 ± 1.36 |
+| Adapted English | 9/10 | 27/30 | 0/30 | 1.02 ± 0.35 |
 
-Three repeats per command are nested observations. Mean local parser latency was 5.30 ± 2.82 µs and 18.51 ± 43.49 µs, respectively; these are not robot execution times. Full inputs, outputs and timings are in [coordination_parse_trials.csv](revision_20261213/data/coordination_parse_trials.csv).
+Home (already in tolerance): 3/3; Other navigation only: 3/6; Through detection: 1/12; Through pickup: 0/39. Endpoints: no target pose 47, navigation complete 6, detection complete 1, parse error 3, navigation abort 3. The isolated waypoint scene uses one geometry proxy per reset. Wall times include early failures and exclude resets; 0 manual interventions. Local parse-only times were 5.30 ± 2.82 and 18.51 ± 43.49 µs. The [parse-only archive](revision_20261213/data/coordination_parse_trials.csv) and [new execution log](revision_20261213/data/execution_trials.csv) are separate measurements matched by order, instruction and repetition. [Protocol](revision_20261213/EXPERIMENT_2A.md).
 
-The actual cloud client requests **`qwen-plus`**, not a pinned Qwen-7B checkpoint. It specifies `result_format="message"` and omits temperature, top_p and max_tokens. Effective historical decoding settings, server quantization and checkpoint revision are unknown. The service check returned `Arrearage`; no valid LLM-on sample was obtained and that condition remains blocked. No cloud accuracy, paired model comparison, task completion rate, end-to-end cost or intervention count is estimated. **The intended 120-trial full-stack 2A experiment is incomplete.**
+The cloud client requests `qwen-plus` with `result_format="message"`. Checkpoint revision and quantization are not pinned; temperature, top_p and max_tokens are omitted. The service returned `Arrearage`; no cloud answer was scored. The **paired 120-attempt ablation is incomplete**. No LLM effect or paired p-value can be computed.
 
-### Supplement 2B and detector evidence
+### Supplement 2B: fresh failure-inclusive simulation series
 
-No historical video or episode trace supports relabeling the claimed 50 end-to-end trials. New contact pilots used a freely movable 30 g object and pose logging, but joint-trajectory execution aborted before a validated lift-and-hold episode. These diagnostics are not 50 formal end-to-end trials. **Secure/Marginal/Fail counts remain unmeasured.** The [2B protocol and diagnostic record](revision_20261213/EXPERIMENT_2B.md) states the criteria and execution blocker.
+No historical episode trace or video supports relabeling the previous 45/50 claim. We ran **50 separately reset attempts in a new diagnostic configuration** with an unrestrained red sphere, one synchronized RGB-D observation after arrival, and a MoveIt pickup request only for an accepted depth pose. The effort controller, inertias and short approach are documented in [the protocol](revision_20261213/EXPERIMENT_2B.md). The pregoal starts within TEB tolerance. This is a stress series, not a validated estimate of historical performance or a hardware test.
 
-The original detector-training split, augmentation, fine-tuning configuration, target-present denominator and per-frame predictions were not recovered. Available YOLO checkpoints are 80-class COCO models. Several legacy detector wrapper names also do not match their described architectures. The historical detector table, filtering-benefit claim and 47% power-saving claim are therefore withheld.
+- 17 rejected resets were logged separately. Mean absolute arrival heading error: 0.80 ± 0.50° across 50 arrivals.
+- 22/50 attempts supplied a mapped target pose. Stopping stages: perception 28, execution failure 13, home failure 8, planning timeout (MoveIt −6) 1.
+- Secure 0, Marginal 0, Fail 50. The criterion requires a 5 cm lift maintained for 5 simulation seconds. Upstream failures are not slips. No retained object was available for conditional stability analysis.
+
+[Trial summary](revision_20261213/data/stress_trials.csv) · [Raw records and images](revision_20261213/data/stress50/) · [Controller events](revision_20261213/data/controller_events.csv)
+
+### New detector test: 98 target-present RGB frames
+
+The original training split, denominator and frame predictions are missing. This **new** inference-only comparison uses COCO weights, zero local training or validation images, no augmentation, zero fine-tuning epochs and no learning rate. The [frame index](revision_20261213/data/frame_index.json) covers both series (apple: 71; bottle: 15; cup: 12). Known-color masks, independent of model predictions, determine visibility and bounding boxes. Each criterion counts at most one hit per frame at confidence ≥0.10 and IoU ≥0.50. All columns use the same 98 views.
+
+| Detector | Localized | Correct raw class | Correct after mapping | Mapped hit rate |
+|---|---:|---:|---:|---:|
+| YOLOv8n | 71 | 0 | 41 | 41.8% |
+| YOLOv8s | 0 | 0 | 0 | 0.0% |
+| YOLOv8m | 67 | 0 | 58 | 59.2% |
+| SSD300 VGG16 | 72 | 0 | 71 | 72.4% |
+| Faster R-CNN MobileNetV3 Large FPN | 64 | 0 | 0 | 0.0% |
+
+Every mapped hit was on the red sphere. For example, SSD300 produced a localized frisbee label on all 71 sphere frames, and the dictionary maps frisbee to apple. The wrist camera showed the bottle and cup sideways. Offline scoring respects each model’s expected channel order; the online path uses the project’s raw image-buffer convention and requires depth. The task counts are not offline detection rates. No negative scenes, real objects or independent-room generalization were evaluated. [Predictions](revision_20261213/data/detector_predictions.json) · [Checkpoint hashes and class counts](revision_20261213/data/detector_summary.json).
 
 ## Project map
 
@@ -100,6 +118,11 @@ To reproduce the **recorded-data analysis and plots** with NumPy, pandas, SciPy 
 ```bash
 python revision_20261213/scripts/audit_data.py
 python revision_20261213/scripts/plot_revision.py
+python revision_20261213/scripts/audit_series.py
+python revision_20261213/scripts/audit_c2.py
+python revision_20261213/scripts/frame_index.py
+# With local weights matching detector_summary.json and a CUDA device:
+python revision_20261213/scripts/detector_check.py
 # A new local parsing measurement, saved separately from the archived run:
 python revision_20261213/scripts/replay_baseline.py
 ```
@@ -112,8 +135,8 @@ The language client should read credentials from `DASHSCOPE_API_KEY`. No credent
 
 ## Data availability and citation
 
-The revision package publishes two raw historical CSVs (180 navigation / 150 planning rows), derived masks and paired outcomes, frozen instructions, baseline outputs, prompt text, figure sources and PDF/SVG figures. Current project URDF/configuration files remain in their source directories; hashes identify the local snapshot inspected. They do not establish the unrecorded historical simulator configuration.
+The revision package publishes two raw historical CSVs (180 navigation / 150 planning rows), derived masks and paired outcomes, frozen instructions, baseline outputs, prompt text, figure sources, PDF/SVG figures, new RGB images, predictions and simulation traces. Current project URDF/configuration files remain in their source directories; hashes identify the local snapshot inspected. They do not establish the unrecorded historical simulator configuration.
 
-Missing historical detector and end-to-end data are not claimed to be released. A submission tag and archival DOI should be created only for a reviewed, complete release; neither is fabricated here. Cite the manuscript as an unpublished working draft if necessary, with the actual title and authors above. Do not cite it as a Robotica or Robotics publication.
+Missing historical detector and end-to-end data are not claimed to be released. A submission tag and archival DOI should be created only for a reviewed, complete release; neither is fabricated here. Cite the manuscript as an unpublished working draft if necessary, with the actual title and authors above.
 
 The project [LICENSE](LICENSE) applies as stated there. External dataset terms are documented at the linked source; the adapted corpus retains its provenance. ROS, Gazebo, MoveIt, Ultralytics and Qwen/DashScope are upstream dependencies rather than authors of these experimental claims.

@@ -1,0 +1,1230 @@
+{
+  "frames": {
+    "S01": {
+      "file": "stress50/01.png",
+      "label": "apple",
+      "sha256": "4f8e983ceab16d958a1cf947ea64c817a80c8e5b57c38e7bb9bd78bbf5da3a3d",
+      "box": [
+        370,
+        181,
+        474,
+        284
+      ],
+      "mask_pixels": 8427
+    },
+    "S02": {
+      "file": "stress50/02.png",
+      "label": "apple",
+      "sha256": "227233742fe92bc78f12140629181b014c4b056bace2a771ee27be428dac984e",
+      "box": [
+        365,
+        165,
+        469,
+        267
+      ],
+      "mask_pixels": 8367
+    },
+    "S03": {
+      "file": "stress50/03.png",
+      "label": "apple",
+      "sha256": "a6cf3e892de7b5e616574ce83658f0b1144c734d744e10ef88b33060d4188fcd",
+      "box": [
+        375,
+        214,
+        474,
+        311
+      ],
+      "mask_pixels": 7523
+    },
+    "S04": {
+      "file": "stress50/04.png",
+      "label": "apple",
+      "sha256": "29e5371420adc947895df5542a436d0d1fe24922dad2fb491654b78c630a2332",
+      "box": [
+        373,
+        178,
+        470,
+        274
+      ],
+      "mask_pixels": 7261
+    },
+    "S05": {
+      "file": "stress50/05.png",
+      "label": "apple",
+      "sha256": "bff9ab837722cd4d16604b563081cc7bce2f679e93f5e1ebd1b80a1165360459",
+      "box": [
+        365,
+        102,
+        471,
+        209
+      ],
+      "mask_pixels": 8912
+    },
+    "S06": {
+      "file": "stress50/06.png",
+      "label": "apple",
+      "sha256": "2b83cf282022081d788a0272c116da3b294f2ea1712623b298a06f941d344362",
+      "box": [
+        377,
+        124,
+        483,
+        229
+      ],
+      "mask_pixels": 8787
+    },
+    "S07": {
+      "file": "stress50/07.png",
+      "label": "apple",
+      "sha256": "47fbf5bb4797ba5465f754d70517c3eaa814acee052201b79f5b753509654913",
+      "box": [
+        364,
+        108,
+        470,
+        214
+      ],
+      "mask_pixels": 8841
+    },
+    "S08": {
+      "file": "stress50/08.png",
+      "label": "apple",
+      "sha256": "489911250c7d0f3f273774b68cdea14bb4f90e3d2b2f76b42bb992e390ce3281",
+      "box": [
+        365,
+        191,
+        468,
+        292
+      ],
+      "mask_pixels": 8130
+    },
+    "S09": {
+      "file": "stress50/09.png",
+      "label": "apple",
+      "sha256": "c40f650728fc411a735cf36809d61e71770c5cdd8a7120ae4e335c41cb2d969e",
+      "box": [
+        365,
+        159,
+        470,
+        263
+      ],
+      "mask_pixels": 8679
+    },
+    "S10": {
+      "file": "stress50/10.png",
+      "label": "apple",
+      "sha256": "7324065432cf38caaafb5978911ff6d97a4b736d340b05f2c20285ae441de68f",
+      "box": [
+        362,
+        140,
+        460,
+        238
+      ],
+      "mask_pixels": 7541
+    },
+    "S11": {
+      "file": "stress50/11.png",
+      "label": "apple",
+      "sha256": "ed32238980783aa38de255e4cff1a37349039d219514936ec2386a0830407194",
+      "box": [
+        363,
+        112,
+        466,
+        215
+      ],
+      "mask_pixels": 8277
+    },
+    "S12": {
+      "file": "stress50/12.png",
+      "label": "apple",
+      "sha256": "f93fdb0a2e6281ac32611e3faff44becd1fdf66aa782b6360b6342ca5cf7283d",
+      "box": [
+        358,
+        211,
+        464,
+        317
+      ],
+      "mask_pixels": 8809
+    },
+    "S13": {
+      "file": "stress50/13.png",
+      "label": "apple",
+      "sha256": "93461b34606788b719a07afe800e4343e5ee1487c3d6f56ba35d42ed6ffee336",
+      "box": [
+        365,
+        198,
+        472,
+        303
+      ],
+      "mask_pixels": 8861
+    },
+    "S14": {
+      "file": "stress50/14.png",
+      "label": "apple",
+      "sha256": "782a5dd86c485f4a3906b87803bbd267fb84e28df81aa6ed55d79ab1313447cc",
+      "box": [
+        375,
+        102,
+        480,
+        207
+      ],
+      "mask_pixels": 8702
+    },
+    "S15": {
+      "file": "stress50/15.png",
+      "label": "apple",
+      "sha256": "0e3f518f46ad29ad9ae229b5800089d93c151029c96deb2e9810080376b15ba7",
+      "box": [
+        361,
+        133,
+        461,
+        232
+      ],
+      "mask_pixels": 7734
+    },
+    "S16": {
+      "file": "stress50/16.png",
+      "label": "apple",
+      "sha256": "2059491e4e54491b017ec99aace005ea4fd47de83c227aeef8dc986be2d52009",
+      "box": [
+        371,
+        159,
+        477,
+        263
+      ],
+      "mask_pixels": 8687
+    },
+    "S17": {
+      "file": "stress50/17.png",
+      "label": "apple",
+      "sha256": "13ae6701b4f65e9e8f6eedafab01315db1474893b2ebc43182f33aa173fc574f",
+      "box": [
+        363,
+        116,
+        469,
+        221
+      ],
+      "mask_pixels": 8785
+    },
+    "S18": {
+      "file": "stress50/18.png",
+      "label": "apple",
+      "sha256": "063b253c4d691afe1cb1f458d3d0f42337ad060c4c6a57356ae15c606f6c2164",
+      "box": [
+        368,
+        122,
+        479,
+        231
+      ],
+      "mask_pixels": 9547
+    },
+    "S19": {
+      "file": "stress50/19.png",
+      "label": "apple",
+      "sha256": "a4796115414c549a890ff6b15be30cf57e2260efdebcf00458e699fb697937f6",
+      "box": [
+        375,
+        156,
+        480,
+        259
+      ],
+      "mask_pixels": 8405
+    },
+    "S20": {
+      "file": "stress50/20.png",
+      "label": "apple",
+      "sha256": "4b686423fcc84518a1e3cb920e013f1656d7f4092a47de348d760325eb994552",
+      "box": [
+        374,
+        164,
+        475,
+        264
+      ],
+      "mask_pixels": 7941
+    },
+    "S21": {
+      "file": "stress50/21.png",
+      "label": "apple",
+      "sha256": "59d609861e23b44dcc59e324fcac4af37460940da7a9b7b4f8b94a6ba1284a4e",
+      "box": [
+        371,
+        201,
+        468,
+        296
+      ],
+      "mask_pixels": 7260
+    },
+    "S22": {
+      "file": "stress50/22.png",
+      "label": "apple",
+      "sha256": "73fc88ffc61113a7999f51b05c492695e084a4dc0a7aaf33c41c412af2f9ea45",
+      "box": [
+        372,
+        143,
+        478,
+        248
+      ],
+      "mask_pixels": 8791
+    },
+    "S23": {
+      "file": "stress50/23.png",
+      "label": "apple",
+      "sha256": "ce35509608f5c9456a7d398020206812e6121d4bda9069d7544c5e4267d40e02",
+      "box": [
+        368,
+        100,
+        479,
+        211
+      ],
+      "mask_pixels": 9659
+    },
+    "S24": {
+      "file": "stress50/24.png",
+      "label": "apple",
+      "sha256": "95b04af1f55d2c67fd7675c4fa63b4daa20e8b79b0412d3d9e4809cd94d316ca",
+      "box": [
+        366,
+        167,
+        474,
+        273
+      ],
+      "mask_pixels": 8984
+    },
+    "S25": {
+      "file": "stress50/25.png",
+      "label": "apple",
+      "sha256": "5830aa7f51ab3d1cd392e79423714a3b892f7fa9fca5e3c3703b0cdb6dba7fa9",
+      "box": [
+        377,
+        206,
+        479,
+        306
+      ],
+      "mask_pixels": 8008
+    },
+    "S26": {
+      "file": "stress50/26.png",
+      "label": "apple",
+      "sha256": "693fd87eaf7a691e1304e641e412025337bae64f90f03f39e20e7ba1924713fa",
+      "box": [
+        369,
+        150,
+        475,
+        255
+      ],
+      "mask_pixels": 8798
+    },
+    "S27": {
+      "file": "stress50/27.png",
+      "label": "apple",
+      "sha256": "514ead79d6f44498f040251244971695e071d05a97992346062fe7ac8c1af5e5",
+      "box": [
+        362,
+        198,
+        459,
+        294
+      ],
+      "mask_pixels": 7357
+    },
+    "S28": {
+      "file": "stress50/28.png",
+      "label": "apple",
+      "sha256": "7071f8f6f444abf7a62811df621ee8181343468300be32259422129e1b7e0e5c",
+      "box": [
+        363,
+        147,
+        467,
+        249
+      ],
+      "mask_pixels": 8306
+    },
+    "S29": {
+      "file": "stress50/29.png",
+      "label": "apple",
+      "sha256": "2712ea1b1265d1043477dafcb6e625304302d11906a52ff88bc4bff25ff8c632",
+      "box": [
+        366,
+        160,
+        474,
+        267
+      ],
+      "mask_pixels": 9033
+    },
+    "S30": {
+      "file": "stress50/30.png",
+      "label": "apple",
+      "sha256": "c449cecb6ca552553d842872495e17041af0fe9616090d90688738caeb7fc238",
+      "box": [
+        375,
+        128,
+        480,
+        232
+      ],
+      "mask_pixels": 8539
+    },
+    "S31": {
+      "file": "stress50/31.png",
+      "label": "apple",
+      "sha256": "049ef3195843a6b5a4d6645f52c699c694ea28c8fdcd9fd7293f3ace16fe5107",
+      "box": [
+        368,
+        146,
+        469,
+        247
+      ],
+      "mask_pixels": 8038
+    },
+    "S32": {
+      "file": "stress50/32.png",
+      "label": "apple",
+      "sha256": "44a7305f6636db842fa7f072bc56417d38f033fe80dbf6e8e2cde194cc43175e",
+      "box": [
+        359,
+        182,
+        467,
+        289
+      ],
+      "mask_pixels": 9092
+    },
+    "S33": {
+      "file": "stress50/33.png",
+      "label": "apple",
+      "sha256": "0ad79e5aef84c60cd08d62bead207f12fe56a95009db45e5c9e29409eea4c020",
+      "box": [
+        378,
+        176,
+        483,
+        278
+      ],
+      "mask_pixels": 8391
+    },
+    "S34": {
+      "file": "stress50/34.png",
+      "label": "apple",
+      "sha256": "828c1137f6cc9ec8b576e99605f32bfbeb69fb5f52e0eb573ed8d9aa17923246",
+      "box": [
+        373,
+        142,
+        471,
+        239
+      ],
+      "mask_pixels": 7382
+    },
+    "S35": {
+      "file": "stress50/35.png",
+      "label": "apple",
+      "sha256": "6172278733304303ca236c95ce5eb3f761df08288e7cbf30066e209bec74d003",
+      "box": [
+        364,
+        159,
+        471,
+        264
+      ],
+      "mask_pixels": 8844
+    },
+    "S36": {
+      "file": "stress50/36.png",
+      "label": "apple",
+      "sha256": "070f028cbbec735c77cb734d196c4e8da29546323554f4322cd62764f13d08de",
+      "box": [
+        362,
+        147,
+        460,
+        244
+      ],
+      "mask_pixels": 7503
+    },
+    "S37": {
+      "file": "stress50/37.png",
+      "label": "apple",
+      "sha256": "41043c3e3b07f1829fd48a34520310d20b2c770c867dcba101097578bacb5862",
+      "box": [
+        366,
+        222,
+        469,
+        324
+      ],
+      "mask_pixels": 8171
+    },
+    "S38": {
+      "file": "stress50/38.png",
+      "label": "apple",
+      "sha256": "9bdbd2c772a7b9e7d68586c5396f7a1802398ec2d161e1a5a73551b5fa63543d",
+      "box": [
+        366,
+        163,
+        468,
+        263
+      ],
+      "mask_pixels": 8040
+    },
+    "S39": {
+      "file": "stress50/39.png",
+      "label": "apple",
+      "sha256": "ce8855482317d5f083a62e136ca9f5af02d62fddaff20e749de51d2a8eb0e972",
+      "box": [
+        365,
+        184,
+        473,
+        290
+      ],
+      "mask_pixels": 8910
+    },
+    "S40": {
+      "file": "stress50/40.png",
+      "label": "apple",
+      "sha256": "03dbf3762fb09f58795ddf303027eab22aeb9e7b972225d396dcd41ff50304f5",
+      "box": [
+        373,
+        121,
+        472,
+        218
+      ],
+      "mask_pixels": 7489
+    },
+    "S41": {
+      "file": "stress50/41.png",
+      "label": "apple",
+      "sha256": "444335530e8f15a5b45ee1b293110d533b7e8806182da943ce5c5783a282c346",
+      "box": [
+        363,
+        137,
+        468,
+        240
+      ],
+      "mask_pixels": 8513
+    },
+    "S42": {
+      "file": "stress50/42.png",
+      "label": "apple",
+      "sha256": "0e482c901a7470ced6b1b4b205b0795f8545bd4548350b1de403888d89ccdca0",
+      "box": [
+        360,
+        189,
+        458,
+        286
+      ],
+      "mask_pixels": 7525
+    },
+    "S43": {
+      "file": "stress50/43.png",
+      "label": "apple",
+      "sha256": "5d82d56811917a20f3a007d20c2cb39a73464635ffcf0bf287d9ddee52995d28",
+      "box": [
+        360,
+        109,
+        465,
+        213
+      ],
+      "mask_pixels": 8628
+    },
+    "S44": {
+      "file": "stress50/44.png",
+      "label": "apple",
+      "sha256": "d10113376cd0befafa1df3aa4cd27520d918d5ab7df28f567463c9a1889d7f51",
+      "box": [
+        370,
+        198,
+        474,
+        300
+      ],
+      "mask_pixels": 8340
+    },
+    "S45": {
+      "file": "stress50/45.png",
+      "label": "apple",
+      "sha256": "45a16d5ef63ed000634a7f014182199c9b1196f58278b626408e12a5c5ec7a7a",
+      "box": [
+        372,
+        138,
+        470,
+        234
+      ],
+      "mask_pixels": 7407
+    },
+    "S46": {
+      "file": "stress50/46.png",
+      "label": "apple",
+      "sha256": "5c5c4d555d8f14041a92b9d5119b12eb1f48a0c96b9033176ae86eb9ffe02c78",
+      "box": [
+        366,
+        119,
+        476,
+        228
+      ],
+      "mask_pixels": 9524
+    },
+    "S47": {
+      "file": "stress50/47.png",
+      "label": "apple",
+      "sha256": "739fa6274c5615352906e7ff161e9e27d9214cc1cb83ab2ac36b6aef4d24b815",
+      "box": [
+        364,
+        181,
+        469,
+        284
+      ],
+      "mask_pixels": 8538
+    },
+    "S48": {
+      "file": "stress50/48.png",
+      "label": "apple",
+      "sha256": "958406d4ec83eb22096fbd7b861cd55665906e4286ee4e80d05618c752041178",
+      "box": [
+        362,
+        187,
+        460,
+        284
+      ],
+      "mask_pixels": 7421
+    },
+    "S49": {
+      "file": "stress50/49.png",
+      "label": "apple",
+      "sha256": "3bf4edfe56209b7b6a4a239c6cc1c1d568003eca6f6a607daec9f11e2f7e916a",
+      "box": [
+        366,
+        137,
+        472,
+        241
+      ],
+      "mask_pixels": 8719
+    },
+    "S50": {
+      "file": "stress50/50.png",
+      "label": "apple",
+      "sha256": "e078ba08d839be46c8a7ebcfeaeae857ea0e7add2a9afe44ad842a0ea2d6cb21",
+      "box": [
+        369,
+        96,
+        479,
+        205
+      ],
+      "mask_pixels": 9478
+    },
+    "C01": {
+      "file": "execution_c2/01.png",
+      "label": "cup",
+      "sha256": "f531f7245e09e2d3d7adb02f0fedd8c260a51333973c7deb00897a5633eec8bd",
+      "box": [
+        331,
+        151,
+        455,
+        275
+      ],
+      "mask_pixels": 12013
+    },
+    "C02": {
+      "file": "execution_c2/02.png",
+      "label": "cup",
+      "sha256": "cf54145e002eff92279f814ba85bd7994abebc4d7bbe513c19cb45b27a7657b6",
+      "box": [
+        332,
+        150,
+        454,
+        273
+      ],
+      "mask_pixels": 11791
+    },
+    "C03": {
+      "file": "execution_c2/03.png",
+      "label": "cup",
+      "sha256": "cbd944771f0e23697601d1ce6fbd06773b85878183fcb555636f2a5959fb6bff",
+      "box": [
+        340,
+        141,
+        459,
+        262
+      ],
+      "mask_pixels": 11298
+    },
+    "C04": {
+      "file": "execution_c2/04.png",
+      "label": "apple",
+      "sha256": "6ba987fd9b338113265d7194d325274b6c3504358c495eb203230170db5fe6a2",
+      "box": [
+        360,
+        143,
+        448,
+        230
+      ],
+      "mask_pixels": 6046
+    },
+    "C05": {
+      "file": "execution_c2/05.png",
+      "label": "apple",
+      "sha256": "4529f6d07ed2e35d5a06e52203a035f626123f66330965272302c8066a33bc0a",
+      "box": [
+        358,
+        170,
+        444,
+        255
+      ],
+      "mask_pixels": 5755
+    },
+    "C06": {
+      "file": "execution_c2/06.png",
+      "label": "apple",
+      "sha256": "a4c06671b33a4e6bb47d0fb70f471793ec4d5b9f24d36c708e03742fb29a2936",
+      "box": [
+        361,
+        159,
+        456,
+        253
+      ],
+      "mask_pixels": 6948
+    },
+    "C07": {
+      "file": "execution_c2/07.png",
+      "label": "apple",
+      "sha256": "7815c8346f22821f94509a04827d8da6b21076ca07149c129c53fd6d6998dcc2",
+      "box": [
+        357,
+        161,
+        443,
+        246
+      ],
+      "mask_pixels": 5694
+    },
+    "C08": {
+      "file": "execution_c2/08.png",
+      "label": "apple",
+      "sha256": "a142e24b4c813572ba39956fb3ac0395d117355fc0d6cf0f6a4bdf1b9699d208",
+      "box": [
+        363,
+        134,
+        450,
+        220
+      ],
+      "mask_pixels": 5874
+    },
+    "C10": {
+      "file": "execution_c2/10.png",
+      "label": "cup",
+      "sha256": "bb58d96cd3ccd750fbdfc111a4a5ba9403ff2f656358ef987531b6d1c4b49cad",
+      "box": [
+        331,
+        150,
+        453,
+        273
+      ],
+      "mask_pixels": 11684
+    },
+    "C11": {
+      "file": "execution_c2/11.png",
+      "label": "cup",
+      "sha256": "62b009b27e893b5c4b7dec4c0261870fcf061a8ff6d4c962583a7ba0aa2b401c",
+      "box": [
+        331,
+        150,
+        453,
+        273
+      ],
+      "mask_pixels": 11698
+    },
+    "C12": {
+      "file": "execution_c2/12.png",
+      "label": "apple",
+      "sha256": "46cbf3856d967872e69e4ad1b56f5f65127687ad61b3f199270ef10309625ff5",
+      "box": [
+        358,
+        149,
+        453,
+        243
+      ],
+      "mask_pixels": 7059
+    },
+    "C13": {
+      "file": "execution_c2/13.png",
+      "label": "bottle",
+      "sha256": "a9983392fa4ac4bd48ce3c5724b2cf438f145ff77685d25739a1c33d0c775d6b",
+      "box": [
+        225,
+        157,
+        452,
+        222
+      ],
+      "mask_pixels": 12685
+    },
+    "C14": {
+      "file": "execution_c2/14.png",
+      "label": "cup",
+      "sha256": "14b6cd4649c4a518beee2fa32e0dbddb3898f0283163951dacd3da154376f4c2",
+      "box": [
+        336,
+        150,
+        458,
+        273
+      ],
+      "mask_pixels": 11797
+    },
+    "C15": {
+      "file": "execution_c2/15.png",
+      "label": "bottle",
+      "sha256": "4616c3572c5f05daa71c3d58808cde43e8f968173a89c9e60b7839a82f3f53ab",
+      "box": [
+        220,
+        162,
+        451,
+        228
+      ],
+      "mask_pixels": 13132
+    },
+    "C17": {
+      "file": "execution_c2/17.png",
+      "label": "bottle",
+      "sha256": "c6092fecf36cf08cdb0e2cfe2bfa82952a61f0c585a1c65637795a3a5d7c0547",
+      "box": [
+        218,
+        163,
+        448,
+        229
+      ],
+      "mask_pixels": 12918
+    },
+    "C18": {
+      "file": "execution_c2/18.png",
+      "label": "bottle",
+      "sha256": "5e15ad92f18fa9a2f58f71bb3fcd0a36ab9278f44cf3d5c8d5a12fb563e92646",
+      "box": [
+        215,
+        163,
+        457,
+        232
+      ],
+      "mask_pixels": 14367
+    },
+    "C19": {
+      "file": "execution_c2/19.png",
+      "label": "apple",
+      "sha256": "a3c651af9241cf46a69913139c14bfe9e190619ef5e5e921f6fec88ed407f0f0",
+      "box": [
+        363,
+        149,
+        451,
+        236
+      ],
+      "mask_pixels": 6000
+    },
+    "C20": {
+      "file": "execution_c2/20.png",
+      "label": "apple",
+      "sha256": "1edfb66b19add2c99f71bf43784d30a18c888ef537ffa1b2b830b4967eee8aba",
+      "box": [
+        362,
+        146,
+        449,
+        233
+      ],
+      "mask_pixels": 5860
+    },
+    "C21": {
+      "file": "execution_c2/21.png",
+      "label": "bottle",
+      "sha256": "c962f6481f7a6cbd9c5badc22a014cf547bbcfefdf4e984b658c790c5d7ab1c9",
+      "box": [
+        227,
+        160,
+        454,
+        225
+      ],
+      "mask_pixels": 12689
+    },
+    "C22": {
+      "file": "execution_c2/22.png",
+      "label": "bottle",
+      "sha256": "72af2162a1ec0e3e7defe0fc76a5ae6e8b9495d18cc62858dc81c22d10f51a61",
+      "box": [
+        221,
+        142,
+        448,
+        208
+      ],
+      "mask_pixels": 12673
+    },
+    "C23": {
+      "file": "execution_c2/23.png",
+      "label": "apple",
+      "sha256": "2ebed069c6365f391906c2f5b9de1b32df0daf1701baa15e28505cf74f6d7a10",
+      "box": [
+        360,
+        146,
+        448,
+        233
+      ],
+      "mask_pixels": 6038
+    },
+    "C24": {
+      "file": "execution_c2/24.png",
+      "label": "apple",
+      "sha256": "da7ed40ae9f71cb75bcf6cc46b644cd51d2898403bb698b87913b3c2a1811464",
+      "box": [
+        357,
+        148,
+        447,
+        236
+      ],
+      "mask_pixels": 6171
+    },
+    "C25": {
+      "file": "execution_c2/25.png",
+      "label": "bottle",
+      "sha256": "d7a8e7d3690eb5ae2e8c240fab069331ba48c3b5c12f40664e798299aef3c1ce",
+      "box": [
+        226,
+        167,
+        454,
+        233
+      ],
+      "mask_pixels": 12864
+    },
+    "C26": {
+      "file": "execution_c2/26.png",
+      "label": "cup",
+      "sha256": "aa879465fa633d737bea0c7cc9f64b5116be21ec53e4501adbfc1addead0215e",
+      "box": [
+        339,
+        156,
+        458,
+        276
+      ],
+      "mask_pixels": 11286
+    },
+    "C27": {
+      "file": "execution_c2/27.png",
+      "label": "apple",
+      "sha256": "df1e1bb75db0307aa90400dd321246ba028ea9096fa7565f1d57ad5416a5464c",
+      "box": [
+        356,
+        151,
+        446,
+        240
+      ],
+      "mask_pixels": 6275
+    },
+    "C28": {
+      "file": "execution_c2/28.png",
+      "label": "cup",
+      "sha256": "b5d115660cc4be6495a6a9805dcf816ffe58bab23899d19bd4b49aab1f1637e6",
+      "box": [
+        333,
+        154,
+        454,
+        277
+      ],
+      "mask_pixels": 11689
+    },
+    "C29": {
+      "file": "execution_c2/29.png",
+      "label": "apple",
+      "sha256": "eeb52d6a47113848c110fb8c08286d2c16dbe3e30d97b65bce3010da587e2df5",
+      "box": [
+        355,
+        164,
+        443,
+        251
+      ],
+      "mask_pixels": 6042
+    },
+    "C30": {
+      "file": "execution_c2/30.png",
+      "label": "cup",
+      "sha256": "8fe2751da35ae8e95b8a056cfb3c6cb6a88b3b03f29e31eb08353ff65cda1c56",
+      "box": [
+        332,
+        151,
+        456,
+        276
+      ],
+      "mask_pixels": 12126
+    },
+    "C31": {
+      "file": "execution_c2/31.png",
+      "label": "bottle",
+      "sha256": "672260917fe0af1704c57074ed7271c9bd693469fd79af6fa31123cb5cc8cb5a",
+      "box": [
+        221,
+        161,
+        451,
+        227
+      ],
+      "mask_pixels": 12900
+    },
+    "C32": {
+      "file": "execution_c2/32.png",
+      "label": "apple",
+      "sha256": "8f076dd4a4912ce2f165c5492fb2d8d792791b1fb2494c773eab140e57bdfae4",
+      "box": [
+        356,
+        150,
+        446,
+        239
+      ],
+      "mask_pixels": 6289
+    },
+    "C35": {
+      "file": "execution_c2/35.png",
+      "label": "cup",
+      "sha256": "c794c26073486993a12ff901af53989b6ab3b3c9f4a377a08df02815c80a8652",
+      "box": [
+        337,
+        149,
+        457,
+        271
+      ],
+      "mask_pixels": 11497
+    },
+    "C37": {
+      "file": "execution_c2/37.png",
+      "label": "apple",
+      "sha256": "5d6f249733d3955f860b1dfeeb2b7f022fd76db781c946243042245c37bcd931",
+      "box": [
+        359,
+        150,
+        447,
+        237
+      ],
+      "mask_pixels": 6044
+    },
+    "C41": {
+      "file": "execution_c2/41.png",
+      "label": "bottle",
+      "sha256": "a9e4af5c2a19977335a610e2da0c83fc86d8534a8ca3269c3968bcd7c55f6e70",
+      "box": [
+        231,
+        156,
+        455,
+        220
+      ],
+      "mask_pixels": 12369
+    },
+    "C44": {
+      "file": "execution_c2/44.png",
+      "label": "bottle",
+      "sha256": "91860a79495cc062c340a4babaec40a32b763334bc7215a39fbe351d3734a1c2",
+      "box": [
+        219,
+        162,
+        451,
+        228
+      ],
+      "mask_pixels": 13240
+    },
+    "C45": {
+      "file": "execution_c2/45.png",
+      "label": "apple",
+      "sha256": "d061bf70869a32f0eed1bb6cae696a6763cee346b7e0f3d86f2d68c9bc5527ad",
+      "box": [
+        355,
+        133,
+        442,
+        220
+      ],
+      "mask_pixels": 5981
+    },
+    "C46": {
+      "file": "execution_c2/46.png",
+      "label": "bottle",
+      "sha256": "6b0f9e0fa4add5184bca48f9352c0f482fd5e9d4ab01c1453f37653c41bb2c36",
+      "box": [
+        232,
+        161,
+        456,
+        225
+      ],
+      "mask_pixels": 12370
+    },
+    "C47": {
+      "file": "execution_c2/47.png",
+      "label": "apple",
+      "sha256": "1f86757fde985eefd7b7fedebe616db160f4aed13ed67c44c674b83e5296b7c9",
+      "box": [
+        356,
+        155,
+        450,
+        248
+      ],
+      "mask_pixels": 6902
+    },
+    "C48": {
+      "file": "execution_c2/48.png",
+      "label": "apple",
+      "sha256": "15cc8ca4bd20a127127d235a953d5487e47f3e138a8bef8066355f0c3cc5f4ac",
+      "box": [
+        356,
+        150,
+        446,
+        240
+      ],
+      "mask_pixels": 6324
+    },
+    "C51": {
+      "file": "execution_c2/51.png",
+      "label": "bottle",
+      "sha256": "9606408055daff620c15305e5a0b7bded732556d816ce5a12907cb9bd30fcf71",
+      "box": [
+        220,
+        161,
+        450,
+        227
+      ],
+      "mask_pixels": 12954
+    },
+    "C52": {
+      "file": "execution_c2/52.png",
+      "label": "bottle",
+      "sha256": "891b3887e0269c3740681354b302dd851527ae233e6e5da040099353d2ad8ed2",
+      "box": [
+        214,
+        152,
+        457,
+        221
+      ],
+      "mask_pixels": 14424
+    },
+    "C53": {
+      "file": "execution_c2/53.png",
+      "label": "apple",
+      "sha256": "a4243185186815b840fbed6529b4cf6a0f817966b11ebbb419e10cd37af91c4e",
+      "box": [
+        355,
+        157,
+        444,
+        245
+      ],
+      "mask_pixels": 6134
+    },
+    "C54": {
+      "file": "execution_c2/54.png",
+      "label": "cup",
+      "sha256": "49daeda59873c2b88e6f6ea5275f5b0ea32514de863e6dbd9cdf747f4d6773ca",
+      "box": [
+        333,
+        151,
+        454,
+        274
+      ],
+      "mask_pixels": 11761
+    },
+    "C55": {
+      "file": "execution_c2/55.png",
+      "label": "apple",
+      "sha256": "be6d3852002380f98cc0ffa7d6fb29642c6a515af20ada6ff1f23db5cae81606",
+      "box": [
+        355,
+        147,
+        444,
+        235
+      ],
+      "mask_pixels": 6143
+    },
+    "C56": {
+      "file": "execution_c2/56.png",
+      "label": "bottle",
+      "sha256": "9246e23162ac2629a88105e3173028afcc2398fc0b4c69c509c7681139d5e366",
+      "box": [
+        220,
+        156,
+        450,
+        222
+      ],
+      "mask_pixels": 13035
+    },
+    "C57": {
+      "file": "execution_c2/57.png",
+      "label": "cup",
+      "sha256": "ebd116773f525135c099d2843e1df31c988184d4c7560b1c5c1206bcd480b600",
+      "box": [
+        333,
+        149,
+        454,
+        272
+      ],
+      "mask_pixels": 11741
+    },
+    "C58": {
+      "file": "execution_c2/58.png",
+      "label": "apple",
+      "sha256": "ab8c87133f8d1f4e579f7a18060ba069377e93321891cc2b07228b39c265f496",
+      "box": [
+        356,
+        135,
+        453,
+        231
+      ],
+      "mask_pixels": 7261
+    },
+    "C59": {
+      "file": "execution_c2/59.png",
+      "label": "apple",
+      "sha256": "046d9e8f8c1f8ea60064d59d5889b39581780b295211b515ac3e1c5becd86614",
+      "box": [
+        359,
+        149,
+        449,
+        237
+      ],
+      "mask_pixels": 6183
+    },
+    "C60": {
+      "file": "execution_c2/60.png",
+      "label": "bottle",
+      "sha256": "9185b431684ede356332d44ad024f57f50a4836f912cb994e16f4f3bca038803",
+      "box": [
+        217,
+        163,
+        452,
+        230
+      ],
+      "mask_pixels": 13584
+    }
+  },
+  "excluded": [
+    [
+      "C09",
+      "no observation scheduled or reached"
+    ],
+    [
+      "C16",
+      "no observation scheduled or reached"
+    ],
+    [
+      "C33",
+      "no observation scheduled or reached"
+    ],
+    [
+      "C34",
+      "no observation scheduled or reached"
+    ],
+    [
+      "C36",
+      "no observation scheduled or reached"
+    ],
+    [
+      "C38",
+      "no observation scheduled or reached"
+    ],
+    [
+      "C39",
+      "no observation scheduled or reached"
+    ],
+    [
+      "C40",
+      "no observation scheduled or reached"
+    ],
+    [
+      "C42",
+      "no observation scheduled or reached"
+    ],
+    [
+      "C43",
+      "no observation scheduled or reached"
+    ],
+    [
+      "C49",
+      "no observation scheduled or reached"
+    ],
+    [
+      "C50",
+      "no observation scheduled or reached"
+    ]
+  ]
+}

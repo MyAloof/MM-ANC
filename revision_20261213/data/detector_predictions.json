@@ -1,0 +1,8161 @@
+{
+ "YOLOv8n": {
+  "S01": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.43880119919776917,
+     "box": [
+      369.20574951171875,
+      180.83462524414062,
+      475.29974365234375,
+      285.6233215332031
+     ],
+     "iou": 0.9635301906833672
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S02": {
+   "predictions": [
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.17254774272441864,
+     "box": [
+      364.3973388671875,
+      163.52935791015625,
+      469.1204833984375,
+      268.3100891113281
+     ],
+     "iou": 0.9667393845442297
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.1189752072095871,
+     "box": [
+      364.1263427734375,
+      163.63717651367188,
+      468.9354248046875,
+      268.4650573730469
+     ],
+     "iou": 0.9643346266992684
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S03": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.22664137184619904,
+     "box": [
+      374.58282470703125,
+      212.4274139404297,
+      474.76861572265625,
+      311.71429443359375
+     ],
+     "iou": 0.9654036391930689
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S04": {
+   "predictions": [
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.10928350687026978,
+     "box": [
+      372.8385314941406,
+      177.54641723632812,
+      470.8411560058594,
+      275.0709228515625
+     ],
+     "iou": 0.9742973103623834
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S05": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.3291459083557129,
+     "box": [
+      364.22943115234375,
+      101.15573120117188,
+      471.92694091796875,
+      210.35360717773438
+     ],
+     "iou": 0.9644279554196086
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S06": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2648880183696747,
+     "box": [
+      376.0008850097656,
+      122.76268768310547,
+      483.7258605957031,
+      230.382568359375
+     ],
+     "iou": 0.960033203720793
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.14223061501979828,
+     "box": [
+      376.213623046875,
+      123.19574737548828,
+      483.8927001953125,
+      229.9398193359375
+     ],
+     "iou": 0.968322612499074
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S07": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.21387158334255219,
+     "box": [
+      363.61529541015625,
+      107.61514282226562,
+      470.59686279296875,
+      215.55734252929688
+     ],
+     "iou": 0.9729970195948878
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S08": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.32112497091293335,
+     "box": [
+      364.4841003417969,
+      190.30413818359375,
+      468.3393859863281,
+      293.353271484375
+     ],
+     "iou": 0.972043387960518
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S09": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.39312905073165894,
+     "box": [
+      363.978271484375,
+      158.13082885742188,
+      471.07080078125,
+      264.37933349609375
+     ],
+     "iou": 0.959711361364829
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S10": {
+   "predictions": [
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.11062230169773102,
+     "box": [
+      361.4647216796875,
+      139.982666015625,
+      460.477294921875,
+      239.2999267578125
+     ],
+     "iou": 0.9766457645895227
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.10181432217359543,
+     "box": [
+      361.2810363769531,
+      139.56454467773438,
+      460.9331359863281,
+      239.28817749023438
+     ],
+     "iou": 0.9664237783195951
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S11": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.1336749792098999,
+     "box": [
+      362.80084228515625,
+      111.97286224365234,
+      466.97686767578125,
+      216.01205444335938
+     ],
+     "iou": 0.9788354600450926
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S12": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.13539230823516846,
+     "box": [
+      357.4388732910156,
+      210.65609741210938,
+      464.9085388183594,
+      318.3003234863281
+     ],
+     "iou": 0.9712590837968025
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S13": {
+   "predictions": [
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.20972245931625366,
+     "box": [
+      365.24237060546875,
+      196.83807373046875,
+      473.14617919921875,
+      304.8011169433594
+     ],
+     "iou": 0.9601268961163486
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2054801732301712,
+     "box": [
+      364.805908203125,
+      196.83602905273438,
+      473.0643310546875,
+      304.64691162109375
+     ],
+     "iou": 0.9626064771415507
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S14": {
+   "predictions": [
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.22058320045471191,
+     "box": [
+      374.47381591796875,
+      101.41468811035156,
+      481.12786865234375,
+      208.4123992919922
+     ],
+     "iou": 0.9661103787218849
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.20793113112449646,
+     "box": [
+      374.15283203125,
+      101.44754028320312,
+      480.8392333984375,
+      208.41696166992188
+     ],
+     "iou": 0.9660728681941747
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S15": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.305058091878891,
+     "box": [
+      359.98028564453125,
+      132.77882385253906,
+      461.52056884765625,
+      233.7265167236328
+     ],
+     "iou": 0.9658294117111844
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.12439633160829544,
+     "box": [
+      360.2977294921875,
+      132.14280700683594,
+      461.08819580078125,
+      233.6399688720703
+     ],
+     "iou": 0.9677470179629529
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S16": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2775934338569641,
+     "box": [
+      369.89642333984375,
+      158.32571411132812,
+      477.77618408203125,
+      264.389404296875
+     ],
+     "iou": 0.9634573558998561
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.14843733608722687,
+     "box": [
+      370.39385986328125,
+      158.53387451171875,
+      477.56219482421875,
+      264.5794372558594
+     ],
+     "iou": 0.9700189535925459
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S17": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.22688332200050354,
+     "box": [
+      362.26776123046875,
+      115.25160217285156,
+      469.120361328125,
+      222.90309143066406
+     ],
+     "iou": 0.9675870061707358
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S18": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2140321433544159,
+     "box": [
+      367.175048828125,
+      120.9504165649414,
+      479.6168212890625,
+      232.38699340820312
+     ],
+     "iou": 0.9655928272579748
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.12589149177074432,
+     "box": [
+      367.74847412109375,
+      120.97168731689453,
+      479.30352783203125,
+      232.456298828125
+     ],
+     "iou": 0.9728486986046052
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S19": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.38334885239601135,
+     "box": [
+      374.8108825683594,
+      155.55148315429688,
+      480.4997863769531,
+      260.7286376953125
+     ],
+     "iou": 0.9729168231610557
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.22834044694900513,
+     "box": [
+      375.361328125,
+      155.99697875976562,
+      480.7899169921875,
+      260.29534912109375
+     ],
+     "iou": 0.9768460176227255
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S20": {
+   "predictions": [
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.24286088347434998,
+     "box": [
+      373.27215576171875,
+      163.80709838867188,
+      476.37640380859375,
+      265.8448181152344
+     ],
+     "iou": 0.9600283759453797
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.18081696331501007,
+     "box": [
+      373.20159912109375,
+      163.64556884765625,
+      475.97613525390625,
+      265.8094177246094
+     ],
+     "iou": 0.9619192202036826
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S21": {
+   "predictions": [
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.21603447198867798,
+     "box": [
+      370.5221862792969,
+      200.42413330078125,
+      468.6642150878906,
+      298.01556396484375
+     ],
+     "iou": 0.9621186280558487
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.19522732496261597,
+     "box": [
+      370.3961181640625,
+      200.22006225585938,
+      468.64337158203125,
+      298.3113708496094
+     ],
+     "iou": 0.9561904307194251
+    },
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.10805220901966095,
+     "box": [
+      370.2861328125,
+      200.29144287109375,
+      468.93621826171875,
+      298.3931884765625
+     ],
+     "iou": 0.9521845679294256
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S22": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.41591113805770874,
+     "box": [
+      371.1657409667969,
+      142.42221069335938,
+      479.3160095214844,
+      249.02456665039062
+     ],
+     "iou": 0.9653854728308832
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S23": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.18415045738220215,
+     "box": [
+      367.49627685546875,
+      99.44194030761719,
+      480.05657958984375,
+      212.7902374267578
+     ],
+     "iou": 0.9657077243397296
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S24": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.15715503692626953,
+     "box": [
+      365.89794921875,
+      166.01553344726562,
+      475.4376220703125,
+      275.0610656738281
+     ],
+     "iou": 0.9584077230266095
+    },
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.14940990507602692,
+     "box": [
+      366.26495361328125,
+      166.2908935546875,
+      475.319580078125,
+      274.6410217285156
+     ],
+     "iou": 0.9641804365475036
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.14595773816108704,
+     "box": [
+      366.47314453125,
+      166.1575927734375,
+      475.28955078125,
+      274.9542236328125
+     ],
+     "iou": 0.9586874809160795
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S25": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.23490111529827118,
+     "box": [
+      376.10601806640625,
+      204.89593505859375,
+      479.76214599609375,
+      307.99591064453125
+     ],
+     "iou": 0.9544355947698688
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S26": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.3560602068901062,
+     "box": [
+      368.2261047363281,
+      148.55105590820312,
+      476.5933532714844,
+      256.4265441894531
+     ],
+     "iou": 0.9520819751431515
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S27": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.25400301814079285,
+     "box": [
+      361.6378173828125,
+      196.96823120117188,
+      460.2633056640625,
+      295.1933898925781
+     ],
+     "iou": 0.9612382892188222
+    },
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.12459216266870499,
+     "box": [
+      361.8055419921875,
+      196.42169189453125,
+      460.2142333984375,
+      294.50665283203125
+     ],
+     "iou": 0.9647328947955184
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.10342424362897873,
+     "box": [
+      362.01055908203125,
+      197.06082153320312,
+      460.51776123046875,
+      294.5672302246094
+     ],
+     "iou": 0.9692787976384295
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S28": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.14068706333637238,
+     "box": [
+      363.08258056640625,
+      146.29470825195312,
+      467.43328857421875,
+      250.73007202148438
+     ],
+     "iou": 0.9718740712986528
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S29": {
+   "predictions": [
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.17856177687644958,
+     "box": [
+      366.29022216796875,
+      159.52682495117188,
+      475.61822509765625,
+      267.7894287109375
+     ],
+     "iou": 0.9711606655243866
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.15908926725387573,
+     "box": [
+      365.7513427734375,
+      159.68408203125,
+      475.70928955078125,
+      267.9703369140625
+     ],
+     "iou": 0.9705269010711887
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S30": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.289224237203598,
+     "box": [
+      374.5294189453125,
+      127.39305877685547,
+      480.530029296875,
+      232.63165283203125
+     ],
+     "iou": 0.9789020431784594
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.19525249302387238,
+     "box": [
+      375.0164794921875,
+      127.46978759765625,
+      480.843505859375,
+      232.700927734375
+     ],
+     "iou": 0.9802723891633711
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S31": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.13969260454177856,
+     "box": [
+      367.0908203125,
+      145.65780639648438,
+      469.930419921875,
+      248.13308715820312
+     ],
+     "iou": 0.9679730223513346
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S32": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.22415925562381744,
+     "box": [
+      358.46527099609375,
+      181.13479614257812,
+      467.5875244140625,
+      290.9351806640625
+     ],
+     "iou": 0.9644736043395422
+    },
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.12492477893829346,
+     "box": [
+      358.7032470703125,
+      181.66131591796875,
+      467.02874755859375,
+      290.3674621582031
+     ],
+     "iou": 0.9813472937314549
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S33": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.223129004240036,
+     "box": [
+      378.0736083984375,
+      175.09359741210938,
+      483.4656982421875,
+      279.50811767578125
+     ],
+     "iou": 0.9718959875451078
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S34": {
+   "predictions": [
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.14300328493118286,
+     "box": [
+      372.857666015625,
+      142.08627319335938,
+      471.5299072265625,
+      240.16287231445312
+     ],
+     "iou": 0.9805544621502168
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S35": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.4063962697982788,
+     "box": [
+      363.48370361328125,
+      158.25775146484375,
+      471.60162353515625,
+      265.939208984375
+     ],
+     "iou": 0.9650159015787007
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S36": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.1986771523952484,
+     "box": [
+      361.46954345703125,
+      146.4281005859375,
+      461.27777099609375,
+      246.09494018554688
+     ],
+     "iou": 0.9556102065119846
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S37": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.35570210218429565,
+     "box": [
+      365.60540771484375,
+      221.7518310546875,
+      469.30767822265625,
+      325.1241455078125
+     ],
+     "iou": 0.9800424589815159
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S38": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.19263781607151031,
+     "box": [
+      365.16839599609375,
+      162.10516357421875,
+      468.15765380859375,
+      264.4844055175781
+     ],
+     "iou": 0.9673782835633269
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S39": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.4228755533695221,
+     "box": [
+      364.48162841796875,
+      183.64910888671875,
+      473.38702392578125,
+      291.80908203125
+     ],
+     "iou": 0.9718822566408671
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S40": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2604963481426239,
+     "box": [
+      372.911865234375,
+      119.99212646484375,
+      472.274169921875,
+      219.78866577148438
+     ],
+     "iou": 0.9684334712762129
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S41": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.15445831418037415,
+     "box": [
+      363.100830078125,
+      135.81564331054688,
+      468.569091796875,
+      242.06100463867188
+     ],
+     "iou": 0.9633302182576242
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.1037774533033371,
+     "box": [
+      363.489501953125,
+      135.92880249023438,
+      468.681396484375,
+      241.84829711914062
+     ],
+     "iou": 0.9617853297588649
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S42": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.21360360085964203,
+     "box": [
+      359.13067626953125,
+      188.04281616210938,
+      458.80340576171875,
+      287.81524658203125
+     ],
+     "iou": 0.9558965782016596
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S43": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.14900021255016327,
+     "box": [
+      359.03558349609375,
+      108.12871551513672,
+      465.42218017578125,
+      215.0751953125
+     ],
+     "iou": 0.9597745468483327
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S44": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.17240849137306213,
+     "box": [
+      369.636962890625,
+      197.66360473632812,
+      475.37060546875,
+      301.9712829589844
+     ],
+     "iou": 0.9618426670763408
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.1386231929063797,
+     "box": [
+      369.81988525390625,
+      197.37637329101562,
+      475.24847412109375,
+      301.9521484375
+     ],
+     "iou": 0.9621527489997449
+    },
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.12622305750846863,
+     "box": [
+      369.49658203125,
+      197.82952880859375,
+      475.3179931640625,
+      301.77789306640625
+     ],
+     "iou": 0.9643669160256614
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S45": {
+   "predictions": [
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.26862186193466187,
+     "box": [
+      371.6954650878906,
+      137.08560180664062,
+      470.4328308105469,
+      235.57083129882812
+     ],
+     "iou": 0.9674859598676364
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.1238836795091629,
+     "box": [
+      371.6678161621094,
+      137.14154052734375,
+      470.2325134277344,
+      235.94000244140625
+     ],
+     "iou": 0.9661081211105865
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S46": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.4207150936126709,
+     "box": [
+      365.0573425292969,
+      117.87702178955078,
+      477.3871154785156,
+      229.9710693359375
+     ],
+     "iou": 0.9522297611943344
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S47": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2615456283092499,
+     "box": [
+      363.67596435546875,
+      179.61477661132812,
+      469.39862060546875,
+      285.8840637207031
+     ],
+     "iou": 0.9626107125296268
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S48": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.20184209942817688,
+     "box": [
+      361.9333190917969,
+      186.09136962890625,
+      460.9685974121094,
+      284.65643310546875
+     ],
+     "iou": 0.9738338752491714
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S49": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.14589105546474457,
+     "box": [
+      365.6644287109375,
+      135.80014038085938,
+      472.825439453125,
+      243.4168701171875
+     ],
+     "iou": 0.9559223434549464
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.1294713020324707,
+     "box": [
+      366.2247314453125,
+      135.80767822265625,
+      472.88720703125,
+      243.27215576171875
+     ],
+     "iou": 0.9577590256828196
+    },
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.10342168062925339,
+     "box": [
+      365.99542236328125,
+      135.74871826171875,
+      472.93768310546875,
+      243.075927734375
+     ],
+     "iou": 0.9604615997833841
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S50": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2407034933567047,
+     "box": [
+      368.5753173828125,
+      95.1013412475586,
+      480.1102294921875,
+      207.21078491210938
+     ],
+     "iou": 0.9588841860655286
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C01": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C02": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C03": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C04": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.30418696999549866,
+     "box": [
+      359.49810791015625,
+      142.5255126953125,
+      448.712890625,
+      231.93075561523438
+     ],
+     "iou": 0.9598472283478757
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.18835896253585815,
+     "box": [
+      359.7308654785156,
+      142.5986328125,
+      448.9651184082031,
+      231.55343627929688
+     ],
+     "iou": 0.9644971044885434
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C05": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.24410898983478546,
+     "box": [
+      357.414794921875,
+      169.25872802734375,
+      444.86328125,
+      256.07421875
+     ],
+     "iou": 0.9628704441156135
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.21269510686397552,
+     "box": [
+      357.141357421875,
+      169.04421997070312,
+      444.81353759765625,
+      256.2104797363281
+     ],
+     "iou": 0.9565488619743749
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C06": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.26036155223846436,
+     "box": [
+      361.1402587890625,
+      158.3075714111328,
+      456.7850341796875,
+      254.07460021972656
+     ],
+     "iou": 0.9720930790405606
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C07": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.321328341960907,
+     "box": [
+      356.6396484375,
+      160.22305297851562,
+      443.6444091796875,
+      247.20443725585938
+     ],
+     "iou": 0.9659353161455149
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.2584690749645233,
+     "box": [
+      356.711669921875,
+      160.29678344726562,
+      444.135498046875,
+      246.70565795898438
+     ],
+     "iou": 0.9676743045528604
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C08": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.19511811435222626,
+     "box": [
+      362.8168640136719,
+      132.97097778320312,
+      451.1365051269531,
+      221.02981567382812
+     ],
+     "iou": 0.9620274373391754
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.18748268485069275,
+     "box": [
+      363.14776611328125,
+      133.10931396484375,
+      451.2652587890625,
+      221.4437255859375
+     ],
+     "iou": 0.9580296259524437
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C10": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C11": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C12": {
+   "predictions": [
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.21860617399215698,
+     "box": [
+      357.4974060058594,
+      147.92344665527344,
+      453.5976257324219,
+      244.0769500732422
+     ],
+     "iou": 0.9664112246915113
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.12543661892414093,
+     "box": [
+      357.6192626953125,
+      147.80606079101562,
+      453.3253173828125,
+      244.40682983398438
+     ],
+     "iou": 0.9658984328707342
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C13": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C14": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C15": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C17": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C18": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C19": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.24736814200878143,
+     "box": [
+      362.86322021484375,
+      148.052978515625,
+      451.99505615234375,
+      237.0887451171875
+     ],
+     "iou": 0.9647273039560954
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.11173935979604721,
+     "box": [
+      363.2552490234375,
+      148.32449340820312,
+      452.04931640625,
+      237.41726684570312
+     ],
+     "iou": 0.9622691710064418
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C20": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2896098494529724,
+     "box": [
+      361.9358825683594,
+      145.83062744140625,
+      450.0641174316406,
+      234.3970947265625
+     ],
+     "iou": 0.9697373244336004
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.13693368434906006,
+     "box": [
+      362.33935546875,
+      146.018310546875,
+      449.9119873046875,
+      233.97592163085938
+     ],
+     "iou": 0.974669476912591
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C21": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C22": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C23": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.26498571038246155,
+     "box": [
+      359.73779296875,
+      145.5843505859375,
+      448.9779052734375,
+      235.03961181640625
+     ],
+     "iou": 0.9590382489712812
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.17463339865207672,
+     "box": [
+      359.8716735839844,
+      145.7637939453125,
+      449.1882019042969,
+      234.73968505859375
+     ],
+     "iou": 0.9633802629505417
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C24": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2707802951335907,
+     "box": [
+      357.49542236328125,
+      147.25650024414062,
+      447.60614013671875,
+      237.49215698242188
+     ],
+     "iou": 0.9634982820192308
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.12859468162059784,
+     "box": [
+      357.14862060546875,
+      147.39366149902344,
+      447.46185302734375,
+      237.33827209472656
+     ],
+     "iou": 0.9718119200637224
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C25": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C26": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C27": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.23205243051052094,
+     "box": [
+      355.9984130859375,
+      150.00030517578125,
+      447.1209716796875,
+      240.67425537109375
+     ],
+     "iou": 0.9694470074073304
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.1359800398349762,
+     "box": [
+      355.8968200683594,
+      150.23312377929688,
+      446.7634582519531,
+      240.5137939453125
+     ],
+     "iou": 0.9764123889103895
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C28": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C29": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.4243292808532715,
+     "box": [
+      354.5421142578125,
+      162.80609130859375,
+      443.86724853515625,
+      252.18255615234375
+     ],
+     "iou": 0.9589701173910359
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.16274797916412354,
+     "box": [
+      354.7088623046875,
+      163.11395263671875,
+      444.21612548828125,
+      252.16094970703125
+     ],
+     "iou": 0.9605597139319545
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C30": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C31": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C32": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.20336879789829254,
+     "box": [
+      355.8957214355469,
+      149.7677001953125,
+      446.9251403808594,
+      240.53244018554688
+     ],
+     "iou": 0.9694682211704326
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.1552249938249588,
+     "box": [
+      355.80645751953125,
+      149.97293090820312,
+      446.54937744140625,
+      240.36532592773438
+     ],
+     "iou": 0.9765351331948661
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C35": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C37": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.28896453976631165,
+     "box": [
+      358.1180114746094,
+      148.86679077148438,
+      447.5918273925781,
+      238.86102294921875
+     ],
+     "iou": 0.9508046326561178
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.13488593697547913,
+     "box": [
+      358.17047119140625,
+      149.23721313476562,
+      447.52850341796875,
+      238.56393432617188
+     ],
+     "iou": 0.9591508921691895
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C41": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C44": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C45": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.3381977379322052,
+     "box": [
+      354.5707702636719,
+      131.52792358398438,
+      443.2091369628906,
+      220.92135620117188
+     ],
+     "iou": 0.9552370225765966
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.16785484552383423,
+     "box": [
+      354.55621337890625,
+      132.0662841796875,
+      443.505126953125,
+      220.8082275390625
+     ],
+     "iou": 0.9588902929144184
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C46": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C47": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.35541191697120667,
+     "box": [
+      355.3436279296875,
+      153.82803344726562,
+      450.6177978515625,
+      249.42892456054688
+     ],
+     "iou": 0.9597844028209852
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C48": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.20696713030338287,
+     "box": [
+      355.9405822753906,
+      149.86599731445312,
+      447.0939636230469,
+      241.22274780273438
+     ],
+     "iou": 0.9726835962800674
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.17313796281814575,
+     "box": [
+      355.835693359375,
+      150.12026977539062,
+      446.702392578125,
+      240.99099731445312
+     ],
+     "iou": 0.9783777497423168
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C51": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C52": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C53": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.25180184841156006,
+     "box": [
+      354.9280090332031,
+      155.824462890625,
+      445.0827331542969,
+      245.79052734375
+     ],
+     "iou": 0.9656182544966926
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.12416208535432816,
+     "box": [
+      355.0711669921875,
+      155.6955108642578,
+      445.093017578125,
+      245.65611267089844
+     ],
+     "iou": 0.9655822120890711
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C54": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C55": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.259586364030838,
+     "box": [
+      355.1722412109375,
+      146.68499755859375,
+      445.141357421875,
+      236.4498291015625
+     ],
+     "iou": 0.9660895364256442
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.14022387564182281,
+     "box": [
+      355.36602783203125,
+      146.59030151367188,
+      445.05517578125,
+      236.31008911132812
+     ],
+     "iou": 0.9654278147751806
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C56": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C57": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C58": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2288939505815506,
+     "box": [
+      355.9925537109375,
+      134.14480590820312,
+      453.0072021484375,
+      232.28610229492188
+     ],
+     "iou": 0.9780337971906411
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.16320134699344635,
+     "box": [
+      356.09222412109375,
+      134.42788696289062,
+      453.11651611328125,
+      232.17788696289062
+     ],
+     "iou": 0.980002948249825
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C59": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.1915728896856308,
+     "box": [
+      359.18414306640625,
+      148.19161987304688,
+      449.23431396484375,
+      238.75418090820312
+     ],
+     "iou": 0.9672535947581896
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.1788971722126007,
+     "box": [
+      359.2898254394531,
+      148.27059936523438,
+      449.6061096191406,
+      238.76962280273438
+     ],
+     "iou": 0.9628560428707075
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C60": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  }
+ },
+ "YOLOv8s": {
+  "S01": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S02": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S03": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S04": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S05": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S06": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S07": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S08": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S09": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S10": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S11": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S12": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S13": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S14": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S15": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S16": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S17": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S18": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S19": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S20": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S21": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S22": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S23": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S24": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S25": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S26": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S27": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S28": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S29": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S30": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S31": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S32": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S33": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S34": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S35": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S36": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S37": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S38": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S39": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S40": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S41": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S42": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S43": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S44": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S45": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S46": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S47": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S48": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S49": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S50": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C01": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C02": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C03": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C04": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C05": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C06": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C07": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C08": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C10": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C11": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C12": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C13": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C14": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C15": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C17": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C18": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C19": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C20": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C21": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C22": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C23": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C24": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C25": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C26": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C27": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C28": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C29": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C30": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C31": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C32": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C35": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C37": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C41": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C44": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C45": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C46": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C47": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C48": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C51": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C52": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C53": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C54": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C55": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C56": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C57": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C58": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C59": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C60": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  }
+ },
+ "YOLOv8m": {
+  "S01": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.19724643230438232,
+     "box": [
+      369.9541931152344,
+      180.95693969726562,
+      475.5522766113281,
+      284.299072265625
+     ],
+     "iou": 0.9816057831008331
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S02": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S03": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.19393257796764374,
+     "box": [
+      375.19134521484375,
+      213.04318237304688,
+      474.58636474609375,
+      310.8672790527344
+     ],
+     "iou": 0.9811810595769679
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S04": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.23878620564937592,
+     "box": [
+      373.32275390625,
+      177.98428344726562,
+      470.413330078125,
+      273.2097473144531
+     ],
+     "iou": 0.9841478960535059
+    },
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.10634496062994003,
+     "box": [
+      373.5255126953125,
+      121.61273193359375,
+      507.7440185546875,
+      357.5201110839844
+     ],
+     "iou": 0.292037331375335
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S05": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.10592903941869736,
+     "box": [
+      365.00848388671875,
+      101.72476196289062,
+      471.789794921875,
+      208.112548828125
+     ],
+     "iou": 0.9818276810169841
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S06": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.19476701319217682,
+     "box": [
+      376.79107666015625,
+      123.25082397460938,
+      484.22772216796875,
+      228.706787109375
+     ],
+     "iou": 0.9769388249620924
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S07": {
+   "predictions": [
+    {
+     "label": "refrigerator",
+     "mapped": "refrigerator",
+     "confidence": 0.11831145733594894,
+     "box": [
+      364.08331298828125,
+      43.620025634765625,
+      513.8978271484375,
+      297.1048583984375
+     ],
+     "iou": 0.2955720759604559
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S08": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.2888597249984741,
+     "box": [
+      365.422119140625,
+      190.69894409179688,
+      468.0787353515625,
+      292.093017578125
+     ],
+     "iou": 0.9912891576677673
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S09": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.15511684119701385,
+     "box": [
+      364.785400390625,
+      158.5716552734375,
+      470.66943359375,
+      263.49493408203125
+     ],
+     "iou": 0.9829248370142255
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S10": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.160725399851799,
+     "box": [
+      361.9314270019531,
+      140.07861328125,
+      460.7384338378906,
+      237.91693115234375
+     ],
+     "iou": 0.9902094940741123
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S11": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.10131212323904037,
+     "box": [
+      363.3475341796875,
+      112.18846893310547,
+      466.6920166015625,
+      215.2647705078125
+     ],
+     "iou": 0.9856500082009326
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S12": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S13": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.28245124220848083,
+     "box": [
+      365.50958251953125,
+      197.24603271484375,
+      472.52227783203125,
+      303.3976135253906
+     ],
+     "iou": 0.9797093118949441
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S14": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.20207233726978302,
+     "box": [
+      374.7886657714844,
+      101.96636199951172,
+      480.8570251464844,
+      207.003662109375
+     ],
+     "iou": 0.9895760974750187
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S15": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.14298658072948456,
+     "box": [
+      361.273681640625,
+      133.0620880126953,
+      461.029541015625,
+      232.29087829589844
+     ],
+     "iou": 0.9934327195751455
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S16": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.1749580353498459,
+     "box": [
+      370.54766845703125,
+      158.73898315429688,
+      477.37493896484375,
+      263.5765380859375
+     ],
+     "iou": 0.9843287927269606
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S17": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S18": {
+   "predictions": [
+    {
+     "label": "refrigerator",
+     "mapped": "refrigerator",
+     "confidence": 0.15207110345363617,
+     "box": [
+      368.65899658203125,
+      58.537445068359375,
+      527.9888916015625,
+      321.2113037109375
+     ],
+     "iou": 0.28688283132866405
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S19": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.2866538166999817,
+     "box": [
+      375.3458557128906,
+      156.21844482421875,
+      480.5958557128906,
+      258.83203125
+     ],
+     "iou": 0.9873846993886659
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S20": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.2501792907714844,
+     "box": [
+      373.85577392578125,
+      164.24154663085938,
+      475.885009765625,
+      264.0233459472656
+     ],
+     "iou": 0.9873148033261617
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S21": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.3680223226547241,
+     "box": [
+      370.86932373046875,
+      200.51593017578125,
+      468.38226318359375,
+      296.25177001953125
+     ],
+     "iou": 0.9870940633507812
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S22": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S23": {
+   "predictions": [
+    {
+     "label": "refrigerator",
+     "mapped": "refrigerator",
+     "confidence": 0.14593514800071716,
+     "box": [
+      369.0206298828125,
+      29.42529296875,
+      528.5037841796875,
+      297.7244873046875
+     ],
+     "iou": 0.2845454795786328
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S24": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.1365240514278412,
+     "box": [
+      366.65496826171875,
+      166.67898559570312,
+      475.03021240234375,
+      272.7403564453125
+     ],
+     "iou": 0.9792073119761548
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S25": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.19978661835193634,
+     "box": [
+      377.1077880859375,
+      205.4044189453125,
+      479.237548828125,
+      305.52325439453125
+     ],
+     "iou": 0.9860154503504184
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S26": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.1492069959640503,
+     "box": [
+      368.83367919921875,
+      149.1148681640625,
+      476.62115478515625,
+      254.62646484375
+     ],
+     "iou": 0.9717835473139638
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S27": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S28": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S29": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.10049279779195786,
+     "box": [
+      366.4990539550781,
+      159.78729248046875,
+      475.5798034667969,
+      266.7294921875
+     ],
+     "iou": 0.9766516103930326
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S30": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.19141608476638794,
+     "box": [
+      375.0216064453125,
+      127.45050048828125,
+      480.7052001953125,
+      231.56350708007812
+     ],
+     "iou": 0.9837866469663669
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S31": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.1881893277168274,
+     "box": [
+      367.55126953125,
+      145.9141845703125,
+      469.652587890625,
+      247.16897583007812
+     ],
+     "iou": 0.9867242803517103
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S32": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S33": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.21880953013896942,
+     "box": [
+      378.81298828125,
+      175.19027709960938,
+      483.32672119140625,
+      278.3197937011719
+     ],
+     "iou": 0.9784281133292534
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S34": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.23969434201717377,
+     "box": [
+      373.34234619140625,
+      141.9832763671875,
+      471.08148193359375,
+      238.69964599609375
+     ],
+     "iou": 0.9924278103361648
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S35": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.11796382814645767,
+     "box": [
+      364.384521484375,
+      158.7208251953125,
+      470.96881103515625,
+      264.39385986328125
+     ],
+     "iou": 0.9897950628635783
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S36": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.13209392130374908,
+     "box": [
+      362.3033447265625,
+      146.79568481445312,
+      461.232177734375,
+      244.59683227539062
+     ],
+     "iou": 0.9764855758435365
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S37": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.19438394904136658,
+     "box": [
+      366.46343994140625,
+      222.149169921875,
+      469.110107421875,
+      323.86334228515625
+     ],
+     "iou": 0.9916538483393681
+    },
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.10114994645118713,
+     "box": [
+      366.6278076171875,
+      161.0863494873047,
+      509.1175537109375,
+      417.48980712890625
+     ],
+     "iou": 0.2853081277363446
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S38": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.21769331395626068,
+     "box": [
+      365.9449462890625,
+      162.427734375,
+      468.155029296875,
+      263.627197265625
+     ],
+     "iou": 0.9861164946436186
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S39": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.1998671293258667,
+     "box": [
+      365.46087646484375,
+      183.77764892578125,
+      472.853759765625,
+      289.5219421386719
+     ],
+     "iou": 0.9878334398286066
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S40": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.174971804022789,
+     "box": [
+      373.67388916015625,
+      120.27255249023438,
+      471.40411376953125,
+      218.28680419921875
+     ],
+     "iou": 0.9770883899188131
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S41": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S42": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.18529212474822998,
+     "box": [
+      359.6461181640625,
+      188.92306518554688,
+      459.2567138671875,
+      286.2837829589844
+     ],
+     "iou": 0.9801860235943971
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S43": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.14433979988098145,
+     "box": [
+      360.11163330078125,
+      108.77194213867188,
+      465.14739990234375,
+      213.49813842773438
+     ],
+     "iou": 0.9906266138271667
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S44": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.2808453142642975,
+     "box": [
+      370.11773681640625,
+      197.96337890625,
+      474.71685791015625,
+      300.68365478515625
+     ],
+     "iou": 0.985081626296635
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S45": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.14257347583770752,
+     "box": [
+      372.0936584472656,
+      137.3735809326172,
+      469.8768615722656,
+      234.30555725097656
+     ],
+     "iou": 0.9882153301996092
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S46": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.17294514179229736,
+     "box": [
+      366.28094482421875,
+      118.52257537841797,
+      477.00994873046875,
+      228.69183349609375
+     ],
+     "iou": 0.9779077669007932
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S47": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S48": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.1377408504486084,
+     "box": [
+      362.513427734375,
+      186.78692626953125,
+      461.0968017578125,
+      283.7771911621094
+     ],
+     "iou": 0.9793759817119547
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S49": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.16837526857852936,
+     "box": [
+      366.3477783203125,
+      136.0872802734375,
+      472.45416259765625,
+      241.58151245117188
+     ],
+     "iou": 0.9784546608486336
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S50": {
+   "predictions": [
+    {
+     "label": "refrigerator",
+     "mapped": "refrigerator",
+     "confidence": 0.14509452879428864,
+     "box": [
+      370.1256103515625,
+      24.805633544921875,
+      527.6055908203125,
+      290.3237609863281
+     ],
+     "iou": 0.28298293452412293
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.12364280968904495,
+     "box": [
+      369.81597900390625,
+      24.76177978515625,
+      527.9064331054688,
+      290.4326477050781
+     ],
+     "iou": 0.2827595526207918
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C01": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.10471906512975693,
+     "box": [
+      332.33294677734375,
+      103.6361083984375,
+      474.89910888671875,
+      311.71533203125
+     ],
+     "iou": 0.5099074874197059
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C02": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.19953256845474243,
+     "box": [
+      332.7923583984375,
+      102.5804443359375,
+      474.63641357421875,
+      309.20068359375
+     ],
+     "iou": 0.507001577188603
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C03": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C04": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.357526957988739,
+     "box": [
+      360.2940979003906,
+      142.63687133789062,
+      448.4801330566406,
+      230.98190307617188
+     ],
+     "iou": 0.9762075282722971
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C05": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.3280751705169678,
+     "box": [
+      357.895751953125,
+      169.37521362304688,
+      444.1932373046875,
+      255.20791625976562
+     ],
+     "iou": 0.9868847740747736
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C06": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.2012002021074295,
+     "box": [
+      361.617431640625,
+      158.4508819580078,
+      456.503173828125,
+      252.5978240966797
+     ],
+     "iou": 0.9783816474052472
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C07": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.22256693243980408,
+     "box": [
+      357.2932434082031,
+      160.3788604736328,
+      443.4832458496094,
+      245.82313537597656
+     ],
+     "iou": 0.9818204946142335
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C08": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.4270314872264862,
+     "box": [
+      363.3078918457031,
+      133.07620239257812,
+      450.9474182128906,
+      219.998046875
+     ],
+     "iou": 0.9752649786408776
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C10": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.22837625443935394,
+     "box": [
+      331.96087646484375,
+      102.90874481201172,
+      472.64556884765625,
+      308.150146484375
+     ],
+     "iou": 0.5135054379880554
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C11": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.13327215611934662,
+     "box": [
+      332.40118408203125,
+      103.38137817382812,
+      472.34979248046875,
+      308.1493225097656
+     ],
+     "iou": 0.5145333604459142
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C12": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.15615640580654144,
+     "box": [
+      358.1964111328125,
+      148.31198120117188,
+      453.3458251953125,
+      242.95755004882812
+     ],
+     "iou": 0.9866587178524939
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C13": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.15934652090072632,
+     "box": [
+      224.37364196777344,
+      98.06069946289062,
+      474.5,
+      302.4743957519531
+     ],
+     "iou": 0.2885823481322049
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C14": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.14162713289260864,
+     "box": [
+      337.58856201171875,
+      102.37560272216797,
+      478.75567626953125,
+      308.641357421875
+     ],
+     "iou": 0.5052515222488242
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C15": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C17": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C18": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C19": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.2922898232936859,
+     "box": [
+      363.42138671875,
+      148.47756958007812,
+      452.1123046875,
+      236.28872680664062
+     ],
+     "iou": 0.97375323069626
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C20": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.45647409558296204,
+     "box": [
+      362.42657470703125,
+      146.01348876953125,
+      449.67767333984375,
+      232.4437255859375
+     ],
+     "iou": 0.9809887304509967
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C21": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.14785651862621307,
+     "box": [
+      226.09432983398438,
+      111.65707397460938,
+      477.0885925292969,
+      305.4772644042969
+     ],
+     "iou": 0.3033027887859089
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C22": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.1172899454832077,
+     "box": [
+      221.67236328125,
+      83.96136474609375,
+      470.1982421875,
+      287.5282287597656
+     ],
+     "iou": 0.2950000225288572
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C23": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.2748268246650696,
+     "box": [
+      360.47540283203125,
+      145.80001831054688,
+      448.79913330078125,
+      233.18508911132812
+     ],
+     "iou": 0.9813267774313301
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C24": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.1920202076435089,
+     "box": [
+      357.93072509765625,
+      147.56939697265625,
+      446.91595458984375,
+      236.27301025390625
+     ],
+     "iou": 0.9809697615992126
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C25": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.1837669461965561,
+     "box": [
+      224.60824584960938,
+      109.23806762695312,
+      477.0350646972656,
+      316.2892761230469
+     ],
+     "iou": 0.28791581342038913
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C26": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.1501191407442093,
+     "box": [
+      340.62689208984375,
+      108.92498779296875,
+      477.65704345703125,
+      311.903076171875
+     ],
+     "iou": 0.5028597718294061
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C27": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.24096152186393738,
+     "box": [
+      356.28094482421875,
+      150.34002685546875,
+      446.03778076171875,
+      239.11087036132812
+     ],
+     "iou": 0.9792702893253834
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C28": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.1651369035243988,
+     "box": [
+      333.6220703125,
+      106.62108612060547,
+      474.0321044921875,
+      312.5972900390625
+     ],
+     "iou": 0.510610005022675
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C29": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.26568394899368286,
+     "box": [
+      354.81121826171875,
+      163.23712158203125,
+      443.78631591796875,
+      250.9371337890625
+     ],
+     "iou": 0.9797427703486015
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C30": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C31": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.12710759043693542,
+     "box": [
+      221.365234375,
+      100.5195083618164,
+      473.7169189453125,
+      309.6184997558594
+     ],
+     "iou": 0.28709463279689135
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C32": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.20218709111213684,
+     "box": [
+      356.07080078125,
+      150.0430908203125,
+      445.74853515625,
+      239.60888671875
+     ],
+     "iou": 0.9891935780461417
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C35": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C37": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.27631428837776184,
+     "box": [
+      358.784912109375,
+      149.22958374023438,
+      446.96331787109375,
+      236.93161010742188
+     ],
+     "iou": 0.9876218886413944
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C41": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.1578546166419983,
+     "box": [
+      230.08926391601562,
+      97.80704498291016,
+      477.5881652832031,
+      299.1726379394531
+     ],
+     "iou": 0.28765336019195176
+    },
+    {
+     "label": "chair",
+     "mapped": "chair",
+     "confidence": 0.10966847091913223,
+     "box": [
+      230.40191650390625,
+      98.92105102539062,
+      477.46905517578125,
+      299.7559814453125
+     ],
+     "iou": 0.288917438987738
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C44": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C45": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.21429003775119781,
+     "box": [
+      354.66680908203125,
+      132.18414306640625,
+      442.94256591796875,
+      219.79815673828125
+     ],
+     "iou": 0.9741588676791313
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C46": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C47": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.24310944974422455,
+     "box": [
+      355.54754638671875,
+      154.33755493164062,
+      450.5189208984375,
+      248.01736450195312
+     ],
+     "iou": 0.9825894104651027
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C48": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.21244417130947113,
+     "box": [
+      356.09619140625,
+      150.2298583984375,
+      446.029296875,
+      239.27752685546875
+     ],
+     "iou": 0.9880428291797789
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C51": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.11409053951501846,
+     "box": [
+      220.06504821777344,
+      101.07485961914062,
+      473.5701904296875,
+      310.6015625
+     ],
+     "iou": 0.28568515548653867
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C52": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.1565970629453659,
+     "box": [
+      215.14495849609375,
+      89.63827514648438,
+      482.205322265625,
+      308.5577697753906
+     ],
+     "iou": 0.2850518773211874
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C53": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.17623476684093475,
+     "box": [
+      355.11956787109375,
+      156.332275390625,
+      444.55877685546875,
+      244.20306396484375
+     ],
+     "iou": 0.976096838488272
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C54": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.11046478152275085,
+     "box": [
+      333.18902587890625,
+      102.97042846679688,
+      474.70184326171875,
+      310.2328796386719
+     ],
+     "iou": 0.5062335923192793
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C55": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.2055787444114685,
+     "box": [
+      355.26873779296875,
+      147.07376098632812,
+      444.62677001953125,
+      235.73971557617188
+     ],
+     "iou": 0.9809632955807317
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C56": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.1519823968410492,
+     "box": [
+      219.82449340820312,
+      96.62267303466797,
+      472.9390563964844,
+      303.16070556640625
+     ],
+     "iou": 0.29037191104133153
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C57": {
+   "predictions": [
+    {
+     "label": "dining table",
+     "mapped": "dining table",
+     "confidence": 0.1512378752231598,
+     "box": [
+      333.5762939453125,
+      101.896240234375,
+      474.6207275390625,
+      307.47265625
+     ],
+     "iou": 0.50959768710488
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C58": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.36550313234329224,
+     "box": [
+      356.31060791015625,
+      134.80938720703125,
+      453.08563232421875,
+      231.409423828125
+     ],
+     "iou": 0.989752115927225
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C59": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.1836457997560501,
+     "box": [
+      359.3160705566406,
+      148.71966552734375,
+      448.9429016113281,
+      237.48681640625
+     ],
+     "iou": 0.987282606598089
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C60": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  }
+ },
+ "SSD300 VGG16": {
+  "S01": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7155280113220215,
+     "box": [
+      367.41278076171875,
+      180.8218536376953,
+      475.77874755859375,
+      288.5530700683594
+     ],
+     "iou": 0.9175634178051904
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S02": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7091566324234009,
+     "box": [
+      361.1906433105469,
+      165.72727966308594,
+      470.18206787109375,
+      271.6444091796875
+     ],
+     "iou": 0.906423282577365
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S03": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.4703589379787445,
+     "box": [
+      376.9571228027344,
+      214.25694274902344,
+      476.103271484375,
+      316.6592712402344
+     ],
+     "iou": 0.90553745370321
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S04": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.549350917339325,
+     "box": [
+      371.5304870605469,
+      177.62753295898438,
+      472.8811340332031,
+      276.1127014160156
+     ],
+     "iou": 0.9329225911558552
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S05": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6956484913825989,
+     "box": [
+      359.84210205078125,
+      102.03921508789062,
+      472.82916259765625,
+      213.01416015625
+     ],
+     "iou": 0.9039259316522594
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S06": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.5088236331939697,
+     "box": [
+      374.8446960449219,
+      123.4999771118164,
+      486.99163818359375,
+      232.7449188232422
+     ],
+     "iou": 0.9084612150169106
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.13111674785614014,
+     "box": [
+      479.0571594238281,
+      70.77880859375,
+      638.389892578125,
+      318.8971862792969
+     ],
+     "iou": 0.008238872842672013
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S07": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7337234616279602,
+     "box": [
+      359.7262878417969,
+      108.47759246826172,
+      470.8855285644531,
+      218.5534210205078
+     ],
+     "iou": 0.9103740834186989
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S08": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7260711789131165,
+     "box": [
+      361.5086669921875,
+      192.3483428955078,
+      469.12579345703125,
+      295.935791015625
+     ],
+     "iou": 0.9094026146571353
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S09": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7335119247436523,
+     "box": [
+      359.93341064453125,
+      158.22264099121094,
+      470.76727294921875,
+      268.30072021484375
+     ],
+     "iou": 0.8950541856529071
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S10": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6007384061813354,
+     "box": [
+      362.2645568847656,
+      141.72447204589844,
+      462.366455078125,
+      242.11033630371094
+     ],
+     "iou": 0.9186049339269
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.12449298053979874,
+     "box": [
+      422.792236328125,
+      78.8352279663086,
+      632.953857421875,
+      322.6877136230469
+     ],
+     "iou": 0.06374079984795858
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S11": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7394357323646545,
+     "box": [
+      359.9777526855469,
+      112.88387298583984,
+      467.6250915527344,
+      219.405029296875
+     ],
+     "iou": 0.910034727189657
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S12": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6140235662460327,
+     "box": [
+      356.06817626953125,
+      211.6536407470703,
+      467.810302734375,
+      319.98529052734375
+     ],
+     "iou": 0.9172219658869099
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S13": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6796219944953918,
+     "box": [
+      361.6753845214844,
+      198.95391845703125,
+      474.9936218261719,
+      306.8399963378906
+     ],
+     "iou": 0.9030950418883492
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S14": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.5839365124702454,
+     "box": [
+      374.4864196777344,
+      102.17949676513672,
+      483.1467590332031,
+      211.9393768310547
+     ],
+     "iou": 0.9213721860678458
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S15": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6804551482200623,
+     "box": [
+      361.6375427246094,
+      133.67630004882812,
+      463.1794738769531,
+      235.3949737548828
+     ],
+     "iou": 0.9340912162474153
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.12799721956253052,
+     "box": [
+      454.9013977050781,
+      85.87152099609375,
+      636.8181762695312,
+      314.9735412597656
+     ],
+     "iou": 0.011844562098728579
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S16": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7507664561271667,
+     "box": [
+      369.2005920410156,
+      158.5597381591797,
+      479.22412109375,
+      268.64764404296875
+     ],
+     "iou": 0.9101521995627666
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S17": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6179752349853516,
+     "box": [
+      358.64306640625,
+      118.0533447265625,
+      471.4035339355469,
+      225.60708618164062
+     ],
+     "iou": 0.8839153254687788
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.10330219566822052,
+     "box": [
+      410.21722412109375,
+      51.34466552734375,
+      630.7755126953125,
+      318.2334899902344
+     ],
+     "iou": 0.09670893316604451
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S18": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6757602691650391,
+     "box": [
+      364.03814697265625,
+      122.35369873046875,
+      481.7953796386719,
+      234.97129821777344
+     ],
+     "iou": 0.9066929640608586
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S19": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.581047773361206,
+     "box": [
+      375.7130432128906,
+      155.73361206054688,
+      482.74371337890625,
+      264.6083984375
+     ],
+     "iou": 0.9160160383040098
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S20": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.699254035949707,
+     "box": [
+      373.7364501953125,
+      164.95433044433594,
+      478.148681640625,
+      269.72003173828125
+     ],
+     "iou": 0.9065178111398119
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S21": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6220715641975403,
+     "box": [
+      370.1987609863281,
+      200.9529266357422,
+      471.7308654785156,
+      300.0649108886719
+     ],
+     "iou": 0.9157264963051984
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S22": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6381771564483643,
+     "box": [
+      372.0819396972656,
+      143.8053436279297,
+      481.6784973144531,
+      252.2261962890625
+     ],
+     "iou": 0.9214825816510911
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S23": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7207661867141724,
+     "box": [
+      363.90191650390625,
+      98.69621276855469,
+      480.3692932128906,
+      214.802490234375
+     ],
+     "iou": 0.9111417827561472
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S24": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6700863838195801,
+     "box": [
+      363.96282958984375,
+      167.6157684326172,
+      477.6925354003906,
+      276.44586181640625
+     ],
+     "iou": 0.914638010242571
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.10126277804374695,
+     "box": [
+      406.5435791015625,
+      108.41556549072266,
+      631.5258178710938,
+      376.491455078125
+     ],
+     "iou": 0.11066998931636217
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S25": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.4041646122932434,
+     "box": [
+      376.72662353515625,
+      204.31387329101562,
+      482.4111328125,
+      310.7237854003906
+     ],
+     "iou": 0.906998882739499
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S26": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7595863938331604,
+     "box": [
+      364.90130615234375,
+      149.5332489013672,
+      477.7352600097656,
+      256.8844909667969
+     ],
+     "iou": 0.9188577527991333
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S27": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6008652448654175,
+     "box": [
+      360.8756103515625,
+      199.43968200683594,
+      460.23321533203125,
+      299.38543701171875
+     ],
+     "iou": 0.9108572619931453
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S28": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6175330877304077,
+     "box": [
+      359.91986083984375,
+      148.67184448242188,
+      469.2649841308594,
+      253.92544555664062
+     ],
+     "iou": 0.8931157442305889
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.11147808283567429,
+     "box": [
+      420.5474548339844,
+      81.32160949707031,
+      632.228271484375,
+      347.2658386230469
+     ],
+     "iou": 0.07621892618345538
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S29": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7491199970245361,
+     "box": [
+      363.0090026855469,
+      159.7938995361328,
+      476.68304443359375,
+      270.638427734375
+     ],
+     "iou": 0.9171322645600274
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S30": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.5752711892127991,
+     "box": [
+      375.0414123535156,
+      126.8874740600586,
+      482.7040710449219,
+      236.5112762451172
+     ],
+     "iou": 0.9245340354377415
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S31": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6197908520698547,
+     "box": [
+      365.4553527832031,
+      146.98809814453125,
+      472.318115234375,
+      250.25381469726562
+     ],
+     "iou": 0.9071531019394944
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.14735808968544006,
+     "box": [
+      453.48419189453125,
+      88.8913345336914,
+      635.9408569335938,
+      338.4628601074219
+     ],
+     "iou": 0.028929292114241417
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S32": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.658938467502594,
+     "box": [
+      357.69061279296875,
+      182.2624053955078,
+      470.6286315917969,
+      292.55224609375
+     ],
+     "iou": 0.9233758362249497
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S33": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.5259608030319214,
+     "box": [
+      377.2071838378906,
+      175.9060516357422,
+      486.4531555175781,
+      281.94073486328125
+     ],
+     "iou": 0.9245621191905231
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S34": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6477071642875671,
+     "box": [
+      373.7765197753906,
+      143.42364501953125,
+      474.70391845703125,
+      244.1704559326172
+     ],
+     "iou": 0.8950493335648151
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.13360324501991272,
+     "box": [
+      421.83929443359375,
+      82.4161605834961,
+      633.6217041015625,
+      328.1373596191406
+     ],
+     "iou": 0.08398826893628257
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S35": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6981110572814941,
+     "box": [
+      359.79779052734375,
+      158.28916931152344,
+      471.7981262207031,
+      268.64111328125
+     ],
+     "iou": 0.9090206817340907
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S36": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7026727199554443,
+     "box": [
+      360.21826171875,
+      149.1297607421875,
+      461.0576477050781,
+      250.13169860839844
+     ],
+     "iou": 0.8945122946192714
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S37": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.5624966621398926,
+     "box": [
+      363.6365966796875,
+      223.5887908935547,
+      471.58868408203125,
+      326.7515869140625
+     ],
+     "iou": 0.9152295603417173
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S38": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7266101241111755,
+     "box": [
+      362.18280029296875,
+      163.24644470214844,
+      469.2215270996094,
+      268.6820983886719
+     ],
+     "iou": 0.8995677330070975
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S39": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6896411776542664,
+     "box": [
+      361.4783630371094,
+      183.63259887695312,
+      473.27734375,
+      294.1250915527344
+     ],
+     "iou": 0.9267423409083578
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S40": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6726856231689453,
+     "box": [
+      373.22735595703125,
+      121.15044403076172,
+      475.8370056152344,
+      223.41905212402344
+     ],
+     "iou": 0.9084033978960545
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.14310279488563538,
+     "box": [
+      424.6447448730469,
+      64.99797821044922,
+      631.7741088867188,
+      300.82489013671875
+     ],
+     "iou": 0.08529116733538636
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S41": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7851476073265076,
+     "box": [
+      360.0972900390625,
+      136.8389434814453,
+      469.34332275390625,
+      244.7992401123047
+     ],
+     "iou": 0.9169734897974328
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S42": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.5372880697250366,
+     "box": [
+      359.779296875,
+      190.6916046142578,
+      460.27142333984375,
+      289.867431640625
+     ],
+     "iou": 0.9218386100552718
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S43": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.691857635974884,
+     "box": [
+      359.0534973144531,
+      109.2428970336914,
+      467.841796875,
+      216.7682647705078
+     ],
+     "iou": 0.9293261228887619
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S44": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6536763906478882,
+     "box": [
+      368.17584228515625,
+      198.92100524902344,
+      477.5478515625,
+      302.696044921875
+     ],
+     "iou": 0.918428763984612
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S45": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7120699882507324,
+     "box": [
+      371.4114990234375,
+      137.20176696777344,
+      472.1880187988281,
+      238.9918975830078
+     ],
+     "iou": 0.9171329163572449
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.11310981959104538,
+     "box": [
+      424.67193603515625,
+      78.96440887451172,
+      634.55810546875,
+      319.9833679199219
+     ],
+     "iou": 0.07820372875599807
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S46": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6688586473464966,
+     "box": [
+      360.71527099609375,
+      120.33599090576172,
+      479.8064880371094,
+      232.1664581298828
+     ],
+     "iou": 0.8795435427654245
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S47": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6414233446121216,
+     "box": [
+      359.6125183105469,
+      180.81272888183594,
+      469.8593444824219,
+      289.42376708984375
+     ],
+     "iou": 0.9032052700839497
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S48": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.594977080821991,
+     "box": [
+      364.2409362792969,
+      187.4769287109375,
+      462.9867248535156,
+      286.9277648925781
+     ],
+     "iou": 0.9166517230323422
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.10448145121335983,
+     "box": [
+      418.2674560546875,
+      129.26133728027344,
+      634.8860473632812,
+      380.5148010253906
+     ],
+     "iou": 0.0675981733838541
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S49": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7682510018348694,
+     "box": [
+      363.62274169921875,
+      136.1710662841797,
+      474.6358947753906,
+      245.6186065673828
+     ],
+     "iou": 0.9073163998666742
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "S50": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7180579304695129,
+     "box": [
+      365.97589111328125,
+      96.9736557006836,
+      482.9871520996094,
+      207.67601013183594
+     ],
+     "iou": 0.9098331490321827
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C01": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.33939287066459656,
+     "box": [
+      441.3138122558594,
+      102.95084381103516,
+      633.3926391601562,
+      311.9144592285156
+     ],
+     "iou": 0.031534761095462355
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C02": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.32387229800224304,
+     "box": [
+      439.1385498046875,
+      102.32696533203125,
+      633.525634765625,
+      311.4490661621094
+     ],
+     "iou": 0.033958820258311755
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C03": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.1831706464290619,
+     "box": [
+      450.91522216796875,
+      94.25902557373047,
+      633.0689086914062,
+      294.255126953125
+     ],
+     "iou": 0.019623731720417294
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C04": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6142751574516296,
+     "box": [
+      358.6105041503906,
+      141.85855102539062,
+      449.63031005859375,
+      233.61380004882812
+     ],
+     "iou": 0.9167166122269621
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.25972509384155273,
+     "box": [
+      422.4347229003906,
+      95.47049713134766,
+      633.2493286132812,
+      306.94140625
+     ],
+     "iou": 0.044472039686305004
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.11432715505361557,
+     "box": [
+      358.6105041503906,
+      141.85855102539062,
+      449.63031005859375,
+      233.61380004882812
+     ],
+     "iou": 0.9167166122269621
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C05": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6851159930229187,
+     "box": [
+      356.2532043457031,
+      168.3407745361328,
+      446.0672607421875,
+      258.6449890136719
+     ],
+     "iou": 0.901291024708626
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.2998444736003876,
+     "box": [
+      431.07476806640625,
+      129.3623504638672,
+      633.7445678710938,
+      323.1558532714844
+     ],
+     "iou": 0.024152701858136442
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.10451623797416687,
+     "box": [
+      355.8946533203125,
+      168.8214874267578,
+      446.52239990234375,
+      258.08843994140625
+     ],
+     "iou": 0.9035776637720992
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C06": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.44215065240859985,
+     "box": [
+      360.39581298828125,
+      157.6736602783203,
+      458.1117858886719,
+      256.50750732421875
+     ],
+     "iou": 0.924656012886034
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.22491766512393951,
+     "box": [
+      441.359130859375,
+      108.32530975341797,
+      635.4085693359375,
+      332.7389221191406
+     ],
+     "iou": 0.026931746422062426
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C07": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6906896829605103,
+     "box": [
+      354.97552490234375,
+      159.41358947753906,
+      445.0224304199219,
+      249.939453125
+     ],
+     "iou": 0.8967593372717861
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.30077287554740906,
+     "box": [
+      418.093994140625,
+      116.02446746826172,
+      633.8804931640625,
+      313.55938720703125
+     ],
+     "iou": 0.04427191929540646
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C08": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.5269039273262024,
+     "box": [
+      361.3907775878906,
+      132.1678466796875,
+      450.9173278808594,
+      222.20950317382812
+     ],
+     "iou": 0.9281589942303209
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.3869856297969818,
+     "box": [
+      440.81646728515625,
+      87.62415313720703,
+      633.741455078125,
+      284.0058898925781
+     ],
+     "iou": 0.017716435375317325
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C10": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.2673596143722534,
+     "box": [
+      438.81427001953125,
+      102.9788818359375,
+      633.807373046875,
+      309.8169860839844
+     ],
+     "iou": 0.032557229703848
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C11": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.32037898898124695,
+     "box": [
+      438.409912109375,
+      102.53919982910156,
+      633.6480102539062,
+      309.9986267089844
+     ],
+     "iou": 0.03340905412206268
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C12": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6537829637527466,
+     "box": [
+      354.735107421875,
+      150.40591430664062,
+      455.4166259765625,
+      248.1305694580078
+     ],
+     "iou": 0.8820581359852697
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.18314994871616364,
+     "box": [
+      425.1507263183594,
+      94.15388488769531,
+      632.4113159179688,
+      320.8311462402344
+     ],
+     "iou": 0.04912109563067173
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C13": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.2094201296567917,
+     "box": [
+      436.06402587890625,
+      98.73900604248047,
+      633.3252563476562,
+      306.0894470214844
+     ],
+     "iou": 0.018963977218701064
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C14": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.22604894638061523,
+     "box": [
+      444.4200439453125,
+      101.75958251953125,
+      634.298583984375,
+      311.785400390625
+     ],
+     "iou": 0.031388380677241055
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C15": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.30554500222206116,
+     "box": [
+      439.523193359375,
+      102.8664779663086,
+      631.6604614257812,
+      313.8260498046875
+     ],
+     "iou": 0.01376672971823368
+    },
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.12339430302381516,
+     "box": [
+      250.22979736328125,
+      163.7949676513672,
+      451.346923828125,
+      228.89549255371094
+     ],
+     "iou": 0.834421672374449
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C17": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.3106120526790619,
+     "box": [
+      440.6171569824219,
+      108.26557922363281,
+      632.0607299804688,
+      312.4299011230469
+     ],
+     "iou": 0.0090606099399811
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C18": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.3311370611190796,
+     "box": [
+      442.7608337402344,
+      101.25347137451172,
+      629.458251953125,
+      319.9264831542969
+     ],
+     "iou": 0.01737675792927173
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C19": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7008865475654602,
+     "box": [
+      361.169677734375,
+      147.919189453125,
+      452.06011962890625,
+      238.5516815185547
+     ],
+     "iou": 0.929393836852825
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.2274499386548996,
+     "box": [
+      425.0384521484375,
+      100.0639877319336,
+      633.6295776367188,
+      310.8898620605469
+     ],
+     "iou": 0.045746061080052934
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C20": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6327208280563354,
+     "box": [
+      360.9449462890625,
+      144.85276794433594,
+      450.6300354003906,
+      235.4404754638672
+     ],
+     "iou": 0.9316418562617027
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.2409006506204605,
+     "box": [
+      423.6588439941406,
+      93.28157806396484,
+      634.6991577148438,
+      305.9714050292969
+     ],
+     "iou": 0.043873849762558446
+    },
+    {
+     "label": "sports ball",
+     "mapped": "apple",
+     "confidence": 0.1067514643073082,
+     "box": [
+      360.8932800292969,
+      145.16004943847656,
+      451.3875427246094,
+      234.9135284423828
+     ],
+     "iou": 0.9318932535748845
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C21": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.26499590277671814,
+     "box": [
+      440.6778259277344,
+      103.14969635009766,
+      632.3967895507812,
+      308.41796875
+     ],
+     "iou": 0.016263983630743818
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C22": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.41823938488960266,
+     "box": [
+      441.5964660644531,
+      87.20194244384766,
+      630.9529418945312,
+      284.63189697265625
+     ],
+     "iou": 0.00813632337485092
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C23": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6976758241653442,
+     "box": [
+      358.7972717285156,
+      144.7045440673828,
+      449.9698791503906,
+      236.1424102783203
+     ],
+     "iou": 0.9183568435506972
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.20681023597717285,
+     "box": [
+      420.09539794921875,
+      95.48697662353516,
+      635.1165771484375,
+      309.4234313964844
+     ],
+     "iou": 0.04738902570964515
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C24": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7384330630302429,
+     "box": [
+      354.95611572265625,
+      147.535888671875,
+      448.9859313964844,
+      239.58348083496094
+     ],
+     "iou": 0.9150549282808639
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.2803397476673126,
+     "box": [
+      422.18756103515625,
+      94.43891906738281,
+      634.0767211914062,
+      314.5820007324219
+     ],
+     "iou": 0.04168371518779037
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C25": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.37075552344322205,
+     "box": [
+      440.75634765625,
+      110.25227355957031,
+      631.7693481445312,
+      315.0572509765625
+     ],
+     "iou": 0.01640101336596102
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C26": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.2195262759923935,
+     "box": [
+      444.4949645996094,
+      109.8174819946289,
+      634.1305541992188,
+      310.872802734375
+     ],
+     "iou": 0.03191005049139605
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C27": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7632540464401245,
+     "box": [
+      351.86224365234375,
+      150.3529510498047,
+      449.8935241699219,
+      243.94619750976562
+     ],
+     "iou": 0.87301826233363
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.2908723056316376,
+     "box": [
+      417.28924560546875,
+      98.1081314086914,
+      634.314697265625,
+      314.18060302734375
+     ],
+     "iou": 0.04881291880645372
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C28": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.36522626876831055,
+     "box": [
+      439.5517578125,
+      105.98469543457031,
+      633.1884155273438,
+      313.9892272949219
+     ],
+     "iou": 0.033290151883749
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C29": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6313512921333313,
+     "box": [
+      351.1849060058594,
+      162.10093688964844,
+      445.3634338378906,
+      256.3056640625
+     ],
+     "iou": 0.8629335042193591
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.3475704789161682,
+     "box": [
+      414.6402587890625,
+      115.17872619628906,
+      633.0126342773438,
+      321.552734375
+     ],
+     "iou": 0.04909547937875993
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C30": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.3207910358905792,
+     "box": [
+      441.7508544921875,
+      100.80305480957031,
+      634.11181640625,
+      314.5821228027344
+     ],
+     "iou": 0.03247795577829916
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C31": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.2994379997253418,
+     "box": [
+      436.89288330078125,
+      104.45708465576172,
+      631.7518310546875,
+      310.1178894042969
+     ],
+     "iou": 0.017139266288043766
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C32": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.772124171257019,
+     "box": [
+      351.67388916015625,
+      150.28538513183594,
+      449.7252502441406,
+      243.80137634277344
+     ],
+     "iou": 0.8683270996793218
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.26438453793525696,
+     "box": [
+      416.1888427734375,
+      99.25199127197266,
+      633.7388305664062,
+      313.8559265136719
+     ],
+     "iou": 0.05097991267996228
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C35": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.28549861907958984,
+     "box": [
+      442.6412048339844,
+      101.96673583984375,
+      635.3286743164062,
+      307.74224853515625
+     ],
+     "iou": 0.03334259668002477
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C37": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7794424891471863,
+     "box": [
+      355.98077392578125,
+      149.02264404296875,
+      449.4619140625,
+      240.48110961914062
+     ],
+     "iou": 0.895476129277104
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.29424846172332764,
+     "box": [
+      422.4847412109375,
+      99.22918701171875,
+      633.8971557617188,
+      313.97125244140625
+     ],
+     "iou": 0.041883949705817713
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C41": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.1998583972454071,
+     "box": [
+      446.3164367675781,
+      97.83446502685547,
+      632.8208618164062,
+      297.6170349121094
+     ],
+     "iou": 0.01088835568359725
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C44": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.30184510350227356,
+     "box": [
+      440.22540283203125,
+      105.0986557006836,
+      632.3573608398438,
+      312.6255187988281
+     ],
+     "iou": 0.013054502992502473
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C45": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.6678453087806702,
+     "box": [
+      350.1788635253906,
+      131.083740234375,
+      444.67620849609375,
+      224.820068359375
+     ],
+     "iou": 0.8544978246989502
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.4360029995441437,
+     "box": [
+      415.5684509277344,
+      87.51283264160156,
+      633.7348022460938,
+      290.7279357910156
+     ],
+     "iou": 0.04635790833365462
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C46": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.21663257479667664,
+     "box": [
+      443.8644104003906,
+      105.1672134399414,
+      633.029541015625,
+      307.99725341796875
+     ],
+     "iou": 0.014956908066862153
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C47": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.5926483273506165,
+     "box": [
+      350.2740478515625,
+      153.5988311767578,
+      452.01422119140625,
+      250.548583984375
+     ],
+     "iou": 0.8862813750609098
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.2046343982219696,
+     "box": [
+      420.8458557128906,
+      104.86446380615234,
+      631.3447875976562,
+      327.4882507324219
+     ],
+     "iou": 0.051261018606147894
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C48": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.753951370716095,
+     "box": [
+      351.5526123046875,
+      150.3167724609375,
+      449.91943359375,
+      244.4566192626953
+     ],
+     "iou": 0.8689536351407827
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.30082324147224426,
+     "box": [
+      418.7845153808594,
+      99.3232192993164,
+      632.8203735351562,
+      319.0447998046875
+     ],
+     "iou": 0.04649667051847284
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C51": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.36021849513053894,
+     "box": [
+      440.123046875,
+      104.59752655029297,
+      631.4144897460938,
+      311.6966247558594
+     ],
+     "iou": 0.01203963529219131
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C52": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.25529053807258606,
+     "box": [
+      445.0151672363281,
+      90.9508056640625,
+      632.2227172851562,
+      309.36553955078125
+     ],
+     "iou": 0.014551627241781705
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C53": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.5918324589729309,
+     "box": [
+      350.48974609375,
+      155.04771423339844,
+      447.1728210449219,
+      248.6888427734375
+     ],
+     "iou": 0.8650786329621694
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.3544671833515167,
+     "box": [
+      415.82672119140625,
+      110.3771743774414,
+      632.4276123046875,
+      319.5498352050781
+     ],
+     "iou": 0.04893923105980153
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C54": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.3376811146736145,
+     "box": [
+      439.467041015625,
+      101.4803695678711,
+      634.155517578125,
+      311.1940002441406
+     ],
+     "iou": 0.03314933786151719
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C55": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7220455408096313,
+     "box": [
+      352.18780517578125,
+      147.47703552246094,
+      447.3363037109375,
+      239.66177368164062
+     ],
+     "iou": 0.8837999637268952
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.38899773359298706,
+     "box": [
+      418.65985107421875,
+      95.3646011352539,
+      634.5335693359375,
+      312.8102111816406
+     ],
+     "iou": 0.04244026946933638
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C56": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.24941185116767883,
+     "box": [
+      443.16973876953125,
+      97.34941864013672,
+      633.2123413085938,
+      303.1960144042969
+     ],
+     "iou": 0.008371533393287181
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C57": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.3482120633125305,
+     "box": [
+      439.18402099609375,
+      99.87300109863281,
+      633.69775390625,
+      310.8796081542969
+     ],
+     "iou": 0.03368243987549102
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C58": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.5916140675544739,
+     "box": [
+      352.8153381347656,
+      135.50311279296875,
+      454.95526123046875,
+      235.9165496826172
+     ],
+     "iou": 0.8989012797321865
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.2461652159690857,
+     "box": [
+      420.1250305175781,
+      76.29473876953125,
+      635.5731201171875,
+      314.7423400878906
+     ],
+     "iou": 0.05485915818688612
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C59": {
+   "predictions": [
+    {
+     "label": "frisbee",
+     "mapped": "apple",
+     "confidence": 0.7581401467323303,
+     "box": [
+      357.142578125,
+      148.48252868652344,
+      450.74322509765625,
+      241.47769165039062
+     ],
+     "iou": 0.9098838805435173
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.2378823459148407,
+     "box": [
+      423.9247741699219,
+      98.7328872680664,
+      634.1620483398438,
+      313.8968200683594
+     ],
+     "iou": 0.04331048668180005
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": true
+  },
+  "C60": {
+   "predictions": [
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.33278343081474304,
+     "box": [
+      441.9421081542969,
+      103.2433853149414,
+      631.8814697265625,
+      314.6586608886719
+     ],
+     "iou": 0.012201935066898015
+    },
+    {
+     "label": "tv",
+     "mapped": "tv",
+     "confidence": 0.10223087668418884,
+     "box": [
+      456.3359680175781,
+      101.28929901123047,
+      640.0000610351562,
+      208.43350219726562
+     ],
+     "iou": 0.0
+    }
+   ],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  }
+ },
+ "Faster R-CNN MobileNetV3 Large FPN": {
+  "S01": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.42163944244384766,
+     "box": [
+      366.8548583984375,
+      184.12847900390625,
+      476.2771911621094,
+      286.31048583984375
+     ],
+     "iou": 0.9026870671742706
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S02": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S03": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.21382181346416473,
+     "box": [
+      374.6177978515625,
+      215.89065551757812,
+      474.5802001953125,
+      313.737060546875
+     ],
+     "iou": 0.9445923022658705
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S04": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.14755873382091522,
+     "box": [
+      370.3714294433594,
+      181.14895629882812,
+      472.5969543457031,
+      277.9994812011719
+     ],
+     "iou": 0.882472267639626
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S05": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.14318472146987915,
+     "box": [
+      361.6650085449219,
+      104.43094635009766,
+      473.7887268066406,
+      211.71127319335938
+     ],
+     "iou": 0.902165425734345
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S06": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2689187526702881,
+     "box": [
+      374.8906555175781,
+      126.97380828857422,
+      483.4532470703125,
+      230.18072509765625
+     ],
+     "iou": 0.9388124909101899
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S07": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.31890803575515747,
+     "box": [
+      361.593017578125,
+      110.16053771972656,
+      470.8653564453125,
+      217.6855010986328
+     ],
+     "iou": 0.9188933080569318
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S08": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.11355384439229965,
+     "box": [
+      361.65582275390625,
+      193.71852111816406,
+      470.09368896484375,
+      296.5313720703125
+     ],
+     "iou": 0.8857430400368055
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S09": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.30387458205223083,
+     "box": [
+      362.0328674316406,
+      162.33526611328125,
+      470.65277099609375,
+      266.48712158203125
+     ],
+     "iou": 0.9062544213152274
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S10": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S11": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.10306349396705627,
+     "box": [
+      361.18121337890625,
+      114.0300064086914,
+      466.52294921875,
+      217.21315002441406
+     ],
+     "iou": 0.9387401049290736
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S12": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.11088547110557556,
+     "box": [
+      354.8603820800781,
+      214.90225219726562,
+      464.1615905761719,
+      319.0683288574219
+     ],
+     "iou": 0.9172179116499758
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S13": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.19305558502674103,
+     "box": [
+      362.50982666015625,
+      201.92227172851562,
+      473.3390808105469,
+      305.13995361328125
+     ],
+     "iou": 0.9119752654708656
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S14": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.3810415267944336,
+     "box": [
+      373.1762390136719,
+      105.25047302246094,
+      480.19384765625,
+      208.84906005859375
+     ],
+     "iou": 0.9348563942006503
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S15": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S16": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.37310096621513367,
+     "box": [
+      367.09326171875,
+      163.19219970703125,
+      479.6526184082031,
+      266.1146240234375
+     ],
+     "iou": 0.8794914395634497
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S17": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2971731424331665,
+     "box": [
+      360.1356506347656,
+      118.35299682617188,
+      470.4240417480469,
+      226.3535919189453
+     ],
+     "iou": 0.8947384100916357
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S18": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.27513620257377625,
+     "box": [
+      363.39556884765625,
+      124.76250457763672,
+      481.193359375,
+      234.18966674804688
+     ],
+     "iou": 0.8935695316651988
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S19": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.12169300764799118,
+     "box": [
+      373.4860534667969,
+      159.07675170898438,
+      479.44964599609375,
+      263.5243225097656
+     ],
+     "iou": 0.9118669261491542
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S20": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S21": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S22": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.27966177463531494,
+     "box": [
+      368.7464599609375,
+      146.8503875732422,
+      479.5794982910156,
+      249.61500549316406
+     ],
+     "iou": 0.9087972416556642
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S23": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.42680490016937256,
+     "box": [
+      363.9206848144531,
+      103.46761322021484,
+      480.83526611328125,
+      210.68942260742188
+     ],
+     "iou": 0.9186771694104745
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S24": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.1320207417011261,
+     "box": [
+      363.00274658203125,
+      169.4766387939453,
+      475.6471252441406,
+      275.953125
+     ],
+     "iou": 0.9118431178233865
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S25": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.1883108764886856,
+     "box": [
+      375.8090515136719,
+      208.24806213378906,
+      478.5740051269531,
+      308.07525634765625
+     ],
+     "iou": 0.9429588324193565
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S26": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.11955087631940842,
+     "box": [
+      364.8063659667969,
+      152.7711181640625,
+      477.0469970703125,
+      257.5035400390625
+     ],
+     "iou": 0.8993515617853987
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S27": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S28": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S29": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.12568195164203644,
+     "box": [
+      363.3843994140625,
+      162.77919006347656,
+      476.7373352050781,
+      266.5122985839844
+     ],
+     "iou": 0.9250202126586031
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S30": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S31": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.12465214729309082,
+     "box": [
+      363.63446044921875,
+      147.95164489746094,
+      471.3894958496094,
+      248.3230743408203
+     ],
+     "iou": 0.9083999003725943
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S32": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.20093607902526855,
+     "box": [
+      357.3404235839844,
+      183.50271606445312,
+      469.20611572265625,
+      295.4062194824219
+     ],
+     "iou": 0.898524981083617
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S33": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2059548944234848,
+     "box": [
+      377.09478759765625,
+      179.57366943359375,
+      483.4163818359375,
+      283.6148681640625
+     ],
+     "iou": 0.9036206366820349
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S34": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.16654950380325317,
+     "box": [
+      369.86358642578125,
+      143.7578582763672,
+      471.6589050292969,
+      243.0561065673828
+     ],
+     "iou": 0.9079179712236295
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S35": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.18550826609134674,
+     "box": [
+      361.81622314453125,
+      163.10504150390625,
+      471.7721862792969,
+      268.07293701171875
+     ],
+     "iou": 0.9010669833175778
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S36": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.3510171175003052,
+     "box": [
+      360.3785705566406,
+      149.6753692626953,
+      460.3799743652344,
+      245.79881286621094
+     ],
+     "iou": 0.9361141219835961
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S37": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S38": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.13766467571258545,
+     "box": [
+      363.79913330078125,
+      164.21104431152344,
+      467.6973876953125,
+      263.5744323730469
+     ],
+     "iou": 0.9589080032601356
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S39": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.198098286986351,
+     "box": [
+      362.4548645019531,
+      187.47854614257812,
+      473.6794128417969,
+      292.8367919921875
+     ],
+     "iou": 0.9155134533601477
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S40": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.1733333170413971,
+     "box": [
+      369.97747802734375,
+      122.88574981689453,
+      472.2649230957031,
+      221.67642211914062
+     ],
+     "iou": 0.9149391277764038
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S41": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.2707518935203552,
+     "box": [
+      361.06744384765625,
+      139.68313598632812,
+      469.5906066894531,
+      244.5464630126953
+     ],
+     "iou": 0.9032262903691569
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S42": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.22770963609218597,
+     "box": [
+      358.5587463378906,
+      191.69802856445312,
+      458.15216064453125,
+      288.076171875
+     ],
+     "iou": 0.9369928277019784
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S43": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.15734313428401947,
+     "box": [
+      358.7735900878906,
+      108.1414566040039,
+      466.3174133300781,
+      218.2161102294922
+     ],
+     "iou": 0.9224648763691732
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S44": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.18064914643764496,
+     "box": [
+      366.9272155761719,
+      201.56430053710938,
+      476.71923828125,
+      303.1038818359375
+     ],
+     "iou": 0.8887386870317345
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S45": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S46": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.28444087505340576,
+     "box": [
+      361.9241638183594,
+      122.03166961669922,
+      478.0200500488281,
+      231.2169952392578
+     ],
+     "iou": 0.8960037223666155
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S47": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.19688072800636292,
+     "box": [
+      362.03173828125,
+      184.45327758789062,
+      469.348876953125,
+      286.1756591796875
+     ],
+     "iou": 0.9267016315631229
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S48": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.1585744023323059,
+     "box": [
+      360.670654296875,
+      189.8658447265625,
+      461.2782897949219,
+      285.1949462890625
+     ],
+     "iou": 0.9345055222511108
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S49": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.3150196969509125,
+     "box": [
+      363.6893615722656,
+      139.82733154296875,
+      472.4676513671875,
+      245.25279235839844
+     ],
+     "iou": 0.9113339266854092
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "S50": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.43899908661842346,
+     "box": [
+      366.1007995605469,
+      98.03793334960938,
+      480.0753479003906,
+      209.0530242919922
+     ],
+     "iou": 0.9137039403989486
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C01": {
+   "predictions": [
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.2775340676307678,
+     "box": [
+      331.138427734375,
+      148.229736328125,
+      455.63177490234375,
+      282.42803955078125
+     ],
+     "iou": 0.9183730438459972
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.14026299118995667,
+     "box": [
+      329.9478454589844,
+      150.64048767089844,
+      453.81036376953125,
+      295.5803527832031
+     ],
+     "iou": 0.841346651683694
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C02": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.24038973450660706,
+     "box": [
+      332.20513916015625,
+      150.67257690429688,
+      455.0595397949219,
+      295.55023193359375
+     ],
+     "iou": 0.8320588897309296
+    },
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.22261279821395874,
+     "box": [
+      331.8451843261719,
+      148.57260131835938,
+      455.050048828125,
+      279.8312072753906
+     ],
+     "iou": 0.92791735866268
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C03": {
+   "predictions": [
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.4246847927570343,
+     "box": [
+      339.14556884765625,
+      139.4263458251953,
+      459.36639404296875,
+      273.9830627441406
+     ],
+     "iou": 0.890117306211615
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C04": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C05": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C06": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C07": {
+   "predictions": [
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.17439799010753632,
+     "box": [
+      353.6033630371094,
+      158.67027282714844,
+      449.55865478515625,
+      252.81771850585938
+     ],
+     "iou": 0.8091702462645826
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C08": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C10": {
+   "predictions": [
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.2951054573059082,
+     "box": [
+      329.19683837890625,
+      148.9483184814453,
+      453.64337158203125,
+      287.62152099609375
+     ],
+     "iou": 0.8695400586242225
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.18996645510196686,
+     "box": [
+      329.9390869140625,
+      150.92019653320312,
+      451.9124450683594,
+      292.94134521484375
+     ],
+     "iou": 0.8402271909717043
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C11": {
+   "predictions": [
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.3273719847202301,
+     "box": [
+      330.86273193359375,
+      148.40174865722656,
+      453.4742126464844,
+      279.59912109375
+     ],
+     "iou": 0.9328432377405345
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.23462288081645966,
+     "box": [
+      329.74969482421875,
+      150.72059631347656,
+      452.24176025390625,
+      292.97210693359375
+     ],
+     "iou": 0.8420964546907596
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C12": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.11251337081193924,
+     "box": [
+      355.42181396484375,
+      151.47869873046875,
+      453.3887939453125,
+      246.76451110839844
+     ],
+     "iou": 0.9084864211520787
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C13": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C14": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.19913654029369354,
+     "box": [
+      335.9586181640625,
+      150.2681121826172,
+      457.5111389160156,
+      293.1571350097656
+     ],
+     "iou": 0.8540802650340537
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C15": {
+   "predictions": [
+    {
+     "label": "bench",
+     "mapped": "bench",
+     "confidence": 0.14115233719348907,
+     "box": [
+      222.10552978515625,
+      160.1540069580078,
+      443.3889465332031,
+      235.5909423828125
+     ],
+     "iou": 0.8425352232377757
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C17": {
+   "predictions": [
+    {
+     "label": "bench",
+     "mapped": "bench",
+     "confidence": 0.2075793445110321,
+     "box": [
+      222.32176208496094,
+      161.11376953125,
+      443.3505859375,
+      233.8272247314453
+     ],
+     "iou": 0.8754211900933566
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C18": {
+   "predictions": [
+    {
+     "label": "bench",
+     "mapped": "bench",
+     "confidence": 0.10099803656339645,
+     "box": [
+      217.56112670898438,
+      161.42874145507812,
+      451.8101501464844,
+      237.3950958251953
+     ],
+     "iou": 0.8817951206924685
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C19": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C20": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C21": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C22": {
+   "predictions": [
+    {
+     "label": "bench",
+     "mapped": "bench",
+     "confidence": 0.10187748819589615,
+     "box": [
+      219.1442108154297,
+      140.866455078125,
+      442.9967346191406,
+      215.52101135253906
+     ],
+     "iou": 0.8597543586834181
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C23": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C24": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C25": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C26": {
+   "predictions": [
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.6137968897819519,
+     "box": [
+      338.0397033691406,
+      154.50355529785156,
+      460.03759765625,
+      281.8804016113281
+     ],
+     "iou": 0.9189362432219877
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.10747082531452179,
+     "box": [
+      338.7918701171875,
+      156.7830810546875,
+      456.5143127441406,
+      287.5364990234375
+     ],
+     "iou": 0.8944498586580536
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C27": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C28": {
+   "predictions": [
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.4537731409072876,
+     "box": [
+      332.87310791015625,
+      152.790283203125,
+      453.8809509277344,
+      278.6492614746094
+     ],
+     "iou": 0.9753217281521452
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.1370191127061844,
+     "box": [
+      333.77264404296875,
+      153.89871215820312,
+      453.02978515625,
+      286.7569885253906
+     ],
+     "iou": 0.9134398109308557
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C29": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C30": {
+   "predictions": [
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.24413713812828064,
+     "box": [
+      330.72369384765625,
+      148.8687744140625,
+      456.65899658203125,
+      282.10260009765625
+     ],
+     "iou": 0.9237824541873135
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.12193429470062256,
+     "box": [
+      332.3031921386719,
+      152.47787475585938,
+      455.09954833984375,
+      290.8315734863281
+     ],
+     "iou": 0.8756905735936078
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C31": {
+   "predictions": [
+    {
+     "label": "bench",
+     "mapped": "bench",
+     "confidence": 0.12334383279085159,
+     "box": [
+      225.33786010742188,
+      160.39892578125,
+      444.37322998046875,
+      232.8699493408203
+     ],
+     "iou": 0.8710008305407032
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C32": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C35": {
+   "predictions": [
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.1444811075925827,
+     "box": [
+      336.95721435546875,
+      147.4993896484375,
+      455.35455322265625,
+      278.3468933105469
+     ],
+     "iou": 0.9201232426113228
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.12375534325838089,
+     "box": [
+      337.3507995605469,
+      150.7906494140625,
+      455.24493408203125,
+      290.9378356933594
+     ],
+     "iou": 0.8341092024462063
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C37": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C41": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C44": {
+   "predictions": [
+    {
+     "label": "bench",
+     "mapped": "bench",
+     "confidence": 0.13694216310977936,
+     "box": [
+      221.48776245117188,
+      159.84652709960938,
+      442.13134765625,
+      235.8002471923828
+     ],
+     "iou": 0.8317506229153856
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C45": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C46": {
+   "predictions": [
+    {
+     "label": "bench",
+     "mapped": "bench",
+     "confidence": 0.14090806245803833,
+     "box": [
+      237.51248168945312,
+      159.9547882080078,
+      448.0333251953125,
+      231.2979278564453
+     ],
+     "iou": 0.8483460793720733
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C47": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C48": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C51": {
+   "predictions": [
+    {
+     "label": "bench",
+     "mapped": "bench",
+     "confidence": 0.19992870092391968,
+     "box": [
+      223.12857055664062,
+      159.943359375,
+      443.0520935058594,
+      235.3847198486328
+     ],
+     "iou": 0.8411355580982713
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C52": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C53": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C54": {
+   "predictions": [
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.33718132972717285,
+     "box": [
+      332.02667236328125,
+      148.52622985839844,
+      455.75262451171875,
+      282.0180969238281
+     ],
+     "iou": 0.9011039009533762
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.14540785551071167,
+     "box": [
+      332.4450988769531,
+      151.62181091308594,
+      454.50823974609375,
+      294.4993896484375
+     ],
+     "iou": 0.8454174136402133
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C55": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C56": {
+   "predictions": [
+    {
+     "label": "bench",
+     "mapped": "bench",
+     "confidence": 0.1372099071741104,
+     "box": [
+      222.5500946044922,
+      155.093505859375,
+      441.0766296386719,
+      226.5148162841797
+     ],
+     "iou": 0.8813330614941081
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C57": {
+   "predictions": [
+    {
+     "label": "traffic light",
+     "mapped": "traffic light",
+     "confidence": 0.19230829179286957,
+     "box": [
+      331.09515380859375,
+      148.30703735351562,
+      460.0606689453125,
+      279.5306396484375
+     ],
+     "iou": 0.8794373957242125
+    },
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.1116013303399086,
+     "box": [
+      332.3337097167969,
+      149.5132598876953,
+      454.0714416503906,
+      289.898681640625
+     ],
+     "iou": 0.8640759115066093
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C58": {
+   "predictions": [
+    {
+     "label": "stop sign",
+     "mapped": "stop sign",
+     "confidence": 0.1261214017868042,
+     "box": [
+      354.8874816894531,
+      137.95968627929688,
+      453.5824890136719,
+      232.609619140625
+     ],
+     "iou": 0.9373058258458677
+    }
+   ],
+   "localized": true,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C59": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  },
+  "C60": {
+   "predictions": [],
+   "localized": false,
+   "raw_correct": false,
+   "mapped_correct": false
+  }
+ }
+}

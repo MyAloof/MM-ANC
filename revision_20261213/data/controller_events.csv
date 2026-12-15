@@ -1,0 +1,142 @@
+series,order,sim_time,event
+stress50,02,60726.288,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,02,60726.3,Solution found in 0.010996 seconds
+stress50,02,60726.815,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,02,60727.281,Solution found in 0.476262 seconds
+stress50,02,60727.488,Execution request received
+stress50,02,60746.431,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_4_joint goal error 0.007079
+stress50,02,60746.434,Controller handle xarm_controller reports status ABORTED
+stress50,02,60746.435,Execution completed: ABORTED
+stress50,04,60776.247,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,04,60776.259,Solution found in 0.015000 seconds
+stress50,04,60777.95,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_2_joint goal error -0.010679
+stress50,04,60777.951,Controller handle xarm_controller reports status ABORTED
+stress50,10,60856.934,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,10,60856.947,Solution found in 0.011184 seconds
+stress50,10,60857.558,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,10,60859.675,Solution found in 2.221964 seconds
+stress50,10,60859.872,Execution request received
+stress50,10,60881.492,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_4_joint goal error 0.001653
+stress50,10,60881.492,Controller handle xarm_controller reports status ABORTED
+stress50,10,60881.492,Execution completed: ABORTED
+stress50,13,60923.055,Planner configuration 'xarm[RRTConnect]' will use planner '
+stress50,13,60923.068,Solution found in 0.011875 seconds
+stress50,13,60923.473,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,13,60923.505,Solution found in 0.032611 seconds
+stress50,13,60923.683,Execution request received
+stress50,13,60954.106,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_1_joint goal error 0.002580
+stress50,13,60954.106,Controller handle xarm_controller reports status ABORTED
+stress50,13,60954.106,Execution completed: ABORTED
+stress50,14,60972.507,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,14,60972.527,Solution found in 0.020862 seconds
+stress50,14,60973.715,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,14,60974.717,Solution found in 1.013585 seconds
+stress50,14,60974.771,Execution request received
+stress50,14,61024.204,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_1_joint goal error 0.000534
+stress50,14,61024.204,Controller handle xarm_controller reports status ABORTED
+stress50,14,61024.205,Execution completed: ABORTED
+stress50,16,61054.266,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,16,61054.275,Solution found in 0.010808 seconds
+stress50,16,61055.976,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_2_joint goal error -0.010670
+stress50,16,61055.976,Controller handle xarm_controller reports status ABORTED
+stress50,19,61095.007,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,19,61095.016,Solution found in 0.011056 seconds
+stress50,19,61096.699,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_2_joint goal error -0.010444
+stress50,19,61096.699,Controller handle xarm_controller reports status ABORTED
+stress50,20,61112.433,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,20,61112.443,Solution found in 0.010774 seconds
+stress50,20,61114.13,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_2_joint goal error -0.010029
+stress50,20,61114.13,Controller handle xarm_controller reports status ABORTED
+stress50,21,61129.687,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,21,61129.699,Solution found in 0.010885 seconds
+stress50,21,61131.359,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_2_joint goal error -0.010141
+stress50,21,61131.359,Controller handle xarm_controller reports status ABORTED
+stress50,24,61170.112,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,24,61170.125,Solution found in 0.010983 seconds
+stress50,24,61170.515,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,24,61172.069,Solution found in 1.574141 seconds
+stress50,24,61172.228,Execution request received
+stress50,24,61244.116,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_1_joint goal error 0.000671
+stress50,24,61244.116,Controller handle xarm_controller reports status ABORTED
+stress50,24,61244.116,Execution completed: ABORTED
+stress50,27,61285.793,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,27,61285.804,Solution found in 0.010844 seconds
+stress50,27,61286.393,Planner configuration 'xarm[RRTConnect]' will use planner 'g
+stress50,27,61286.404,Solution found in 0.010931 seconds
+stress50,27,61286.607,Execution request received
+stress50,27,61313.368,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_4_joint goal error 0.002123
+stress50,27,61313.368,Controller handle xarm_controller reports status ABORTED
+stress50,27,61313.369,Execution completed: ABORTED
+stress50,29,61343.133,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,29,61343.142,Solution found in 0.010814 seconds
+stress50,29,61343.533,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,29,61343.946,Solution found in 0.422009 seconds
+stress50,29,61344.14,Execution request received
+stress50,29,61392.605,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_4_joint goal error 0.003944
+stress50,29,61392.606,Controller handle xarm_controller reports status ABORTED
+stress50,29,61392.607,Execution completed: ABORTED
+stress50,30,61411.186,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,30,61411.201,Solution found in 0.011525 seconds
+stress50,30,61412.293,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,30,61412.43,Solution found in 0.138029 seconds
+stress50,30,61412.616,Execution request received
+stress50,30,61511.362,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_4_joint goal error -0.000574
+stress50,30,61511.362,Controller handle xarm_controller reports status ABORTED
+stress50,30,61511.362,Execution completed: ABORTED
+stress50,32,61541.435,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,32,61541.449,Solution found in 0.013219 seconds
+stress50,32,61541.852,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,32,61542.497,Solution found in 0.662803 seconds
+stress50,32,61542.706,Execution request received
+stress50,32,61578.657,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_1_joint goal error -0.000260
+stress50,32,61578.657,Controller handle xarm_controller reports status ABORTED
+stress50,32,61578.659,Execution completed: ABORTED
+stress50,34,61606.167,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additi
+stress50,34,61606.178,Solution found in 0.010696 seconds
+stress50,34,61607.882,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_2_joint goal error -0.010685
+stress50,34,61607.882,Controller handle xarm_controller reports status ABORTED
+stress50,36,61635.113,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,36,61635.122,Solution found in 0.011279 seconds
+stress50,36,61635.513,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,36,61635.675,Solution found in 0.171583 seconds
+stress50,36,61635.867,Execution request received
+stress50,36,61658.662,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_4_joint goal error -0.002869
+stress50,36,61658.662,Controller handle xarm_controller reports status ABORTED
+stress50,36,61658.663,Execution completed: ABORTED
+stress50,41,61728.178,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,41,61728.19,Solution found in 0.011135 seconds
+stress50,41,61728.789,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,41,61729.341,Solution found in 0.570868 seconds
+stress50,41,61729.536,Execution request received
+stress50,41,61758.392,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_4_joint goal error 0.001343
+stress50,41,61758.393,Controller handle xarm_controller reports status ABORTED
+stress50,41,61758.393,Execution completed: ABORTED
+stress50,42,61776.492,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,42,61776.505,Solution found in 0.013746 seconds
+stress50,42,61777.199,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,42,61782.066,xarm/xarm[RRTConnect]: Unable to sample any valid states for goal tree
+stress50,42,61782.068,No solution found after 5.010233 seconds
+stress50,44,61812.033,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,44,61812.045,Solution found in 0.010707 seconds
+stress50,44,61813.72,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_2_joint goal error -0.011047
+stress50,44,61813.72,Controller handle xarm_controller reports status ABORTED
+stress50,45,61829.512,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,45,61829.519,Solution found in 0.010951 seconds
+stress50,45,61831.205,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_2_joint goal error -0.010268
+stress50,45,61831.205,Controller handle xarm_controller reports status ABORTED
+stress50,48,61870.327,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,48,61870.339,Solution found in 0.010937 seconds
+stress50,48,61870.736,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,48,61870.902,Solution found in 0.175975 seconds
+stress50,48,61871.115,Execution request received
+stress50,48,61913.96,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_4_joint goal error 0.006687
+stress50,48,61913.96,Controller handle xarm_controller reports status ABORTED
+stress50,48,61913.96,Execution completed: ABORTED
+stress50,49,61932.512,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,49,61932.523,Solution found in 0.011562 seconds
+stress50,49,61933.213,Planner configuration 'xarm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+stress50,49,61933.328,Solution found in 0.121856 seconds
+stress50,49,61933.52,Execution request received
+stress50,49,61973.534,Controller 'xarm_controller' failed with error GOAL_TOLERANCE_VIOLATED: arm_4_joint goal error 0.006464
+stress50,49,61973.534,Controller handle xarm_controller reports status ABORTED
+stress50,49,61973.534,Execution completed: ABORTED

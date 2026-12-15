@@ -1,0 +1,5 @@
+<launch>
+  <include file="$(dirname)/simulation.launch"/>
+  <param name="robot_description" textfile="$(dirname)/../scratch/diagnostic_robot_effort.urdf"/>
+  <rosparam file="$(dirname)/effort_control.yaml" command="load"/>
+</launch>
