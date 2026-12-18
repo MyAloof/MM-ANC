@@ -1,4 +1,6 @@
-﻿# 新仿真执行协议（2A 的 C2 条件）
+# 12 月 15 日的 C2 预试
+
+本文记录单组预试。12 月 18 日的本地模型和规则解析器配对实验见 [配对协议](PAIRED_PROTOCOL.md) 和 [配对结果](PAIRED_RESULTS.md)。两次执行数据不能合并。原客户端所用的云端别名没有可评分的历史响应。
 
 仅在 WSL Ubuntu、Miniconda pytorch、ROS Noetic、Gazebo 和本地 GPU 上运行。使用 `coordination_parse_trials.csv` 中冻结的 60 个顺序、指令和期望序列，逐次重新调用原哈希的 `parser_baseline.py`，逐项核对两次输出。C1 不可用；本实验无人工遥控，不把云服务错误归入任务失败。
 

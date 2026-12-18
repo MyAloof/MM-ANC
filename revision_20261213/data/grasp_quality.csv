@@ -1,0 +1,51 @@
+trial,stage,phases,yaw_deg,tolerance_event_s,joint,reported_goal_error,trace_samples,min_tcp_center_distance_m,peak_lift_m,close_sent,grade
+01,perception,,-2.543038125834595,,,,0,,,False,Fail
+02,execution_failure,home > approach_plan > approach_execute > execution_failure,1.2533969137281453,60746.431,arm_4_joint,0.007079,435,0.09507557250067591,0.0,False,Fail
+03,perception,,-1.0697042946111475,,,,0,,,False,Fail
+04,home_failure,home > home_failure,1.7088227928675384,60777.95,arm_2_joint,-0.010679,105,0.49148016498609703,0.0,False,Fail
+05,perception,,0.9244638366084809,,,,0,,,False,Fail
+06,perception,,0.710597625941181,,,,0,,,False,Fail
+07,perception,,0.4691926968628546,,,,0,,,False,Fail
+08,perception,,0.4828881571595744,,,,0,,,False,Fail
+09,perception,,0.008882322834664334,,,,0,,,False,Fail
+10,execution_failure,home > approach_plan > approach_execute > execution_failure,1.058936764450086,60881.492,arm_4_joint,0.001653,512,0.09640599408527002,0.0,False,Fail
+11,perception,,-0.5475785999030992,,,,0,,,False,Fail
+12,perception,,0.967974622120129,,,,0,,,False,Fail
+13,execution_failure,home > approach_plan > approach_execute > execution_failure,-1.0698868470774467,60954.106,arm_1_joint,0.00258,642,0.09762847105571901,0.0,False,Fail
+14,execution_failure,home > approach_plan > approach_execute > execution_failure,1.5480946706461374,61024.204,arm_1_joint,0.000534,1003,0.09615400698893348,0.0,False,Fail
+15,perception,,0.7901090306297538,,,,0,,,False,Fail
+16,home_failure,home > home_failure,-0.8385364537752005,61055.976,arm_2_joint,-0.01067,105,0.4619334026225349,0.0,False,Fail
+17,perception,,1.3033924733374092,,,,0,,,False,Fail
+18,perception,,0.9553792565481282,,,,0,,,False,Fail
+19,home_failure,home > home_failure,-0.47136751130475973,61096.699,arm_2_joint,-0.010444,105,0.4664576033589338,0.0,False,Fail
+20,home_failure,home > home_failure,1.3172779499919198,61114.13,arm_2_joint,-0.010029,105,0.4761703498077699,0.0,False,Fail
+21,home_failure,home > home_failure,0.7807921556467535,61131.359,arm_2_joint,-0.010141,103,0.4881201361795691,0.0,False,Fail
+22,perception,,-0.09099138468731058,,,,0,,,False,Fail
+23,perception,,0.7577220453255613,,,,0,,,False,Fail
+24,execution_failure,home > approach_plan > approach_execute > execution_failure,-0.5955601611492121,61244.116,arm_1_joint,0.000671,1411,0.09761403530540932,0.0,False,Fail
+25,perception,,1.236617552878887,,,,0,,,False,Fail
+26,perception,,0.10997721259141764,,,,0,,,False,Fail
+27,execution_failure,home > approach_plan > approach_execute > execution_failure,-0.7635165502444928,61313.368,arm_4_joint,0.002123,573,0.09656473295100552,0.0,False,Fail
+28,perception,,1.5527372829821715,,,,0,,,False,Fail
+29,execution_failure,home > approach_plan > approach_execute > execution_failure,-0.5165893056856427,61392.605,arm_4_joint,0.003944,964,0.08833234051888454,0.0,False,Fail
+30,execution_failure,home > approach_plan > approach_execute > execution_failure,0.9136326829783494,61511.362,arm_4_joint,-0.000574,1886,0.10026164489808036,0.0,False,Fail
+31,perception,,0.7251169202949374,,,,0,,,False,Fail
+32,execution_failure,home > approach_plan > approach_execute > execution_failure,-0.2104673784530129,61578.657,arm_1_joint,-0.00026,740,0.09783236182707822,0.0,False,Fail
+33,perception,,0.49854515995785775,,,,0,,,False,Fail
+34,home_failure,home > home_failure,0.733811367642664,61607.882,arm_2_joint,-0.010685,105,0.4955165911690523,0.0,False,Fail
+35,perception,,0.7252528064265745,,,,0,,,False,Fail
+36,execution_failure,home > approach_plan > approach_execute > execution_failure,-0.26911307182761046,61658.662,arm_4_joint,-0.002869,501,0.0999618455791614,0.0,False,Fail
+37,perception,,-0.6927818284438287,,,,0,,,False,Fail
+38,perception,,1.7205983234820432,,,,0,,,False,Fail
+39,perception,,0.33565645726653914,,,,0,,,False,Fail
+40,perception,,0.634728902136892,,,,0,,,False,Fail
+41,execution_failure,home > approach_plan > approach_execute > execution_failure,1.0529455658249163,61758.392,arm_4_joint,0.001343,615,0.09880073331726774,0.0,False,Fail
+42,planning_failure:-6,home > approach_plan > planning_failure:-6,0.4514596086541412,,,,170,0.4843344081935574,0.0,False,Fail
+43,perception,,0.31780826198503354,,,,0,,,False,Fail
+44,home_failure,home > home_failure,0.8552929795626472,61813.72,arm_2_joint,-0.011047,103,0.46341234827252337,0.0,False,Fail
+45,home_failure,home > home_failure,0.013308316471506067,61831.205,arm_2_joint,-0.010268,104,0.4957637682387622,0.0,False,Fail
+46,perception,,0.12712504590256865,,,,0,,,False,Fail
+47,perception,,1.290992306051699,,,,0,,,False,Fail
+48,execution_failure,home > approach_plan > approach_execute > execution_failure,-0.5499697826762107,61913.96,arm_4_joint,0.006687,860,0.09408769736210758,0.0,False,Fail
+49,execution_failure,home > approach_plan > approach_execute > execution_failure,0.6006538886724242,61973.534,arm_4_joint,0.006464,820,0.09677851981760495,0.0,False,Fail
+50,perception,,0.5962561177405393,,,,0,,,False,Fail

@@ -1,0 +1,331 @@
+schedule,pair,id,rep,split,condition,schema,correct,target_mismatch,completed,stage,parser_s,wall_s,sim_s,interventions,command,response,reset_attempt
+1,1,HO09,1,external_adapted_english,C1L,True,True,False,False,timeout,1.2676766929999985,7.650435684000058,7.599999999999994,0,get a cup from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""cup""},
+    {""action"": ""PICK"", ""target"": ""cup""}
+]",1
+2,1,HO09,1,external_adapted_english,C2,True,True,False,False,no_target_pose,0.0002230000000054133,1.389829046999921,1.350999999999999,0,get a cup from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}, {""action"": ""PICK"", ""target"": ""cup""}]",1
+3,2,ID09,1,in_distribution,C1L,True,True,False,False,no_target_pose,1.361315897000054,6.151191983999979,6.078000000000003,0,找到桌子上的杯子，开过去，抓取它,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""cup""},
+    {""action"": ""PICK"", ""target"": ""cup""}
+]",1
+4,2,ID09,1,in_distribution,C2,True,True,False,False,no_target_pose,0.0037949999999682404,3.149271990999978,3.123000000000019,0,找到桌子上的杯子，开过去，抓取它,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}, {""action"": ""PICK"", ""target"": ""cup""}]",1
+5,3,ID06,1,in_distribution,C1L,True,False,True,False,parse_error,1.071560997000006,1.0715765969999893,1.0559999999999832,0,去桌子检测杯子,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""bottle""}
+]",1
+6,3,ID06,1,in_distribution,C2,True,True,False,False,no_target_pose,2.9900000072302646e-05,1.0994924939999464,1.0999999999999943,0,去桌子检测杯子,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}]",1
+7,4,ID04,3,in_distribution,C2,True,True,False,False,no_target_pose,1.989999998386338e-05,1.5359565909999446,1.5219999999999914,0,去桌子那里检测苹果,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}]",1
+8,4,ID04,3,in_distribution,C1L,True,True,False,False,no_target_pose,1.1192130509999743,2.329928087999974,2.2990000000000066,0,去桌子那里检测苹果,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""}
+]",1
+9,5,HO07,1,external_adapted_english,C2,True,True,False,False,timeout,2.1000000060666935e-05,6.482126594999954,6.453999999999979,0,get a apple from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+10,5,HO07,1,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.3939237890000413,2.539462298999979,2.4939999999999998,0,get a apple from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+11,6,ID05,3,in_distribution,C2,True,True,False,False,no_target_pose,1.899999995202961e-05,1.3272928869999987,1.3160000000000025,0,去苹果桌检测苹果,"[{""action"": ""NAVIGATE"", ""target"": ""苹果桌""}, {""action"": ""DETECT"", ""target"": ""apple""}]",1
+12,6,ID05,3,in_distribution,C1L,True,True,False,False,no_target_pose,0.9824752810000064,2.3285848130000204,2.2879999999999825,0,去苹果桌检测苹果,"[
+    {""action"": ""NAVIGATE"", ""target"": ""苹果桌""},
+    {""action"": ""DETECT"", ""target"": ""apple""}
+]",1
+13,7,ID08,1,in_distribution,C1L,True,True,False,False,no_target_pose,1.2609340870000096,2.36796636400004,2.345999999999975,0,去桌子那里帮我拿一个苹果,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+14,7,ID08,1,in_distribution,C2,True,True,False,False,no_target_pose,2.5699999923745054e-05,1.1128211770000007,1.0999999999999943,0,去桌子那里帮我拿一个苹果,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+15,8,ID04,1,in_distribution,C2,True,True,False,False,no_target_pose,2.0500000005085894e-05,1.1442743000000064,1.1330000000000098,0,去桌子那里检测苹果,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}]",1
+16,8,ID04,1,in_distribution,C1L,True,True,False,False,no_target_pose,0.9868472630000724,2.100709136999967,2.070999999999998,0,去桌子那里检测苹果,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""}
+]",1
+17,9,ID02,3,in_distribution,C2,True,True,False,True,navigation_complete,2.4100000018734136e-05,2.0796299940000154,2.062000000000012,0,导航到桌子,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}]",1
+18,9,ID02,3,in_distribution,C1L,True,True,False,True,navigation_complete,0.6371252989999903,1.7053886989999683,1.6839999999999975,0,导航到桌子,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""}
+]",1
+19,10,HO09,2,external_adapted_english,C2,True,True,False,False,no_target_pose,4.899999998997373e-05,2.747601722000013,2.7239999999999895,0,get a cup from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}, {""action"": ""PICK"", ""target"": ""cup""}]",1
+20,10,HO09,2,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.3465933510001378,4.467952353999976,4.427999999999997,0,get a cup from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""cup""},
+    {""action"": ""PICK"", ""target"": ""cup""}
+]",1
+21,11,ID06,2,in_distribution,C1L,True,False,True,False,parse_error,1.0296041019998938,1.0296226020000177,1.0120000000000005,0,去桌子检测杯子,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""bottle""}
+]",1
+22,11,ID06,2,in_distribution,C2,True,True,False,False,no_target_pose,2.1100000139995245e-05,1.130892256999914,1.115000000000009,0,去桌子检测杯子,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}]",1
+23,12,ID05,1,in_distribution,C2,True,True,False,False,no_target_pose,1.9699999938893598e-05,1.3185239389999879,1.3009999999999877,0,去苹果桌检测苹果,"[{""action"": ""NAVIGATE"", ""target"": ""苹果桌""}, {""action"": ""DETECT"", ""target"": ""apple""}]",1
+24,12,ID05,1,in_distribution,C1L,True,True,False,False,no_target_pose,1.0977224830000978,2.4254578499999297,2.395999999999958,0,去苹果桌检测苹果,"[
+    {""action"": ""NAVIGATE"", ""target"": ""苹果桌""},
+    {""action"": ""DETECT"", ""target"": ""apple""}
+]",1
+25,13,ID07,2,in_distribution,C2,True,True,False,False,no_target_pose,2.3899999860077514e-05,1.3207851629999823,1.3149999999999977,0,去水瓶桌检测瓶子,"[{""action"": ""NAVIGATE"", ""target"": ""水瓶桌""}, {""action"": ""DETECT"", ""target"": ""bottle""}]",1
+26,13,ID07,2,in_distribution,C1L,True,True,False,False,no_target_pose,1.0802968699999838,2.173755538000023,2.156000000000006,0,去水瓶桌检测瓶子,"[
+    {""action"": ""NAVIGATE"", ""target"": ""水瓶桌""},
+    {""action"": ""DETECT"", ""target"": ""bottle""}
+]",1
+27,14,HO03,1,external_adapted_english,C2,True,True,False,False,no_target_pose,2.3400000145556987e-05,1.1349978289999854,1.125,0,navigate to the table then locate a cup and fetch it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}, {""action"": ""PICK"", ""target"": ""cup""}]",1
+28,14,HO03,1,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.2786495200000445,2.3793928520001373,2.350999999999999,0,navigate to the table then locate a cup and fetch it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""cup""},
+    {""action"": ""PICK"", ""target"": ""cup""}
+]",1
+29,15,HO08,1,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.3088170809999156,2.410675848999972,2.3899999999999864,0,navigate to the table then find a bottle and fetch it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""bottle""},
+    {""action"": ""PICK"", ""target"": ""bottle""}
+]",1
+30,15,HO08,1,external_adapted_english,C2,True,True,False,False,no_target_pose,2.0899999981338624e-05,1.1123432679999041,1.100999999999999,0,navigate to the table then find a bottle and fetch it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""bottle""}, {""action"": ""PICK"", ""target"": ""bottle""}]",1
+31,16,HO06,1,external_adapted_english,C2,True,False,False,False,parse_error,4.46999999894615e-05,7.489999984500173e-05,0.0,0,look for a cup in the table then grasp it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}]",1
+32,16,HO06,1,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.3875162980000368,2.527728797000009,2.4909999999999854,0,look for a cup in the table then grasp it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""cup""},
+    {""action"": ""PICK"", ""target"": ""cup""}
+]",1
+33,17,ID10,2,in_distribution,C2,True,True,False,False,no_target_pose,2.8100000008635106e-05,1.1247738409999783,1.1190000000000282,0,去水瓶桌检测瓶子并抓取,"[{""action"": ""NAVIGATE"", ""target"": ""水瓶桌""}, {""action"": ""DETECT"", ""target"": ""bottle""}, {""action"": ""PICK"", ""target"": ""bottle""}]",1
+34,17,ID10,2,in_distribution,C1L,True,True,False,False,no_target_pose,1.5070155210000848,3.0562788410002213,3.0149999999999864,0,去水瓶桌检测瓶子并抓取,"[
+    {""action"": ""NAVIGATE"", ""target"": ""水瓶桌""},
+    {""action"": ""DETECT"", ""target"": ""bottle""},
+    {""action"": ""PICK"", ""target"": ""bottle""}
+]",1
+35,18,ID10,1,in_distribution,C1L,True,True,False,False,no_target_pose,1.3323357839999517,2.8355275670000992,2.808999999999969,0,去水瓶桌检测瓶子并抓取,"[
+    {""action"": ""NAVIGATE"", ""target"": ""水瓶桌""},
+    {""action"": ""DETECT"", ""target"": ""bottle""},
+    {""action"": ""PICK"", ""target"": ""bottle""}
+]",1
+36,18,ID10,1,in_distribution,C2,True,True,False,False,no_target_pose,2.0700000050055678e-05,1.1135391870000149,1.1050000000000182,0,去水瓶桌检测瓶子并抓取,"[{""action"": ""NAVIGATE"", ""target"": ""水瓶桌""}, {""action"": ""DETECT"", ""target"": ""bottle""}, {""action"": ""PICK"", ""target"": ""bottle""}]",1
+37,19,HO04,1,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.32837007299986,2.4306534510001256,2.4119999999999777,0,navigate to the table then look for a apple and take it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+38,19,HO04,1,external_adapted_english,C2,True,True,False,False,no_target_pose,2.27999998969608e-05,1.1330218770001466,1.120999999999981,0,navigate to the table then look for a apple and take it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+39,20,HO01,2,external_adapted_english,C2,True,True,False,False,no_target_pose,1.9800000018221908e-05,1.137654671000064,1.1260000000000332,0,take a apple from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+40,20,HO01,2,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.3697266849999323,2.4767368530001477,2.454999999999984,0,take a apple from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+41,21,HO05,3,external_adapted_english,C2,True,True,False,False,no_target_pose,1.9199999996999395e-05,1.1317728930000612,1.1189999999999714,0,take a bottle from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""bottle""}, {""action"": ""PICK"", ""target"": ""bottle""}]",1
+42,21,HO05,3,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.3543559100000948,2.4836915030000455,2.4639999999999986,0,take a bottle from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""bottle""},
+    {""action"": ""PICK"", ""target"": ""bottle""}
+]",1
+43,22,HO05,2,external_adapted_english,C2,True,True,False,False,no_target_pose,2.8899999961140566e-05,1.1195406199999525,1.1129999999999995,0,take a bottle from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""bottle""}, {""action"": ""PICK"", ""target"": ""bottle""}]",1
+44,22,HO05,2,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.2753513239999847,2.3933926439999595,2.353999999999985,0,take a bottle from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""bottle""},
+    {""action"": ""PICK"", ""target"": ""bottle""}
+]",1
+45,23,HO04,2,external_adapted_english,C2,True,True,False,False,no_target_pose,2.0599999970727367e-05,1.1183202300001085,1.117999999999995,0,navigate to the table then look for a apple and take it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+46,23,HO04,2,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.2142543319998822,2.3164144620000116,2.290999999999997,0,navigate to the table then look for a apple and take it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+47,24,ID04,2,in_distribution,C1L,True,True,False,False,no_target_pose,0.9349715050000214,2.0378606100000525,2.0260000000000105,0,去桌子那里检测苹果,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""}
+]",1
+48,24,ID04,2,in_distribution,C2,True,True,False,False,no_target_pose,2.0600000198101043e-05,1.1454055049998715,1.132000000000005,0,去桌子那里检测苹果,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}]",1
+49,25,HO02,3,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.2564075059999595,2.7929666130000896,2.762999999999977,0,fetch an bottle from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""bottle""},
+    {""action"": ""PICK"", ""target"": ""bottle""}
+]",1
+50,25,HO02,3,external_adapted_english,C2,True,True,False,False,no_target_pose,2.029999996011611e-05,1.1348560050000742,1.1210000000000377,0,fetch an bottle from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""bottle""}, {""action"": ""PICK"", ""target"": ""bottle""}]",1
+51,26,HO03,3,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.339534604000164,2.4427176069998495,2.4179999999999495,0,navigate to the table then locate a cup and fetch it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""cup""},
+    {""action"": ""PICK"", ""target"": ""cup""}
+]",1
+52,26,HO03,3,external_adapted_english,C2,True,True,False,False,no_target_pose,2.980000022034801e-05,1.1464188029999605,1.1399999999999864,0,navigate to the table then locate a cup and fetch it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}, {""action"": ""PICK"", ""target"": ""cup""}]",1
+53,27,ID08,3,in_distribution,C1L,True,True,False,False,no_target_pose,1.3768117409999832,2.4943754120001813,2.468999999999994,0,去桌子那里帮我拿一个苹果,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+54,27,ID08,3,in_distribution,C2,True,True,False,False,no_target_pose,5.970000006527698e-05,1.1257784699998865,1.1200000000000045,0,去桌子那里帮我拿一个苹果,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+55,28,ID09,2,in_distribution,C1L,True,True,False,False,no_target_pose,1.289296682999975,2.3941335679999156,2.3559999999999945,0,找到桌子上的杯子，开过去，抓取它,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""cup""},
+    {""action"": ""PICK"", ""target"": ""cup""}
+]",1
+56,28,ID09,2,in_distribution,C2,True,True,False,False,no_target_pose,2.300000005561742e-05,1.1246902850000424,1.117999999999995,0,找到桌子上的杯子，开过去，抓取它,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}, {""action"": ""PICK"", ""target"": ""cup""}]",1
+57,29,HO10,1,external_adapted_english,C2,True,True,False,False,no_target_pose,2.040000003944442e-05,1.1245185810000748,1.120999999999981,0,go to the table then find a apple and take it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+58,29,HO10,1,external_adapted_english,C1L,True,False,True,False,parse_error,1.4843725739999627,1.4843909740000072,1.4490000000000123,0,go to the table then find a apple and take it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""table""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+59,30,ID09,3,in_distribution,C2,True,True,False,False,no_target_pose,0.00012409999999363208,1.1638876790000268,1.1280000000000427,0,找到桌子上的杯子，开过去，抓取它,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}, {""action"": ""PICK"", ""target"": ""cup""}]",1
+60,30,ID09,3,in_distribution,C1L,True,True,False,False,no_target_pose,1.2323346810001112,2.3616353639999943,2.329999999999984,0,找到桌子上的杯子，开过去，抓取它,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""cup""},
+    {""action"": ""PICK"", ""target"": ""cup""}
+]",1
+61,31,HO02,2,external_adapted_english,C2,True,True,False,False,no_target_pose,2.220000010311196e-05,1.1057607830000507,1.0990000000000464,0,fetch an bottle from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""bottle""}, {""action"": ""PICK"", ""target"": ""bottle""}]",1
+62,31,HO02,2,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.3296795789999578,2.4350473630001943,2.401999999999987,0,fetch an bottle from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""bottle""},
+    {""action"": ""PICK"", ""target"": ""bottle""}
+]",1
+63,32,HO04,3,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.2444436819998828,2.3655340669999987,2.343999999999994,0,navigate to the table then look for a apple and take it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+64,32,HO04,3,external_adapted_english,C2,True,True,False,False,no_target_pose,2.119999999194988e-05,1.1128441859998475,1.099999999999966,0,navigate to the table then look for a apple and take it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+65,33,ID03,3,in_distribution,C2,True,True,False,False,navigation,1.929999984895403e-05,5.489912041000025,5.45599999999996,0,导航到大门,"[{""action"": ""NAVIGATE"", ""target"": ""大门""}]",1
+66,33,ID03,3,in_distribution,C1L,True,True,False,False,navigation,0.6853557930000989,6.1758154429999195,6.1299999999999955,0,导航到大门,"[
+    {""action"": ""NAVIGATE"", ""target"": ""大门""}
+]",1
+67,34,ID02,2,in_distribution,C2,True,True,False,True,navigation_complete,2.1800000013172394e-05,3.2731838550000703,3.2579999999999814,0,导航到桌子,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}]",1
+68,34,ID02,2,in_distribution,C1L,True,True,False,True,navigation_complete,0.7041626369998539,1.9728815030000533,1.9519999999999982,0,导航到桌子,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""}
+]",1
+69,35,ID06,3,in_distribution,C1L,True,False,True,False,parse_error,0.91823952499999,0.9182505250000759,0.8999999999999773,0,去桌子检测杯子,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""bottle""}
+]",1
+70,35,ID06,3,in_distribution,C2,True,True,False,False,no_target_pose,2.2499999886349542e-05,1.1408075029999054,1.1270000000000095,0,去桌子检测杯子,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}]",1
+71,36,ID01,3,in_distribution,C2,True,True,False,True,navigation_complete,1.9300000076327706e-05,0.6605786019999869,0.6550000000000296,0,导航到初始点,"[{""action"": ""NAVIGATE"", ""target"": ""初始点""}]",1
+72,36,ID01,3,in_distribution,C1L,True,True,False,True,navigation_complete,0.7716575230001581,1.423826642999984,1.410000000000025,0,导航到初始点,"[
+    {""action"": ""NAVIGATE"", ""target"": ""初始点""}
+]",1
+73,37,HO01,3,external_adapted_english,C2,True,True,False,False,no_target_pose,1.9199999996999395e-05,2.1117091629998868,2.1020000000000323,0,take a apple from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+74,37,HO01,3,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.2881189390000145,4.022404222999967,3.987000000000023,0,take a apple from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+75,38,HO06,3,external_adapted_english,C2,True,False,False,False,parse_error,2.3299999838855e-05,4.5800000179951894e-05,0.0,0,look for a cup in the table then grasp it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}]",1
+76,38,HO06,3,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.4220563410001432,2.5166730729999927,2.492999999999995,0,look for a cup in the table then grasp it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""cup""},
+    {""action"": ""PICK"", ""target"": ""cup""}
+]",1
+77,39,HO06,2,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.2481716360000519,2.344360867999967,2.312999999999988,0,look for a cup in the table then grasp it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""cup""},
+    {""action"": ""PICK"", ""target"": ""cup""}
+]",1
+78,39,HO06,2,external_adapted_english,C2,True,False,False,False,parse_error,2.040000003944442e-05,4.059999992023222e-05,0.0,0,look for a cup in the table then grasp it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}]",1
+79,40,ID03,1,in_distribution,C2,True,True,False,False,navigation,2.6999999818144715e-05,5.493675467000003,5.459000000000003,0,导航到大门,"[{""action"": ""NAVIGATE"", ""target"": ""大门""}]",1
+80,40,ID03,1,in_distribution,C1L,True,True,False,False,navigation,0.6761310109998249,6.17196161600009,6.1229999999999905,0,导航到大门,"[
+    {""action"": ""NAVIGATE"", ""target"": ""大门""}
+]",1
+81,41,HO05,1,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.3214146299999356,3.0570330699999886,3.034999999999968,0,take a bottle from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""bottle""},
+    {""action"": ""PICK"", ""target"": ""bottle""}
+]",1
+82,41,HO05,1,external_adapted_english,C2,True,True,False,False,no_target_pose,2.2400000034394907e-05,1.138773343000139,1.1310000000000286,0,take a bottle from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""bottle""}, {""action"": ""PICK"", ""target"": ""bottle""}]",1
+83,42,ID01,1,in_distribution,C1L,True,True,False,True,navigation_complete,0.6608103249998294,1.120774142000073,1.1059999999999945,0,导航到初始点,"[
+    {""action"": ""NAVIGATE"", ""target"": ""初始点""}
+]",1
+84,42,ID01,1,in_distribution,C2,True,True,False,True,navigation_complete,1.9899999870176543e-05,0.6587041029999909,0.6569999999999254,0,导航到初始点,"[{""action"": ""NAVIGATE"", ""target"": ""初始点""}]",1
+85,43,ID02,1,in_distribution,C1L,True,True,False,True,navigation_complete,0.6170157009999002,2.675035403000038,2.6560000000000628,0,导航到桌子,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""}
+]",1
+86,43,ID02,1,in_distribution,C2,True,True,False,True,navigation_complete,2.1600000081889448e-05,1.2668169999999463,1.2570000000000618,0,导航到桌子,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}]",1
+87,44,HO08,2,external_adapted_english,C2,True,True,False,False,no_target_pose,2.7200000204175012e-05,1.3082236000000194,1.3029999999999973,0,navigate to the table then find a bottle and fetch it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""bottle""}, {""action"": ""PICK"", ""target"": ""bottle""}]",1
+88,44,HO08,2,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.3555647989999215,2.4660237999999026,2.433999999999969,0,navigate to the table then find a bottle and fetch it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""bottle""},
+    {""action"": ""PICK"", ""target"": ""bottle""}
+]",1
+89,45,HO07,3,external_adapted_english,C2,True,True,False,False,no_target_pose,1.889999998638814e-05,1.125586101999943,1.122000000000071,0,get a apple from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+90,45,HO07,3,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.4298267019999003,2.5381284039999628,2.5190000000000055,0,get a apple from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+91,46,ID07,3,in_distribution,C1L,True,True,False,False,no_target_pose,1.0027275019999706,2.1069368040000427,2.08299999999997,0,去水瓶桌检测瓶子,"[
+    {""action"": ""NAVIGATE"", ""target"": ""水瓶桌""},
+    {""action"": ""DETECT"", ""target"": ""bottle""}
+]",1
+92,46,ID07,3,in_distribution,C2,True,True,False,False,no_target_pose,2.1600000081889448e-05,1.1434263959999953,1.1399999999999864,0,去水瓶桌检测瓶子,"[{""action"": ""NAVIGATE"", ""target"": ""水瓶桌""}, {""action"": ""DETECT"", ""target"": ""bottle""}]",1
+93,47,ID05,2,in_distribution,C2,True,True,False,False,no_target_pose,1.900000006571645e-05,1.5168920769999659,1.5030000000000427,0,去苹果桌检测苹果,"[{""action"": ""NAVIGATE"", ""target"": ""苹果桌""}, {""action"": ""DETECT"", ""target"": ""apple""}]",1
+94,47,ID05,2,in_distribution,C1L,True,True,False,False,no_target_pose,1.0137706840000646,2.358715871999948,2.338999999999942,0,去苹果桌检测苹果,"[
+    {""action"": ""NAVIGATE"", ""target"": ""苹果桌""},
+    {""action"": ""DETECT"", ""target"": ""apple""}
+]",1
+95,48,HO10,2,external_adapted_english,C1L,True,False,True,False,parse_error,1.252956205000146,1.2529970049999974,1.2269999999999754,0,go to the table then find a apple and take it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""table""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+96,48,HO10,2,external_adapted_english,C2,True,True,False,False,no_target_pose,2.9799999992974335e-05,1.1086797039999965,1.09699999999998,0,go to the table then find a apple and take it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+97,49,ID01,2,in_distribution,C2,True,True,False,True,navigation_complete,2.0499999891399057e-05,0.6646955060000437,0.6580000000000155,0,导航到初始点,"[{""action"": ""NAVIGATE"", ""target"": ""初始点""}]",1
+98,49,ID01,2,in_distribution,C1L,True,True,False,True,navigation_complete,0.6743137060000208,1.1320202100000643,1.1079999999999472,0,导航到初始点,"[
+    {""action"": ""NAVIGATE"", ""target"": ""初始点""}
+]",1
+99,50,ID03,2,in_distribution,C1L,True,True,False,False,navigation,0.6396507060001113,6.123934424000026,6.08299999999997,0,导航到大门,"[
+    {""action"": ""NAVIGATE"", ""target"": ""大门""}
+]",1
+100,50,ID03,2,in_distribution,C2,True,True,False,False,navigation,2.960000006169139e-05,5.690092819000029,5.653999999999996,0,导航到大门,"[{""action"": ""NAVIGATE"", ""target"": ""大门""}]",1
+101,51,HO08,3,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.3791331059999266,2.526856111000143,2.5019999999999527,0,navigate to the table then find a bottle and fetch it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""bottle""},
+    {""action"": ""PICK"", ""target"": ""bottle""}
+]",1
+102,51,HO08,3,external_adapted_english,C2,True,True,False,False,no_target_pose,2.3300000066228677e-05,1.1548487059999388,1.1309999999999718,0,navigate to the table then find a bottle and fetch it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""bottle""}, {""action"": ""PICK"", ""target"": ""bottle""}]",1
+103,52,ID10,3,in_distribution,C1L,True,True,False,False,no_target_pose,1.5824390010000116,2.880582097000115,2.8170000000000073,0,去水瓶桌检测瓶子并抓取,"[
+    {""action"": ""NAVIGATE"", ""target"": ""水瓶桌""},
+    {""action"": ""DETECT"", ""target"": ""bottle""},
+    {""action"": ""PICK"", ""target"": ""bottle""}
+]",1
+104,52,ID10,3,in_distribution,C2,True,True,False,False,no_target_pose,2.0100000028833165e-05,1.1235746959998778,1.115000000000009,0,去水瓶桌检测瓶子并抓取,"[{""action"": ""NAVIGATE"", ""target"": ""水瓶桌""}, {""action"": ""DETECT"", ""target"": ""bottle""}, {""action"": ""PICK"", ""target"": ""bottle""}]",1
+105,53,HO07,2,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.2343410969999695,2.366514094999957,2.344000000000051,0,get a apple from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+106,53,HO07,2,external_adapted_english,C2,True,True,False,False,no_target_pose,1.9099999917671084e-05,1.1270083980000436,1.125,0,get a apple from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+107,54,HO03,2,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.311150398999871,2.420498598999984,2.394999999999982,0,navigate to the table then locate a cup and fetch it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""cup""},
+    {""action"": ""PICK"", ""target"": ""cup""}
+]",1
+108,54,HO03,2,external_adapted_english,C2,True,True,False,False,no_target_pose,3.1499999977313564e-05,1.1418381000000863,1.1299999999999955,0,navigate to the table then locate a cup and fetch it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}, {""action"": ""PICK"", ""target"": ""cup""}]",1
+109,55,HO01,1,external_adapted_english,C2,True,True,False,False,no_target_pose,1.9599999859565287e-05,1.1302486009999484,1.1200000000000045,0,take a apple from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+110,55,HO01,1,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.2998664030001237,2.41101840500005,2.38799999999992,0,take a apple from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+111,56,HO02,1,external_adapted_english,C2,True,True,False,False,no_target_pose,1.950000000761065e-05,1.1400712019999446,1.1299999999999955,0,fetch an bottle from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""bottle""}, {""action"": ""PICK"", ""target"": ""bottle""}]",1
+112,56,HO02,1,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.3234741029998531,2.4277227059999404,2.408999999999992,0,fetch an bottle from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""bottle""},
+    {""action"": ""PICK"", ""target"": ""bottle""}
+]",1
+113,57,HO09,3,external_adapted_english,C1L,True,True,False,False,no_target_pose,1.2389351029999034,2.3373002050000196,2.316000000000031,0,get a cup from the table,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""cup""},
+    {""action"": ""PICK"", ""target"": ""cup""}
+]",1
+114,57,HO09,3,external_adapted_english,C2,True,True,False,False,no_target_pose,2.0899999981338624e-05,1.1044625029999224,1.100999999999999,0,get a cup from the table,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""cup""}, {""action"": ""PICK"", ""target"": ""cup""}]",1
+115,58,HO10,3,external_adapted_english,C1L,True,False,True,False,parse_error,1.3127612040000258,1.3127735040000061,1.2939999999999827,0,go to the table then find a apple and take it,"[
+    {""action"": ""NAVIGATE"", ""target"": ""table""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+116,58,HO10,3,external_adapted_english,C2,True,True,False,False,no_target_pose,2.0599999970727367e-05,1.1253095030001532,1.1240000000000236,0,go to the table then find a apple and take it,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+117,59,ID08,2,in_distribution,C1L,True,True,False,False,no_target_pose,1.2463931029999458,2.3661165060000258,2.350999999999999,0,去桌子那里帮我拿一个苹果,"[
+    {""action"": ""NAVIGATE"", ""target"": ""桌子""},
+    {""action"": ""DETECT"", ""target"": ""apple""},
+    {""action"": ""PICK"", ""target"": ""apple""}
+]",1
+118,59,ID08,2,in_distribution,C2,True,True,False,False,no_target_pose,2.170000016121776e-05,1.1336960019998514,1.127999999999929,0,去桌子那里帮我拿一个苹果,"[{""action"": ""NAVIGATE"", ""target"": ""桌子""}, {""action"": ""DETECT"", ""target"": ""apple""}, {""action"": ""PICK"", ""target"": ""apple""}]",1
+119,60,ID07,1,in_distribution,C1L,True,True,False,False,no_target_pose,1.0729347030001009,2.423931105999827,2.40199999999993,0,去水瓶桌检测瓶子,"[
+    {""action"": ""NAVIGATE"", ""target"": ""水瓶桌""},
+    {""action"": ""DETECT"", ""target"": ""bottle""}
+]",1
+120,60,ID07,1,in_distribution,C2,True,True,False,False,no_target_pose,2.5800000003073364e-05,1.318511800999886,1.3179999999999836,0,去水瓶桌检测瓶子,"[{""action"": ""NAVIGATE"", ""target"": ""水瓶桌""}, {""action"": ""DETECT"", ""target"": ""bottle""}]",1

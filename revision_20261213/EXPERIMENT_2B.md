@@ -34,6 +34,8 @@
 
 ## 复算与重跑
 
+运行 `python revision_20261213/scripts/audit_contact.py` 生成 [逐次分级表](data/grasp_quality.csv)。按仿真时间窗复核，8 次回零失败与 13 次接近中止均对应控制器返回的 GOAL_TOLERANCE_VIOLATED。记录点名第 4 轴 9 次、第 2 轴 8 次、第 1 轴 4 次。事件中列出的角度误差本身无法区分位置容差与停止速度等约束的影响。其余 1 次规划超时。所有请求都没有进入 close，采样中工具中心到球心的最小距离为 8.83 cm。距离不可作为手指是否发生接触的直接证据。
+
 在工作区根目录执行 `python revision_20261213/scripts/audit_series.py` 可从保存的 JSON 和 PNG 复算。采集脚本使用本次工作区的绝对挂载路径；异机需先调整启动脚本中的工作区和 Miniconda 路径，并构建 ROS 工作区。复跑应使用单独的新副本，将副本中已发布的 `data/stress50` 和 `data/execution_c2` 移至独立归档目录。脚本会跳过已有记录，防止覆盖证据。
 
 ```bash

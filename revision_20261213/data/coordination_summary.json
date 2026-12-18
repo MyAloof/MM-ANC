@@ -19,7 +19,7 @@
   },
   "C1": {
     "status": "not_run",
-    "reason": "DashScope Arrearage; user declined service restoration"
+    "reason": "DashScope service returned Arrearage in the preliminary check."
   },
   "execution": "not_run for both conditions",
   "paired_tests": "not estimable without C1; repetitions are nested within 20 commands",
@@ -37,5 +37,6 @@
     "ID commands are Chinese; language and distribution shift are confounded.",
     "The independent source was not authored by the prompt designer, but source pretraining overlap is unknown.",
     "No full-stack execution or valid LLM response was produced."
-  ]
+  ],
+  "scope": "December 13 parse-only archive. See execution_summary.json for the preliminary replay and paired_summary.json for the later paired simulation."
 }
