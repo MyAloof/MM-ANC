@@ -1,0 +1,572 @@
+[
+  {
+    "id": "R009",
+    "condition": "C2",
+    "command_id": "HO07",
+    "rep": 1,
+    "scene": [
+      0.704125988309137,
+      0.031492838691295155,
+      -0.09599601577814887
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "f26efeff8173709ca803bb1dcfcc162e14cc076e78b0a7ceae4eaf526d2c1863"
+  },
+  {
+    "id": "R010",
+    "condition": "C1L",
+    "command_id": "HO07",
+    "rep": 1,
+    "scene": [
+      0.704125988309137,
+      0.031492838691295155,
+      -0.09599601577814887
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "86e93832df8837c6d9e591e7cf468afbeb3b04c7ee000b24d0e81328b97efd5a"
+  },
+  {
+    "id": "R013",
+    "condition": "C1L",
+    "command_id": "ID08",
+    "rep": 1,
+    "scene": [
+      0.724765717152057,
+      -0.03109837244707935,
+      0.09146950499051346
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "697e30798538ffb654123c91b303d55d928b077ca84176a65af5e2da6a72a1e6"
+  },
+  {
+    "id": "R014",
+    "condition": "C2",
+    "command_id": "ID08",
+    "rep": 1,
+    "scene": [
+      0.724765717152057,
+      -0.03109837244707935,
+      0.09146950499051346
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "815785f1816b6a6262f0ea4dc5571379d42d78dc59d48fbf57e2c0381ddacc16"
+  },
+  {
+    "id": "R037",
+    "condition": "C1L",
+    "command_id": "HO04",
+    "rep": 1,
+    "scene": [
+      0.7498877356502073,
+      0.03494492184684986,
+      -0.037185817121498474
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "394b651e6cb7e470898676d159ed70c07254ae4955c6e02c3d6cedca77a1ae59"
+  },
+  {
+    "id": "R038",
+    "condition": "C2",
+    "command_id": "HO04",
+    "rep": 1,
+    "scene": [
+      0.7498877356502073,
+      0.03494492184684986,
+      -0.037185817121498474
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "a8cf412ea5313217a51be50b6e474316ae5e6dd6886de8a9831695d76d086d42"
+  },
+  {
+    "id": "R039",
+    "condition": "C2",
+    "command_id": "HO01",
+    "rep": 2,
+    "scene": [
+      0.7094348984814306,
+      0.027140491863176103,
+      0.018408117490031864
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "d183e9dc3eee2891b0b8925191be86c11f49630db2fef70e9a6ea37f8f6ef20a"
+  },
+  {
+    "id": "R040",
+    "condition": "C1L",
+    "command_id": "HO01",
+    "rep": 2,
+    "scene": [
+      0.7094348984814306,
+      0.027140491863176103,
+      0.018408117490031864
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "2ae350355a463f0f0d493011e8da322f25ee3692de2e6bde5b55c7b2183d8add"
+  },
+  {
+    "id": "R045",
+    "condition": "C2",
+    "command_id": "HO04",
+    "rep": 2,
+    "scene": [
+      0.6932093821743708,
+      -0.044439560589131545,
+      0.0367262210917102
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "140768cd21df7f590c2bef2e423b8e731ab463954cf9f4d5276abfd7691e2914"
+  },
+  {
+    "id": "R046",
+    "condition": "C1L",
+    "command_id": "HO04",
+    "rep": 2,
+    "scene": [
+      0.6932093821743708,
+      -0.044439560589131545,
+      0.0367262210917102
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "bf4d7a196d45412d91e1e49d68f662180cb5944e0e1f4ec2a834c16f3785b3d0"
+  },
+  {
+    "id": "R053",
+    "condition": "C1L",
+    "command_id": "ID08",
+    "rep": 3,
+    "scene": [
+      0.713009483336835,
+      -0.009164924128664029,
+      -0.09655554818029893
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "0799e526f3b68929c4aba90335b95bfb45465ccfce00693800ff1c7c7b41dff7"
+  },
+  {
+    "id": "R054",
+    "condition": "C2",
+    "command_id": "ID08",
+    "rep": 3,
+    "scene": [
+      0.713009483336835,
+      -0.009164924128664029,
+      -0.09655554818029893
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "41ea5e4376cf2750532ea50d29c08f92c4a57793a11fceecbe125301cd31c5ec"
+  },
+  {
+    "id": "R057",
+    "condition": "C2",
+    "command_id": "HO10",
+    "rep": 1,
+    "scene": [
+      0.7278491479191515,
+      0.004343157015363218,
+      0.09179284067330826
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "b654e4a3b505a88c5532fa34d255dd6eb02b57e2e329efc611e36f83a376838f"
+  },
+  {
+    "id": "R058",
+    "condition": "C1L",
+    "command_id": "HO10",
+    "rep": 1,
+    "scene": [
+      0.7278491479191515,
+      0.004343157015363218,
+      0.09179284067330826
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": false,
+    "source_sha256": "2a3fb4a4006d05d508145e9e3d9b4b47f6bab6906133a04c3331e8a565c2410d"
+  },
+  {
+    "id": "R063",
+    "condition": "C1L",
+    "command_id": "HO04",
+    "rep": 3,
+    "scene": [
+      0.7357409255727201,
+      -0.04227925080663033,
+      -0.07569068406972937
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "53e24bbcec81f292d36ccf98399d31ca5548162942b4b66ab72aac64c7735fce"
+  },
+  {
+    "id": "R064",
+    "condition": "C2",
+    "command_id": "HO04",
+    "rep": 3,
+    "scene": [
+      0.7357409255727201,
+      -0.04227925080663033,
+      -0.07569068406972937
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "a1de3ba3385fdefcaea5b01d648ebe37548328420c53146b2064e93dd037a0c2"
+  },
+  {
+    "id": "R073",
+    "condition": "C2",
+    "command_id": "HO01",
+    "rep": 3,
+    "scene": [
+      0.7355746276789855,
+      -0.03268163464867212,
+      -0.04770484143195593
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "0d67a5ec5d22f546a10a82c632328eb22e397b92d96c29f62a0c6ceb9fd47903"
+  },
+  {
+    "id": "R074",
+    "condition": "C1L",
+    "command_id": "HO01",
+    "rep": 3,
+    "scene": [
+      0.7355746276789855,
+      -0.03268163464867212,
+      -0.04770484143195593
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "416d2247e45066582d2cfb1a850014ba9c526aee9a1560c076ffb866f5701a3d"
+  },
+  {
+    "id": "R089",
+    "condition": "C2",
+    "command_id": "HO07",
+    "rep": 3,
+    "scene": [
+      0.7350086673796495,
+      0.04014765968565413,
+      -0.09247742791913408
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "1ae2a8ed9b007fe49de2395fddbc86a042543f9d68021da54e7a1e9df7fda612"
+  },
+  {
+    "id": "R090",
+    "condition": "C1L",
+    "command_id": "HO07",
+    "rep": 3,
+    "scene": [
+      0.7350086673796495,
+      0.04014765968565413,
+      -0.09247742791913408
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "631bbf5ca98340abd3eca5e817fef163eb1cd12b21fb097073aa6398a7094a67"
+  },
+  {
+    "id": "R095",
+    "condition": "C1L",
+    "command_id": "HO10",
+    "rep": 2,
+    "scene": [
+      0.6932218824761097,
+      0.038525448968229264,
+      0.04488175250006135
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": false,
+    "source_sha256": "5cc7be392373084f1d9452ffa6be512bb8fc3c961f2ea0554911a1e7c908b4b6"
+  },
+  {
+    "id": "R096",
+    "condition": "C2",
+    "command_id": "HO10",
+    "rep": 2,
+    "scene": [
+      0.6932218824761097,
+      0.038525448968229264,
+      0.04488175250006135
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "b204da8ff6cd4fb425d4d85e7b3fbb83d51b1dd11c77245a8875ab3058ba7541"
+  },
+  {
+    "id": "R105",
+    "condition": "C1L",
+    "command_id": "HO07",
+    "rep": 2,
+    "scene": [
+      0.7213361366987796,
+      -0.0038443908077971586,
+      0.047089124658197534
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "067f54466ac13ded9f8a3a2c1ad7df89c0e85bb90538afd48be1df27efc1ee50"
+  },
+  {
+    "id": "R106",
+    "condition": "C2",
+    "command_id": "HO07",
+    "rep": 2,
+    "scene": [
+      0.7213361366987796,
+      -0.0038443908077971586,
+      0.047089124658197534
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "6ddbc5b4295f639121aed856eae0a8ba48d69e3a85275c1fa541107584490cd6"
+  },
+  {
+    "id": "R109",
+    "condition": "C2",
+    "command_id": "HO01",
+    "rep": 1,
+    "scene": [
+      0.7284295252747102,
+      0.01858047525283578,
+      0.08686129263835665
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "8bfe4415d536bb65df310b77d412d28d70c5ea9b812612ad97fbb2bdba199386"
+  },
+  {
+    "id": "R110",
+    "condition": "C1L",
+    "command_id": "HO01",
+    "rep": 1,
+    "scene": [
+      0.7284295252747102,
+      0.01858047525283578,
+      0.08686129263835665
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "cfc13cc4edef867b3cfc2be479a50e7ae6e0f86841b91006c63e4d56085cc0a9"
+  },
+  {
+    "id": "R115",
+    "condition": "C1L",
+    "command_id": "HO10",
+    "rep": 3,
+    "scene": [
+      0.7355004740143779,
+      -0.022468849228130836,
+      -0.0880598935458032
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": false,
+    "source_sha256": "c503bdd1a7cf534250295772812fb07081c31644fe77b8d6eb1d5c7ccb793111"
+  },
+  {
+    "id": "R116",
+    "condition": "C2",
+    "command_id": "HO10",
+    "rep": 3,
+    "scene": [
+      0.7355004740143779,
+      -0.022468849228130836,
+      -0.0880598935458032
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "2800bae732c93cd126dd0f905f3b8c856c7717d0c9f211a40010bffc1672855a"
+  },
+  {
+    "id": "R117",
+    "condition": "C1L",
+    "command_id": "ID08",
+    "rep": 2,
+    "scene": [
+      0.7203252595091868,
+      0.0388062568815513,
+      0.047854765362439655
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "a8821eaacbc595af73e522f9058dff7abe2d7047dd922f0e5354bdbcf715591b"
+  },
+  {
+    "id": "R118",
+    "condition": "C2",
+    "command_id": "ID08",
+    "rep": 2,
+    "scene": [
+      0.7203252595091868,
+      0.0388062568815513,
+      0.047854765362439655
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open": false,
+    "dispatch": true,
+    "source_sha256": "51588ffe6ac3ee07e61f02cd0e45c3db6d2299fc0bf4217bf8bd39af7c3e883a"
+  }
+]

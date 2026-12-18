@@ -10,7 +10,7 @@ Changjiang Jiang, Haotian Ma, Shuang Wang, Mingyu He, Zihan Zeng, Yutong Li, Jia
 
 This study is being prepared for **Robotics (MDPI)**. Cite it as an unpublished draft. The Git commit identifies the data snapshot.
 
-Only results with recoverable evidence or new measurements are reported below.
+The [new acquisition study](revision_20261218/) tests the terminal approach, YOLO localization, closure and sustained lift on an unrestrained sphere. In a modified Gazebo fixture, 50/50 ramped faceted-pad trials retained the sphere and 0/50 matched flat-pad trials did. The earlier integrated ROS attempts stopped before closure. Keep these denominators separate.
 
 ## What the available records establish
 
@@ -68,7 +68,7 @@ Each condition completed the same two navigation commands in all three repetitio
 
 The [earlier 60 rule-only attempts](revision_20261213/EXPERIMENT_2A.md) supplied 48 frames to the detector test. They are excluded from the paired analysis. No images from the paired study were used to change the detector test.
 
-### Object retention in 50 new simulated approaches
+### Diagnostic ROS approaches with the original pickup interface
 
 No historical episode trace or video supports relabeling the previous 45/50 claim. We ran **50 separately reset attempts in a new diagnostic configuration** with an unrestrained red sphere, one synchronized RGB-D observation after arrival, and a MoveIt pickup request only for an accepted depth pose. The effort controller, inertias and short approach are documented in [the protocol](revision_20261213/EXPERIMENT_2B.md). The pregoal starts within TEB tolerance. This is a stress series, not a validated estimate of historical performance or a hardware test.
 
@@ -79,6 +79,25 @@ No historical episode trace or video supports relabeling the previous 45/50 clai
 No attempt reached gripper closure. All 21 homing or approach aborts coincided with goal-tolerance violations.
 
 [Per-attempt grades](revision_20261213/data/grasp_quality.csv) · [Trial summary](revision_20261213/data/stress_trials.csv) · [Raw records and images](revision_20261213/data/stress50/) · [Controller events](revision_20261213/data/controller_events.csv)
+
+### Controlled acquisition and contact sensitivity
+
+After the ROS stress test, a separate Gazebo fixture used project arm kinematics, a lower pedestal, a planar base, an idealized overhead RGB-D view, YOLOv8n class mapping, a known-radius sphere fit and force-limited joint motors. The modified fixture starts at the terminal approach. It omits global navigation, full wheel dynamics, robot occlusion, self-collision and the ROS/MoveIt pickup service. TinyRenderer supplies pixels and depth. Gazebo ODE supplies motion and contacts. There is no virtual attachment.
+
+| Condition | Retained | Secure / Marginal / Fail during 5 s hold | Secure / Marginal / Fail from lift onset |
+|---|---:|---:|---:|
+| Flat pad, direct closure | 50/50 | 50 / 0 / 0 | 0 / 50 / 0 |
+| Same, open control | 0/10 | 0 / 0 / 10 | 0 / 0 / 10 |
+| Same, position offsets up to 5 mm per axis | 20/20 | 20 / 0 / 0 | 0 / 20 / 0 |
+| Faceted pad, ramped closure | 50/50 | 50 / 0 / 0 | 50 / 0 / 0 |
+| Flat pad, ramped closure | 0/50 | 0 / 0 / 50 | 0 / 0 / 50 |
+| Faceted pad, open control | 0/10 | 0 / 0 / 10 | 0 / 0 / 10 |
+
+Retention required a 50 mm lift sustained through a 5 s hold, with contact on both fingers and no other support. The direct closure produced approximately 16.78° rotation from ascent onset and momentary finger speeds above the command limit. A subsequent matched study used 50 fresh layouts and slower closure. All 50 pairs favored the faceted pad (exact two-sided McNemar p < 0.001). The 95% Wilson interval for its retention rate was 92.9–100%. Flat-pad lifts peaked near 58.9 mm and then dropped. These are results for a deterministic simulation with one known proxy shape. Contact geometry and the closure profile materially affected the result.
+
+In the earlier 120 paired trials, **both parsers completed 0/39 pickup tasks**. A separate replay of every apple-pickup action list in the direct-closure fixture yielded 12/15 retained for C1L and 15/15 for C2. Three C1L sequences failed the waypoint check. Replay reuses model outputs and has no new inference times. It does not replace the original coordination results.
+
+[Methods and reproduction](revision_20261218/README.md) · [Direct closure](revision_20261218/data/trials.csv) · [Paired pad test](revision_20261218/data/pad_trials.csv) · [Replay](revision_20261218/data/replay.csv) · [Figure 8](revision_20261218/figures/figure8.pdf) · [Checksums](revision_20261218/SHA256SUMS)
 
 ### New detector test: 98 target-present RGB frames
 
