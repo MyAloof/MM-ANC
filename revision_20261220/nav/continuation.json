@@ -1,0 +1,8 @@
+{
+  "after": 88,
+  "reason": "Gazebo camera topic timeout before reset for 089. No in-progress trial, skipped start or replacement.",
+  "source": "306a797d450298571ee6e4a5516ce62a8379e2d775f84f65729164ca55e3331a",
+  "loaded_source": "8b5e88cfd6ba295688b1e750d8cf78fc78b1423968703c46189dad24757fde3d",
+  "design": "fc80f747a77d6c0a8e42f953b5548430e915f0f5c5bc0bbe2f0f7181ca2cc467",
+  "world": "dc79f71563f78deab6e78b4038349c0b0f65efae70b39189d907ec3f52f0fdc7"
+}

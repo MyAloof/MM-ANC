@@ -1,0 +1,37 @@
+{
+  "case": "C05",
+  "lang": "zh",
+  "command": "请把桌上的苹果递给我",
+  "expected": "apple",
+  "dx": 0.05078994267730215,
+  "dy": 0.008722783205361325,
+  "offset": 0.11,
+  "layout": "extended",
+  "wording": "transfer",
+  "condition": "rule",
+  "stage": "language",
+  "interventions": 0,
+  "photographed": false,
+  "output": [
+    {
+      "action": "NAVIGATE",
+      "target": "桌子"
+    }
+  ],
+  "raw": "[{\"action\": \"NAVIGATE\", \"target\": \"桌子\"}]",
+  "tokens": [],
+  "stop": 0,
+  "parser_s": 0.0001227000000199041,
+  "error": "This demonstration needs a navigation and detection request.",
+  "result": {
+    "ok": false,
+    "phase": "language"
+  },
+  "display": {
+    "preview_frames": 0,
+    "frames_with_boxes": 0,
+    "decision": "No frame selected",
+    "rviz_subscribers": 1
+  },
+  "wall_s": 0.001367500000014843
+}

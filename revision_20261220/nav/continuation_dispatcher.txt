@@ -1,0 +1,7 @@
+# continuation dispatcher
+_original_action=action
+def action(S,mode):
+ if mode=='nav' and (HERE/'nav/design.json').exists():
+  from resume_nav import resume
+  resume(S)
+ else:_original_action(S,mode)

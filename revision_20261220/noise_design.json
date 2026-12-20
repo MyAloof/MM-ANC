@@ -1,0 +1,33 @@
+{
+  "sources": {
+    "C18": "001",
+    "C09": "003",
+    "C08": "005",
+    "C12": "007",
+    "C04": "009",
+    "C02": "011",
+    "C05": "014",
+    "C03": "015",
+    "C11": "017",
+    "C13": "019",
+    "C20": "021",
+    "C01": "023",
+    "C17": "025",
+    "C06": "027",
+    "C14": "029",
+    "C07": "031",
+    "C10": "034",
+    "C19": "035",
+    "C15": "037",
+    "C16": "039"
+  },
+  "seed": 20032026,
+  "sd_mm": [
+    0,
+    0.5,
+    1.5,
+    3.0
+  ],
+  "draws": 10,
+  "rule": "First actual decision frame per case, with paired Gaussian fields across scales within a draw. Include original refusals. Acceptance and 3D center error <=10 mm vs synchronized simulated target. No motion or changes to the primary outcomes."
+}

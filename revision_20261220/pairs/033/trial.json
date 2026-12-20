@@ -1,0 +1,37 @@
+{
+  "case": "C10",
+  "lang": "zh",
+  "command": "请把桌上的水瓶递给我",
+  "expected": "bottle",
+  "dx": -0.0296069589807683,
+  "dy": -0.00227706569011475,
+  "offset": -0.11,
+  "layout": "inner",
+  "wording": "transfer",
+  "condition": "rule",
+  "stage": "language",
+  "interventions": 0,
+  "photographed": false,
+  "output": [
+    {
+      "action": "NAVIGATE",
+      "target": "桌子"
+    }
+  ],
+  "raw": "[{\"action\": \"NAVIGATE\", \"target\": \"桌子\"}]",
+  "tokens": [],
+  "stop": 0,
+  "parser_s": 9.279999994760146e-05,
+  "error": "This demonstration needs a navigation and detection request.",
+  "result": {
+    "ok": false,
+    "phase": "language"
+  },
+  "display": {
+    "preview_frames": 0,
+    "frames_with_boxes": 0,
+    "decision": "No frame selected",
+    "rviz_subscribers": 1
+  },
+  "wall_s": 0.00015940000002956367
+}

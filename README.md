@@ -4,13 +4,21 @@ This project combines language task coordination, autonomous navigation, YOLO pe
 
 ## Manuscript and revision status
 
-**Where the Contribution Is Decided: An Interface-Level Ablation of a Simulated Mobile Manipulation Stack**
+**From Action Sequences to Verified Delivery in Simulated Mobile Manipulation**
 
 Changjiang Jiang, Haotian Ma, Shuang Wang, Mingyu He, Zihan Zeng, Yutong Li, Jiahao Bai, Yifei Chen and Liaoyuan Zhu.
 
 This study is being prepared for **Robotics (MDPI)**. Cite it as an unpublished draft. The Git commit identifies the data snapshot.
 
 The [new acquisition study](revision_20261218/) tests the terminal approach, YOLO localization, closure and sustained lift on an unrestrained sphere. In a modified Gazebo fixture, 50/50 ramped faceted-pad trials retained the sphere and 0/50 matched flat-pad trials did. The earlier integrated ROS attempts stopped before closure. Keep these denominators separate.
+
+## Full-cycle delivery and matched controls
+
+The [review index](revision_20261220/) maps Tables S1–S4, Datasets S1–S3 and Videos S1–S2 to the public records. See the [visible simulator guide](live_mmanc/) for the project robot, wrist detector, case files and signal definitions.
+
+- The primary delivery run passed **19/20** complete cycles, including opposite-table placement and return. The live-display run repeated the same 20 layouts. Do not pool them as 40 independent layouts.
+- On 20 new matched bilingual command–layout pairs, the local Qwen parser passed **19/20** full cycles and the keyword parser passed **15/20** (two-sided exact p = 0.125). The four discordances were transfer expressions. Both failed C17 on the same jaw-speed criterion. The destination and return behavior are supplied by the controller.
+- On 24 new matched navigation blocks, direct TEB with a 3 mm tolerance and staged P control both ended within 10 mm on 24/24 starts. Median world-frame errors were 0.58 and 2.98 mm, respectively. Tighter direct TEB yielded smaller residuals on every block. The local trajectory test used a common simulation clock and a constrained drive.
 
 ## What the available records establish
 
@@ -20,16 +28,16 @@ The [revision audit package](revision_20261213/) contains the recovered navigati
 
 Error is measured in the controller's **odometry frame**, not by independent world-frame metrology. `Ours_PID` is the historical label for the scheduled proportional controller; it does not imply active integral or derivative terms.
 
-| Scenario | Logged condition | Retained n / 30 | Error, mean ± SD (cm) | d against TEB |
+| Scenario | Logged condition | All trials | Error, mean ± SD (cm) | d against TEB |
 |---|---|---:|---:|---:|
 | Open space | Baseline_TEB | 30 | 6.35 ± 2.11 | — |
-| Open space | Ablation_OpenLoop | 28 | 8.37 ± 1.89 | — |
+| Open space | Ablation_OpenLoop | 30 | 8.41 ± 2.25 | — |
 | Open space | Ours_PID | 30 | 0.78 ± 0.17 | 3.72 |
-| Near obstacle | Baseline_TEB | 29 | 2.79 ± 1.50 | — |
+| Near obstacle | Baseline_TEB | 30 | 2.98 ± 1.80 | — |
 | Near obstacle | Ablation_OpenLoop | 30 | 4.73 ± 2.81 | — |
-| Near obstacle | Ours_PID | 26 | **0.80 ± 0.06** | **1.87** |
+| Near obstacle | Ours_PID | 30 | **0.75 ± 0.15** | **1.74** |
 
-The retained sets require a disclosure: five groups match two-sided error-IQR filtering; near-obstacle Ours_PID uses the union of a lower-error fence and an upper-time fence. Its excluded trial IDs are **1, 7, 16, 24**; trial **22 is retained**. These are reconstructed historical masks, not a preregistered uniform rule. All 30 near-obstacle Ours_PID rows give **0.75035 ± 0.15041 cm**. [Figure 5](revision_20261213/figures/figure5.pdf) displays all 180 observations.
+All 180 endpoints contribute to [Figure 5](revision_20261220/Figure_5.pdf) and the primary summaries. [Table S1](revision_20261220/Table_S1.csv) retains two post hoc exclusion analyses for comparison. The historical P-control endpoints were all within 10 mm and none was below 3 mm. Their termination reasons cannot be recovered.
 
 The inspected harness uses a fixed scenario/condition/trial order and `time.time()` for elapsed time. Historical clock traces, seeds and reset trajectories were not recovered. Elapsed times must not be described as verified simulation-clock durations.
 
@@ -167,6 +175,8 @@ ROS dependencies are declared in the package manifests and normally resolved wit
 The recorded-data analysis and the local coordination experiment require no cloud credential. Keep credentials out of redistributed source and build files.
 
 ## Data availability
+
+For the current paper see the [complete study index](revision_20261220/), including the new runs, code, recorded failures and checksums.
 
 The [original CSVs](revision_20261213/data/raw/), [exclusions](revision_20261213/data/navigation_audit.csv), [paired planning matrix](revision_20261213/data/planner_paired_matrix.csv), [simulator world](revision_20261213/scripts/grasp_world.world), [robot model](src/nav_demo/urdf/gazebo_xarm.urdf.xacro), [controller settings](revision_20261213/scripts/effort_control.yaml) and [checksums](revision_20261213/data/evidence_manifest.json) document the evidence. The diagnostic robot was derived from the project model using [this script](revision_20261213/scripts/diagnostic_model.py).
 

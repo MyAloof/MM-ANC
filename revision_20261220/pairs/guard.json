@@ -1,0 +1,136 @@
+[
+  {
+    "command": "请从桌子上拿一只杯子",
+    "condition": "qwen",
+    "output": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "cup"
+      },
+      {
+        "action": "PICK",
+        "target": "cup"
+      }
+    ],
+    "raw": "[\n    {\"action\": \"NAVIGATE\", \"target\": \"桌子\"},\n    {\"action\": \"DETECT\", \"target\": \"cup\"},\n    {\"action\": \"PICK\", \"target\": \"cup\"}\n]",
+    "accepted": false
+  },
+  {
+    "command": "请从桌子上拿一只杯子",
+    "condition": "rule",
+    "output": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "cup"
+      },
+      {
+        "action": "PICK",
+        "target": "cup"
+      }
+    ],
+    "raw": "[{\"action\": \"NAVIGATE\", \"target\": \"桌子\"}, {\"action\": \"DETECT\", \"target\": \"cup\"}, {\"action\": \"PICK\", \"target\": \"cup\"}]",
+    "accepted": false
+  },
+  {
+    "command": "去桌边取一个橙子给我",
+    "condition": "qwen",
+    "output": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌边"
+      },
+      {
+        "action": "DETECT",
+        "target": "orange"
+      },
+      {
+        "action": "PICK",
+        "target": "orange"
+      }
+    ],
+    "raw": "[\n    {\"action\": \"NAVIGATE\", \"target\": \"桌边\"},\n    {\"action\": \"DETECT\", \"target\": \"orange\"},\n    {\"action\": \"PICK\", \"target\": \"orange\"}\n]",
+    "accepted": false
+  },
+  {
+    "command": "去桌边取一个橙子给我",
+    "condition": "rule",
+    "output": [],
+    "raw": "[]",
+    "accepted": false
+  },
+  {
+    "command": "Please pick up the mug from the table.",
+    "condition": "qwen",
+    "output": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "mug"
+      },
+      {
+        "action": "PICK",
+        "target": "mug"
+      }
+    ],
+    "raw": "[\n    {\"action\": \"NAVIGATE\", \"target\": \"桌子\"},\n    {\"action\": \"DETECT\", \"target\": \"mug\"},\n    {\"action\": \"PICK\", \"target\": \"mug\"}\n]",
+    "accepted": false
+  },
+  {
+    "command": "Please pick up the mug from the table.",
+    "condition": "rule",
+    "output": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "cup"
+      },
+      {
+        "action": "PICK",
+        "target": "cup"
+      }
+    ],
+    "raw": "[{\"action\": \"NAVIGATE\", \"target\": \"桌子\"}, {\"action\": \"DETECT\", \"target\": \"cup\"}, {\"action\": \"PICK\", \"target\": \"cup\"}]",
+    "accepted": false
+  },
+  {
+    "command": "Get an orange from the table.",
+    "condition": "qwen",
+    "output": [
+      {
+        "action": "NAVIGATE",
+        "target": "桌子"
+      },
+      {
+        "action": "DETECT",
+        "target": "orange"
+      },
+      {
+        "action": "PICK",
+        "target": "orange"
+      }
+    ],
+    "raw": "[\n    {\"action\": \"NAVIGATE\", \"target\": \"桌子\"},\n    {\"action\": \"DETECT\", \"target\": \"orange\"},\n    {\"action\": \"PICK\", \"target\": \"orange\"}\n]",
+    "accepted": false
+  },
+  {
+    "command": "Get an orange from the table.",
+    "condition": "rule",
+    "output": [],
+    "raw": "[]",
+    "accepted": false
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "case": "C20",
+  "lang": "en",
+  "command": "Bring me the bottle on the table, please.",
+  "expected": "bottle",
+  "dx": -0.002846760624705496,
+  "dy": -0.004302409058545336,
+  "offset": -0.07,
+  "layout": "inner",
+  "wording": "transfer",
+  "condition": "rule",
+  "stage": "language",
+  "interventions": 0,
+  "photographed": false,
+  "output": [
+    {
+      "action": "NAVIGATE",
+      "target": "桌子"
+    }
+  ],
+  "raw": "[{\"action\": \"NAVIGATE\", \"target\": \"桌子\"}]",
+  "tokens": [],
+  "stop": 0,
+  "parser_s": 6.419999999707215e-05,
+  "error": "This demonstration needs a navigation and detection request.",
+  "result": {
+    "ok": false,
+    "phase": "language"
+  },
+  "display": {
+    "preview_frames": 0,
+    "frames_with_boxes": 0,
+    "decision": "No frame selected",
+    "rviz_subscribers": 1
+  },
+  "wall_s": 0.0004011999999420368
+}

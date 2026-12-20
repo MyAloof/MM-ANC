@@ -1,0 +1,191 @@
+{
+  "plan": [
+    {
+      "block": "Open01",
+      "site": "Open",
+      "goal": [
+        2.447222392665131,
+        0.08662017539110334,
+        0.035380531594283914
+      ],
+      "initial_heading": -0.002687660335022858,
+      "control": "TEB_Open"
+    },
+    {
+      "block": "Open01",
+      "site": "Open",
+      "goal": [
+        2.447222392665131,
+        0.08662017539110334,
+        0.035380531594283914
+      ],
+      "initial_heading": -0.002687660335022858,
+      "control": "TEB_P"
+    },
+    {
+      "block": "Open01",
+      "site": "Open",
+      "goal": [
+        2.447222392665131,
+        0.08662017539110334,
+        0.035380531594283914
+      ],
+      "initial_heading": -0.002687660335022858,
+      "control": "TEB100"
+    },
+    {
+      "block": "Open01",
+      "site": "Open",
+      "goal": [
+        2.447222392665131,
+        0.08662017539110334,
+        0.035380531594283914
+      ],
+      "initial_heading": -0.002687660335022858,
+      "control": "TEB003"
+    },
+    {
+      "block": "Table01",
+      "site": "Table",
+      "goal": [
+        0.6820750570161397,
+        2.3518448313064497,
+        1.2885231944254247
+      ],
+      "initial_heading": 1.250455002496118,
+      "control": "TEB_Open"
+    },
+    {
+      "block": "Table01",
+      "site": "Table",
+      "goal": [
+        0.6820750570161397,
+        2.3518448313064497,
+        1.2885231944254247
+      ],
+      "initial_heading": 1.250455002496118,
+      "control": "TEB_P"
+    },
+    {
+      "block": "Table01",
+      "site": "Table",
+      "goal": [
+        0.6820750570161397,
+        2.3518448313064497,
+        1.2885231944254247
+      ],
+      "initial_heading": 1.250455002496118,
+      "control": "TEB100"
+    },
+    {
+      "block": "Table01",
+      "site": "Table",
+      "goal": [
+        0.6820750570161397,
+        2.3518448313064497,
+        1.2885231944254247
+      ],
+      "initial_heading": 1.250455002496118,
+      "control": "TEB003"
+    }
+  ],
+  "seed": 110,
+  "role": "pilot",
+  "world": "dc79f71563f78deab6e78b4038349c0b0f65efae70b39189d907ec3f52f0fdc7",
+  "sources": {
+    "src/map_1/worlds/map_1.world": "288f4ed829fe864c82a5f28f39d1fb61a7d2defb835c0d2ae5ea24b4a49aa8f1",
+    "src/map_1/meshes/base_link.STL": "ae7aa51ce961ee8417ca2db692a869b703cfffa788864d0cc502b88642dbb0fc",
+    "src/nav_demo/urdf/gazebo_xarm.urdf.xacro": "d16686d48fc23dde0922600af442ab5b37a9cb301b3dc904b30f4be494e7b8dc",
+    "src/nav_demo/urdf/scene_objects.urdf.xacro": "ded506882b9436cd56a9864d14b3cd1b0f598051904dc8a7f5fcb75948edd6ae",
+    "src/nav_demo/urdf/gazebo_arm.urdf.xacro": "29b03471de9361973881985451116b6a6ea66a4530edf53915d6be39222e2234",
+    "src/nav_demo/maps/map_new.pgm": "32e33886edea2167527857b317176ae01260b1f06bab1bceb4be2f80fe697c07",
+    "src/nav_demo/maps/map_new.yaml": "2b8fa914d565fe15e787a4433e626838cf61f3bf899e431e3acc96bb68d4a29f",
+    "src/xarm_description/meshes/arm_1_link.STL": "d48a14dd70c93053693d7a30177476910a12ca6a67f25db26b458f591f50d36d",
+    "src/xarm_description/meshes/arm_2_link.STL": "8bcaac919ed812272c5849158934be39e1e90e7e130e426b3bcd9d61cabc64ce",
+    "src/xarm_description/meshes/arm_3_link.STL": "63cb0e0c8ce461ddab34233a79ab002d4bc36e05adc7ecc9f7243e8c0fc3a8c3",
+    "src/xarm_description/meshes/arm_4_link.STL": "b623c6d7b6b5646d85f16edbb3f11dbb984cb82ba6c3ceaa98de75aaec0309e9",
+    "src/xarm_description/meshes/arm_5_link.STL": "189fef43358b8e05aeb60c10fffa61fc5f71e459f84b70fae08ba5ea3319a622",
+    "src/xarm_description/meshes/arm_6_link.STL": "86e5d30f15fab2debac32d0eb3e0f6005bc6f25769de962ef8be713339073d7b",
+    "src/xarm_description/meshes/base_link.STL": "0181e44ce399e874563f9b7c9ff8f6cbf2f8f80f17b4cd6fa46111a5482863a8",
+    "src/xarm_description/meshes/gripper_1_link.STL": "a962a15cd59b3184e5502ea4e38067c7215aa36112135c931741f5fb56cde93a",
+    "src/xarm_description/meshes/gripper_2_link.STL": "8b40301cb3dc4aab0031b60ce880ed69412ef5acb4ecf79b331cb885f354fb50",
+    "src/xarm_description/meshes/gripper_centor_link.STL": "34c6cce73d82fd793cf7f92f900f754dd78224c659286b509263bee0a2cc3a94",
+    "revision_20261218/scripts/world.py": "cbd5c07a7a2be7d672a40be6bae08c3b7a49d06b80b6f74ab9f680ec62570fe2",
+    "revision_20261218/scripts/pads.py": "f3be724f35d49361663586ed3ba2d88734ca2440e87131f0babf394a60eaf219",
+    "revision_20261213/scripts/local_qwen.py": "c712a679c064e802b7e5bb7dbdf01d7388fd921514e49d58e33b3cea5d23f8ea",
+    "revision_20261213/data/system_prompt.txt": "8b4a41a328abbfac4e859eb066d0cde2b3cb5381d26205075639cbe3fbddf2b0",
+    "live_mmanc/project.py": "22243718de832b096ba596f788b28794498e66a3675d8ad4611118fd5ce401f5",
+    "live_mmanc/station.py": "7c484136fc4e9ca2ce32dcb18bf00662029b08d14ae4b0df6867f713b74cd1c8",
+    "live_mmanc/motion.cc": "9bee00263d14427b91494fa3bc9d58d32666c8575a9bb2929b5d278368c8d674",
+    "live_mmanc/driver.py": "33d655f79e56e34486bbb6d0ea838cabf491699d4db9e2298521f0407ab9fb08",
+    "live_mmanc/kinematics.py": "4ffced9625323b4446c91fe02d333a2ccf9a89b1a1bfcef12ac6767ff5fe05c6",
+    "live_mmanc/wrist_rgbd.py": "586ad31dcf32aacb62343c63162de080792fdf632f67aa195763a8496193dbca",
+    "live_mmanc/navigate.py": "9a20f016ef27507ebceaa0e4b9558f0215e6c14b4446c344ae7275988c819f77",
+    "live_mmanc/desktop.py": "40a7750ed9c784b81b76945ffa85c95a0e3453b433cd87663f336bd06a7120a4",
+    "live_mmanc/rosview.py": "112e3759e6a18662d9a7db25303dc0ea2feb2fcfff9c4f5f65e6c54dc67243ec",
+    "live_mmanc/project.rviz": "e610e22dbab4393598fa400cf22560e7d5bc3ac1986add71a6d746b1f426806e",
+    "live_mmanc/measure.py": "ac5ac6cdacdf64ec554a8bb71f63132ad8aa52aaed33cb2894e6c061acca00b4",
+    "live_mmanc/fit_wrist.py": "7a97f592e3c604da930ea78a8a3431f4f1a2f404491e4455fff7c3fe6379ce3b",
+    "live_mmanc/models/wrist.pt": "9ce115a2d0abe6f82f62892b667841a8bda06759ff8f0ebd9eb58c363942b303",
+    "src/yolo_detection/scripts/yolo_detector.py": "ad74a06a29d7f57bbdfc7444785329140c6b1b627ed8569a4f40cf9c87694680",
+    "src/yolo_detection/yolov8n.pt": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+    "live_mmanc/delivery.py": "f70ca1cbda46834834e00a54fc73a3968f1edcf01d75c3a7a296e4930c4c0fa8",
+    "live_mmanc/haul.py": "94b1c537aa6b19f6e6ddd0caf01644366679403e95d92a481f2666906be604d1",
+    "live_mmanc/viewport.py": "dafdc0f74b2b38c1328c7a1c98a7042dd94c71b22a4ed8b7592de1ae8461ba7b",
+    "live_mmanc/delivery_motion.cc": "feb038e06841304afbdfe5d1ec39dc3ab98c3669eab192a84d0c9a447e38e6d0",
+    "live_mmanc/live_vision.py": "6a3c8c366130b97339d9a7d66fd246c1e3d25d205b237512582a3ec53c4c9e58",
+    "live_mmanc/vision_panel.cc": "db9757bcfa8e35c45d82a70a5ec562f53c8c3a30e139127d83ae30cd4bcec383",
+    "live_mmanc/delivery.rviz": "df38b52a9a2fa4f8f22e71dd026a74f411b93244415fd81ef39eda7a7dc181ef",
+    "live_mmanc/delivery_audit.py": "7cb898946a545b26418e86eea7f2b8b1b95f39ab8ff37cce6e102d7ba78735e4",
+    "revision_20261220/paired.py": "480589500cbbbdea8e48054564f1621e40c32fb09f6e5a99c3934d9964f0a38d",
+    "revision_20261220/review_ui.py": "719a6c8c7c37ef3383431cc781727dae2db55a77284c38b6615541487ede8517",
+    "revision_20261220/start.sh": "3668e2b6d112a32b8cb5b22669233299348d9af87e28fcf06a2546b9509226ff",
+    "revision_20261213/scripts/parser_baseline.py": "68ce670b2f8ed4902a710b32e65eaa4eeb714fd495ccd66a3c3b5d61e38689bb",
+    "revision_20261220/matched_nav.py": "fd6efa979de79c5dd79a2a97b45bf038c84683ab3e37bd62bbdac8443ca70ca2",
+    "revision_20261220/teb_bridge.cpp": "3d772d459cf2bd276a0137c5b0702c25ddf3c3a7f22910cb2c9088c39f43ac44",
+    "src/nav_demo/config/teb_local_planner_params.yaml": "fc854cce82d6b85c3a171b1742699e6d214ee4f8f7a28f9f049fd79b00c8b377"
+  },
+  "teb_version": "0.9.1",
+  "lookahead": 1,
+  "tables": {
+    "table1": [
+      -5.22,
+      6.38
+    ],
+    "table2": [
+      0.73,
+      3.05
+    ]
+  },
+  "limits": "320 x 50 ms. Brake until 16 s if stopped, then hold 1 s for everyone. stop_tick and handoff_tick use zero-based 50 ms intervals from 4.7 s. Staged controllers brake for 10 intervals after TEB100 at an upstream point. No extra time.",
+  "commands": [
+    "j",
+    "phase",
+    "odom_x",
+    "odom_y",
+    "odom_yaw",
+    "v",
+    "omega"
+  ],
+  "rows": [
+    "tick",
+    "phase",
+    "world_x",
+    "world_y",
+    "qx",
+    "qy",
+    "qz",
+    "qw",
+    "rail_x",
+    "rail_y",
+    "turn",
+    "vx",
+    "vy",
+    "w",
+    "fixed_contacts",
+    "sim_s",
+    "other_contacts"
+  ],
+  "primary": "Paired final XY difference in mm, TEB_P minus TEB003 (same 3 mm trigger, 16 s common deadline). Two-sided paired sign test. No exclusions or replacements. Other comparisons descriptive.",
+  "secondary": "World XY at common 8, 12 and 16 s, yaw at 17 s, within 10 mm at 17 s, handoff, exit time, contact flags and deadline counts. Pilot blocks excluded."
+}

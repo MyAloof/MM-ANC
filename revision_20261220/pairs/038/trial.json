@@ -1,0 +1,37 @@
+{
+  "case": "C15",
+  "lang": "en",
+  "command": "Bring me the apple on the table, please.",
+  "expected": "apple",
+  "dx": -0.03826764488655959,
+  "dy": -0.0061791388835817605,
+  "offset": -0.07,
+  "layout": "extended",
+  "wording": "transfer",
+  "condition": "rule",
+  "stage": "language",
+  "interventions": 0,
+  "photographed": false,
+  "output": [
+    {
+      "action": "NAVIGATE",
+      "target": "桌子"
+    }
+  ],
+  "raw": "[{\"action\": \"NAVIGATE\", \"target\": \"桌子\"}]",
+  "tokens": [],
+  "stop": 0,
+  "parser_s": 6.529999996018887e-05,
+  "error": "This demonstration needs a navigation and detection request.",
+  "result": {
+    "ok": false,
+    "phase": "language"
+  },
+  "display": {
+    "preview_frames": 0,
+    "frames_with_boxes": 0,
+    "decision": "No frame selected",
+    "rviz_subscribers": 1
+  },
+  "wall_s": 0.00021359999982450972
+}
