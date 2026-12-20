@@ -1,0 +1,63 @@
+Panels: []
+Visualization Manager:
+  Class: ""
+  Enabled: true
+  Global Options:
+    Background Color: 41; 53; 68
+    Fixed Frame: map
+    Frame Rate: 24
+  Displays:
+    - Class: rviz/Grid
+      Name: Floor
+      Enabled: true
+      Color: 91; 113; 139
+      Alpha: 0.6
+      Plane: XY
+      Cell Size: 0.5
+      Plane Cell Count: 55
+      Reference Frame: map
+    - Class: rviz/RobotModel
+      Enabled: true
+      Name: xArm
+      Robot Description: robot_description
+      Visual Enabled: true
+      Collision Enabled: false
+      Update Interval: 0
+    - Class: rviz/MarkerArray
+      Enabled: true
+      Name: map_1 and scene_objects
+      Marker Topic: /mmanc/scene
+      Queue Size: 3
+    - Class: rviz/Path
+      Enabled: true
+      Name: Global navigation
+      Topic: /mmanc/plan
+      Color: 74; 224; 184
+      Line Style: Billboards
+      Line Width: 0.026
+      Buffer Length: 1
+  Tools:
+    - Class: rviz/Interact
+    - Class: rviz/MoveCamera
+    - Class: rviz/FocusCamera
+    - Class: rviz/Select
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 1.55
+      Focal Point:
+        X: 0
+        Y: 0.17
+        Z: 0.30
+      Target Frame: base_link
+      Near Clip Distance: 0.01
+      Yaw: 3.79
+      Pitch: 0.49
+      Name: Arm and mobile base
+Window Geometry:
+  Width: 874
+  Height: 790
+  X: 1002
+  Y: 12
+  Hide Left Dock: true
+  Hide Right Dock: true

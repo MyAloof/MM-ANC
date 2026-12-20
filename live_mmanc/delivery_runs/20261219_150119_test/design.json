@@ -1,0 +1,208 @@
+{
+  "mode": "test",
+  "plan": [
+    {
+      "command": "take a bottle from the table",
+      "expected": "bottle",
+      "dx": 0.00010586872141796905,
+      "dy": 0.000653698041903121,
+      "offset": 0.09
+    },
+    {
+      "command": "去桌子那里帮我拿一个苹果",
+      "expected": "apple",
+      "dx": -0.019976703125519822,
+      "dy": -0.0016816521758521697,
+      "offset": -0.09
+    },
+    {
+      "command": "take a bottle from the table",
+      "expected": "bottle",
+      "dx": -0.018521084354982266,
+      "dy": -0.001148456705969002,
+      "offset": -0.09
+    },
+    {
+      "command": "take a bottle from the table",
+      "expected": "bottle",
+      "dx": -0.017949053042129733,
+      "dy": -0.00401482050609848,
+      "offset": 0.09
+    },
+    {
+      "command": "take a apple from the table",
+      "expected": "apple",
+      "dx": 0.017708517928900512,
+      "dy": -0.004383120988629913,
+      "offset": -0.09
+    },
+    {
+      "command": "take a apple from the table",
+      "expected": "apple",
+      "dx": -0.009813150426592802,
+      "dy": -0.002247294743602066,
+      "offset": -0.09
+    },
+    {
+      "command": "去水瓶桌检测瓶子并抓取",
+      "expected": "bottle",
+      "dx": 0.015468352519493314,
+      "dy": 0.0035596207038320815,
+      "offset": -0.09
+    },
+    {
+      "command": "take a apple from the table",
+      "expected": "apple",
+      "dx": 0.020307422190953044,
+      "dy": -0.0020931997894583832,
+      "offset": 0.09
+    },
+    {
+      "command": "去水瓶桌检测瓶子并抓取",
+      "expected": "bottle",
+      "dx": 0.007474441827725206,
+      "dy": -0.004914425424398785,
+      "offset": 0.09
+    },
+    {
+      "command": "去桌子那里帮我拿一个苹果",
+      "expected": "apple",
+      "dx": -0.03299782927053008,
+      "dy": -0.004457078021555411,
+      "offset": 0.09
+    },
+    {
+      "command": "take a bottle from the table",
+      "expected": "bottle",
+      "dx": 0.003199473400997889,
+      "dy": 0.002447737570993389,
+      "offset": -0.09
+    },
+    {
+      "command": "去桌子那里帮我拿一个苹果",
+      "expected": "apple",
+      "dx": -0.00764288222190343,
+      "dy": 0.002455320438745692,
+      "offset": 0.09
+    },
+    {
+      "command": "take a apple from the table",
+      "expected": "apple",
+      "dx": -0.028353155787713295,
+      "dy": 0.0033770456759084347,
+      "offset": 0.09
+    },
+    {
+      "command": "take a bottle from the table",
+      "expected": "bottle",
+      "dx": -0.012107366328876278,
+      "dy": -0.0031223929723568824,
+      "offset": 0.09
+    },
+    {
+      "command": "去水瓶桌检测瓶子并抓取",
+      "expected": "bottle",
+      "dx": -0.028009430637178485,
+      "dy": 0.004249881730577461,
+      "offset": -0.09
+    },
+    {
+      "command": "去水瓶桌检测瓶子并抓取",
+      "expected": "bottle",
+      "dx": -0.02099656109995259,
+      "dy": -0.0038546888189794435,
+      "offset": 0.09
+    },
+    {
+      "command": "去桌子那里帮我拿一个苹果",
+      "expected": "apple",
+      "dx": -0.013346691306170472,
+      "dy": -0.00346087115954724,
+      "offset": -0.09
+    },
+    {
+      "command": "去桌子那里帮我拿一个苹果",
+      "expected": "apple",
+      "dx": -0.029419283790035475,
+      "dy": 0.002563025393670363,
+      "offset": -0.09
+    },
+    {
+      "command": "take a apple from the table",
+      "expected": "apple",
+      "dx": 0.011410606345032784,
+      "dy": -0.0013240137483625314,
+      "offset": 0.09
+    },
+    {
+      "command": "去水瓶桌检测瓶子并抓取",
+      "expected": "bottle",
+      "dx": -0.0055985239438082965,
+      "dy": -0.003975429009208126,
+      "offset": -0.09
+    }
+  ],
+  "sources": {
+    "src/map_1/worlds/map_1.world": "288f4ed829fe864c82a5f28f39d1fb61a7d2defb835c0d2ae5ea24b4a49aa8f1",
+    "src/map_1/meshes/base_link.STL": "ae7aa51ce961ee8417ca2db692a869b703cfffa788864d0cc502b88642dbb0fc",
+    "src/nav_demo/urdf/gazebo_xarm.urdf.xacro": "d16686d48fc23dde0922600af442ab5b37a9cb301b3dc904b30f4be494e7b8dc",
+    "src/nav_demo/urdf/scene_objects.urdf.xacro": "ded506882b9436cd56a9864d14b3cd1b0f598051904dc8a7f5fcb75948edd6ae",
+    "src/nav_demo/urdf/gazebo_arm.urdf.xacro": "29b03471de9361973881985451116b6a6ea66a4530edf53915d6be39222e2234",
+    "src/nav_demo/maps/map_new.pgm": "32e33886edea2167527857b317176ae01260b1f06bab1bceb4be2f80fe697c07",
+    "src/nav_demo/maps/map_new.yaml": "2b8fa914d565fe15e787a4433e626838cf61f3bf899e431e3acc96bb68d4a29f",
+    "src/xarm_description/meshes/arm_1_link.STL": "d48a14dd70c93053693d7a30177476910a12ca6a67f25db26b458f591f50d36d",
+    "src/xarm_description/meshes/arm_2_link.STL": "8bcaac919ed812272c5849158934be39e1e90e7e130e426b3bcd9d61cabc64ce",
+    "src/xarm_description/meshes/arm_3_link.STL": "63cb0e0c8ce461ddab34233a79ab002d4bc36e05adc7ecc9f7243e8c0fc3a8c3",
+    "src/xarm_description/meshes/arm_4_link.STL": "b623c6d7b6b5646d85f16edbb3f11dbb984cb82ba6c3ceaa98de75aaec0309e9",
+    "src/xarm_description/meshes/arm_5_link.STL": "189fef43358b8e05aeb60c10fffa61fc5f71e459f84b70fae08ba5ea3319a622",
+    "src/xarm_description/meshes/arm_6_link.STL": "86e5d30f15fab2debac32d0eb3e0f6005bc6f25769de962ef8be713339073d7b",
+    "src/xarm_description/meshes/base_link.STL": "0181e44ce399e874563f9b7c9ff8f6cbf2f8f80f17b4cd6fa46111a5482863a8",
+    "src/xarm_description/meshes/gripper_1_link.STL": "a962a15cd59b3184e5502ea4e38067c7215aa36112135c931741f5fb56cde93a",
+    "src/xarm_description/meshes/gripper_2_link.STL": "8b40301cb3dc4aab0031b60ce880ed69412ef5acb4ecf79b331cb885f354fb50",
+    "src/xarm_description/meshes/gripper_centor_link.STL": "34c6cce73d82fd793cf7f92f900f754dd78224c659286b509263bee0a2cc3a94",
+    "revision_20261218/scripts/world.py": "cbd5c07a7a2be7d672a40be6bae08c3b7a49d06b80b6f74ab9f680ec62570fe2",
+    "revision_20261218/scripts/pads.py": "f3be724f35d49361663586ed3ba2d88734ca2440e87131f0babf394a60eaf219",
+    "revision_20261213/scripts/local_qwen.py": "c712a679c064e802b7e5bb7dbdf01d7388fd921514e49d58e33b3cea5d23f8ea",
+    "revision_20261213/data/system_prompt.txt": "8b4a41a328abbfac4e859eb066d0cde2b3cb5381d26205075639cbe3fbddf2b0",
+    "live_mmanc/project.py": "22243718de832b096ba596f788b28794498e66a3675d8ad4611118fd5ce401f5",
+    "live_mmanc/station.py": "7c484136fc4e9ca2ce32dcb18bf00662029b08d14ae4b0df6867f713b74cd1c8",
+    "live_mmanc/motion.cc": "9bee00263d14427b91494fa3bc9d58d32666c8575a9bb2929b5d278368c8d674",
+    "live_mmanc/driver.py": "33d655f79e56e34486bbb6d0ea838cabf491699d4db9e2298521f0407ab9fb08",
+    "live_mmanc/kinematics.py": "4ffced9625323b4446c91fe02d333a2ccf9a89b1a1bfcef12ac6767ff5fe05c6",
+    "live_mmanc/wrist_rgbd.py": "586ad31dcf32aacb62343c63162de080792fdf632f67aa195763a8496193dbca",
+    "live_mmanc/navigate.py": "9a20f016ef27507ebceaa0e4b9558f0215e6c14b4446c344ae7275988c819f77",
+    "live_mmanc/desktop.py": "40a7750ed9c784b81b76945ffa85c95a0e3453b433cd87663f336bd06a7120a4",
+    "live_mmanc/rosview.py": "112e3759e6a18662d9a7db25303dc0ea2feb2fcfff9c4f5f65e6c54dc67243ec",
+    "live_mmanc/project.rviz": "e610e22dbab4393598fa400cf22560e7d5bc3ac1986add71a6d746b1f426806e",
+    "live_mmanc/measure.py": "ac5ac6cdacdf64ec554a8bb71f63132ad8aa52aaed33cb2894e6c061acca00b4",
+    "live_mmanc/fit_wrist.py": "7a97f592e3c604da930ea78a8a3431f4f1a2f404491e4455fff7c3fe6379ce3b",
+    "live_mmanc/models/wrist.pt": "9ce115a2d0abe6f82f62892b667841a8bda06759ff8f0ebd9eb58c363942b303",
+    "src/yolo_detection/scripts/yolo_detector.py": "ad74a06a29d7f57bbdfc7444785329140c6b1b627ed8569a4f40cf9c87694680",
+    "src/yolo_detection/yolov8n.pt": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+    "live_mmanc/delivery.py": "12dcfb48256585f6a1d759e6c2399680e5cede4e7c802d8b6291f0f1a4462a06",
+    "live_mmanc/delivery_ui.py": "79ecadaa49ef0dd80305f00a51f4feaf7ba0f039f6f0f05c52ccdfc64333f67e",
+    "live_mmanc/haul.py": "94b1c537aa6b19f6e6ddd0caf01644366679403e95d92a481f2666906be604d1",
+    "live_mmanc/viewport.py": "7ea62c8f9b1ac2dddd6147f34fb282a5ffca6e5da0a9c761d5855676437b67ad",
+    "live_mmanc/delivery_motion.cc": "feb038e06841304afbdfe5d1ec39dc3ab98c3669eab192a84d0c9a447e38e6d0"
+  },
+  "world": "e3974d25f353810143ca124ade33dadbb3615aa91be9cef9879b62fa2a7481a7",
+  "model": {
+    "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+    "files": {
+      "qwen2.5-7b-instruct-q4_0-00001-of-00002.gguf": "09cda9ec3aff8b5d3a760ddd16d26351e2dbf01f5c4ad4d05e18ac666708a6a2",
+      "qwen2.5-7b-instruct-q4_0-00002-of-00002.gguf": "db92b5c30da42fbfa33af1c501f4be6fcba1c85348d879d794b475154c0fe564",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+    },
+    "quantization": "Q4_0",
+    "decoding": "greedy",
+    "temperature": null,
+    "top_p": null,
+    "max_new_tokens": 192,
+    "prompt_sha256": "8b4a41a328abbfac4e859eb066d0cde2b3cb5381d26205075639cbe3fbddf2b0",
+    "inference_sha256": "c712a679c064e802b7e5bb7dbdf01d7388fd921514e49d58e33b3cea5d23f8ea",
+    "triton": "3.6.0",
+    "gpu": "NVIDIA GeForce RTX 5060"
+  },
+  "python": "$HOME/miniconda3/envs/pytorch/bin/python"
+}

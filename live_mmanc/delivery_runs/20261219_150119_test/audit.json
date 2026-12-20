@@ -1,0 +1,565 @@
+{
+  "apple": {
+    "trials": 10,
+    "passed": 9,
+    "percent": 90.0,
+    "wilson95_pct": [
+      59.585,
+      98.212
+    ],
+    "frames_reproduced": 10,
+    "rejected": [
+      [
+        12,
+        "vision",
+        "Depth fit rejected"
+      ]
+    ],
+    "rows": {
+      "low": 90638,
+      "median": 93206.0,
+      "high": 93686
+    },
+    "pose_error_mm": {
+      "low": 0.13756208408336315,
+      "median": 0.14080760571797885,
+      "high": 0.14290252683281976
+    },
+    "nav_error_mm": {
+      "low": 4.862280799172166,
+      "median": 4.862280799172166,
+      "high": 4.862280799172166
+    },
+    "dock_error_mm": {
+      "low": 1.0989490135162483,
+      "median": 1.1470913257670716,
+      "high": 1.2990811913342704
+    },
+    "min_height_mm": {
+      "low": 99.99639999999998,
+      "median": 99.99740000000001,
+      "high": 99.9975999999999
+    },
+    "confidence": {
+      "low": 0.9729438424110413,
+      "median": 0.980467677116394,
+      "high": 0.987348198890686
+    },
+    "drive_m": {
+      "low": 24.1363500185921,
+      "median": 24.175813307183486,
+      "high": 24.227200308984756
+    },
+    "wall_s": {
+      "low": 44.80436635399997,
+      "median": 46.36109512799999,
+      "high": 77.190771574
+    },
+    "model_s": {
+      "low": 1.2443419019999737,
+      "median": 1.3588649020000503,
+      "high": 2.090255194000065
+    },
+    "sim_s": {
+      "low": 181.27599999999998,
+      "median": 186.41199999999998,
+      "high": 187.37199999999999
+    },
+    "bilateral": {
+      "low": 2501,
+      "median": 2501.0,
+      "high": 2501
+    },
+    "max_arm_measured": {
+      "low": 0.35005000000004616,
+      "median": 0.35005000000004616,
+      "high": 0.35005000000004616
+    },
+    "max_jaw_measured": {
+      "low": 0.35000000000001696,
+      "median": 0.35000000000001696,
+      "high": 0.35000000000001696
+    },
+    "overspeed_steps": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "carry_ticks": {
+      "low": 39560,
+      "median": 39680.0,
+      "high": 40040
+    },
+    "carry_distance_m": {
+      "low": 11.358010934472185,
+      "median": 11.405523627756578,
+      "high": 11.556126844925997
+    },
+    "carry_rise_mm": {
+      "low": 99.18090000000002,
+      "median": 99.1867999999999,
+      "high": 99.18929999999992
+    },
+    "carry_contact_loss": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "carry_support": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "slip_mm": {
+      "low": 0.45648982697354096,
+      "median": 0.4620741713889149,
+      "high": 0.4636592250972082
+    },
+    "rotation_deg": {
+      "low": 0.3017431836633652,
+      "median": 0.30474565473606324,
+      "high": 0.3058206412385432
+    },
+    "placement_mm": {
+      "low": 1.152809940969506,
+      "median": 1.1802311044869962,
+      "high": 1.1988746890311153
+    },
+    "max_placement_mm": {
+      "low": 1.152809940969506,
+      "median": 1.1802311044869962,
+      "high": 1.1988746890311153
+    },
+    "height_error_mm": {
+      "low": 0.0,
+      "median": 0.0,
+      "high": 0.0
+    },
+    "tilt_deg": {
+      "low": 0.5028912481567331,
+      "median": 0.5216884807257983,
+      "high": 0.5450085636753037
+    },
+    "no_table_steps": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "post_finger_contacts": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "other_shift_mm": {
+      "low": 0.0,
+      "median": 0.0,
+      "high": 0.0
+    },
+    "return_mm": {
+      "low": 1.0791219578898392,
+      "median": 1.0791871617101456,
+      "high": 1.0794798238040395
+    },
+    "return_yaw_deg": {
+      "low": 0.05040882860492128,
+      "median": 0.050443206069409885,
+      "high": 0.050443206069409885
+    },
+    "joint_error_rad": {
+      "low": 2.9000000000278803e-06,
+      "median": 2.9000000000278803e-06,
+      "high": 2.9000000000278803e-06
+    },
+    "release_motion_mm": {
+      "low": 0.0,
+      "median": 0.0,
+      "high": 0.0
+    },
+    "object_jumps_mm": {
+      "low": 1.0614021009969636,
+      "median": 1.061562913820876,
+      "high": 1.061663812136017
+    },
+    "post_s": {
+      "low": 54.20399999999998,
+      "median": 60.139999999999986,
+      "high": 60.22
+    }
+  },
+  "bottle": {
+    "trials": 10,
+    "passed": 10,
+    "percent": 100.0,
+    "wilson95_pct": [
+      72.247,
+      100.0
+    ],
+    "frames_reproduced": 10,
+    "rejected": [],
+    "rows": {
+      "low": 71536,
+      "median": 73780.0,
+      "high": 75384
+    },
+    "pose_error_mm": {
+      "low": 0.12985383963228048,
+      "median": 0.1302118525058834,
+      "high": 0.13083148491110788
+    },
+    "nav_error_mm": {
+      "low": 4.858187126902657,
+      "median": 4.858187126902657,
+      "high": 4.858187126902657
+    },
+    "dock_error_mm": {
+      "low": 1.095615941592621,
+      "median": 1.163248167203391,
+      "high": 1.2276166818924366
+    },
+    "min_height_mm": {
+      "low": 64.00340000000004,
+      "median": 64.00360000000005,
+      "high": 64.0037
+    },
+    "confidence": {
+      "low": 0.9752249717712402,
+      "median": 0.9835670292377472,
+      "high": 0.9897831082344055
+    },
+    "drive_m": {
+      "low": 20.25892466004152,
+      "median": 20.43343032163731,
+      "high": 20.59503328205966
+    },
+    "wall_s": {
+      "low": 34.75523862800014,
+      "median": 36.24985854800002,
+      "high": 71.21337828399999
+    },
+    "model_s": {
+      "low": 1.3244690120000087,
+      "median": 1.4484739955000236,
+      "high": 1.834750492000012
+    },
+    "sim_s": {
+      "low": 143.072,
+      "median": 147.56,
+      "high": 150.768
+    },
+    "bilateral": {
+      "low": 2501,
+      "median": 2501.0,
+      "high": 2501
+    },
+    "max_arm_measured": {
+      "low": 0.3500500000000184,
+      "median": 0.35005000000004616,
+      "high": 0.35005000000004616
+    },
+    "max_jaw_measured": {
+      "low": 0.35000000000001696,
+      "median": 0.35000000000001696,
+      "high": 0.35000000000001696
+    },
+    "overspeed_steps": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "carry_ticks": {
+      "low": 22640,
+      "median": 22760.0,
+      "high": 22880
+    },
+    "carry_distance_m": {
+      "low": 7.293369117087677,
+      "median": 7.40309946145077,
+      "high": 7.500161903075348
+    },
+    "carry_rise_mm": {
+      "low": 64.00229999999996,
+      "median": 64.00260000000002,
+      "high": 64.00260000000002
+    },
+    "carry_contact_loss": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "carry_support": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "slip_mm": {
+      "low": 0.6447031622471325,
+      "median": 0.6471062575487179,
+      "high": 0.6639234424428809
+    },
+    "rotation_deg": {
+      "low": 0.3633450249108051,
+      "median": 0.3650250911908356,
+      "high": 0.37464439451146675
+    },
+    "placement_mm": {
+      "low": 1.3441287512734759,
+      "median": 1.3615524920365631,
+      "high": 1.3710158131835601
+    },
+    "max_placement_mm": {
+      "low": 1.3441287512734759,
+      "median": 1.3615524920365631,
+      "high": 1.3710158131835601
+    },
+    "height_error_mm": {
+      "low": 0.00020000000000575113,
+      "median": 0.0006500000000464468,
+      "high": 0.0010000000000287557
+    },
+    "tilt_deg": {
+      "low": 0.00029991647633461076,
+      "median": 0.0010888923514230002,
+      "high": 0.0016959553208906392
+    },
+    "no_table_steps": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "post_finger_contacts": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "other_shift_mm": {
+      "low": 0.0,
+      "median": 0.0,
+      "high": 0.0
+    },
+    "return_mm": {
+      "low": 0.9753000205065104,
+      "median": 1.0367500193588426,
+      "high": 1.0982000182116187
+    },
+    "return_yaw_deg": {
+      "low": 0.04709713281756854,
+      "median": 0.04711432155023568,
+      "high": 0.04713151028290282
+    },
+    "joint_error_rad": {
+      "low": 2.9000000000278803e-06,
+      "median": 2.9000000000278803e-06,
+      "high": 2.9000000000278803e-06
+    },
+    "release_motion_mm": {
+      "low": 0.0,
+      "median": 0.0,
+      "high": 0.0
+    },
+    "object_jumps_mm": {
+      "low": 1.0623563385229897,
+      "median": 1.062392815766405,
+      "high": 1.062406325282651
+    },
+    "post_s": {
+      "low": 39.627999999999986,
+      "median": 42.396,
+      "high": 45.244000000000014
+    }
+  },
+  "all": {
+    "trials": 20,
+    "passed": 19,
+    "percent": 95.0,
+    "wilson95_pct": [
+      76.387,
+      99.112
+    ],
+    "frames_reproduced": 20,
+    "rejected": [
+      [
+        12,
+        "vision",
+        "Depth fit rejected"
+      ]
+    ],
+    "rows": {
+      "low": 71536,
+      "median": 75384.0,
+      "high": 93686
+    },
+    "pose_error_mm": {
+      "low": 0.12985383963228048,
+      "median": 0.13083148491110788,
+      "high": 0.14290252683281976
+    },
+    "nav_error_mm": {
+      "low": 4.858187126902657,
+      "median": 4.858187126902657,
+      "high": 4.862280799172166
+    },
+    "dock_error_mm": {
+      "low": 1.095615941592621,
+      "median": 1.1565566291766671,
+      "high": 1.2990811913342704
+    },
+    "min_height_mm": {
+      "low": 64.00340000000004,
+      "median": 64.0037,
+      "high": 99.9975999999999
+    },
+    "confidence": {
+      "low": 0.9729438424110413,
+      "median": 0.9818921685218811,
+      "high": 0.9897831082344055
+    },
+    "drive_m": {
+      "low": 20.25892466004152,
+      "median": 20.59503328205966,
+      "high": 24.227200308984756
+    },
+    "wall_s": {
+      "low": 34.75523862800014,
+      "median": 44.80436635399997,
+      "high": 77.190771574
+    },
+    "model_s": {
+      "low": 1.2443419019999737,
+      "median": 1.4150068009998904,
+      "high": 2.090255194000065
+    },
+    "sim_s": {
+      "low": 143.072,
+      "median": 150.768,
+      "high": 187.37199999999999
+    },
+    "bilateral": {
+      "low": 2501,
+      "median": 2501.0,
+      "high": 2501
+    },
+    "max_arm_measured": {
+      "low": 0.3500500000000184,
+      "median": 0.35005000000004616,
+      "high": 0.35005000000004616
+    },
+    "max_jaw_measured": {
+      "low": 0.35000000000001696,
+      "median": 0.35000000000001696,
+      "high": 0.35000000000001696
+    },
+    "overspeed_steps": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "carry_ticks": {
+      "low": 22640,
+      "median": 22880.0,
+      "high": 40040
+    },
+    "carry_distance_m": {
+      "low": 7.293369117087677,
+      "median": 7.500161903075348,
+      "high": 11.556126844925997
+    },
+    "carry_rise_mm": {
+      "low": 64.00229999999996,
+      "median": 64.00260000000002,
+      "high": 99.18929999999992
+    },
+    "carry_contact_loss": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "carry_support": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "slip_mm": {
+      "low": 0.45648982697354096,
+      "median": 0.6447031622471325,
+      "high": 0.6639234424428809
+    },
+    "rotation_deg": {
+      "low": 0.3017431836633652,
+      "median": 0.3633450249108051,
+      "high": 0.37464439451146675
+    },
+    "placement_mm": {
+      "low": 1.152809940969506,
+      "median": 1.3441287512734759,
+      "high": 1.3710158131835601
+    },
+    "max_placement_mm": {
+      "low": 1.152809940969506,
+      "median": 1.3441287512734759,
+      "high": 1.3710158131835601
+    },
+    "height_error_mm": {
+      "low": 0.0,
+      "median": 0.00020000000000575113,
+      "high": 0.0010000000000287557
+    },
+    "tilt_deg": {
+      "low": 0.00029991647633461076,
+      "median": 0.0016959553208906392,
+      "high": 0.5450085636753037
+    },
+    "no_table_steps": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "post_finger_contacts": {
+      "low": 0,
+      "median": 0.0,
+      "high": 0
+    },
+    "other_shift_mm": {
+      "low": 0.0,
+      "median": 0.0,
+      "high": 0.0
+    },
+    "return_mm": {
+      "low": 0.9753000205065104,
+      "median": 1.0791871617101456,
+      "high": 1.0982000182116187
+    },
+    "return_yaw_deg": {
+      "low": 0.04709713281756854,
+      "median": 0.04713151028290282,
+      "high": 0.050443206069409885
+    },
+    "joint_error_rad": {
+      "low": 2.9000000000278803e-06,
+      "median": 2.9000000000278803e-06,
+      "high": 2.9000000000278803e-06
+    },
+    "release_motion_mm": {
+      "low": 0.0,
+      "median": 0.0,
+      "high": 0.0
+    },
+    "object_jumps_mm": {
+      "low": 1.0614021009969636,
+      "median": 1.0623563385229897,
+      "high": 1.062406325282651
+    },
+    "post_s": {
+      "low": 39.627999999999986,
+      "median": 45.244000000000014,
+      "high": 60.22
+    },
+    "total_ticks": 1573952,
+    "forbidden_contacts": 0
+  },
+  "display_frames": 0,
+  "frames_with_boxes": 0,
+  "metric_subset": "Ranges and medians refer to completed cycles. Percentages use every scheduled command.",
+  "ordered_input_digest": "96536b1c176e4c9c90f8b35006bd48c8053f23a2f7e1ea0a72821ef074920a1d",
+  "verifier_sha256": "7cb898946a545b26418e86eea7f2b8b1b95f39ab8ff37cce6e102d7ba78735e4",
+  "scope": "Project two-table scene, simulation only. Repeated language templates. No physical trials."
+}

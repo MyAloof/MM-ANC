@@ -1,0 +1,17 @@
+{"label": "model", "tick": 1100, "view": "Gazebo", "focus": [0.0, 0.0, 0.45], "offset": [0.88, -0.84, 0.31]}
+{"label": "model_rviz", "tick": 1100, "view": "RViz", "focus": null, "offset": null}
+{"label": "scene", "tick": 1100, "view": "Gazebo", "focus": [0.0, 7.5, 0.0], "offset": [1.0, -9.5, 21.5]}
+{"label": "stations", "tick": 1100, "view": "Gazebo", "focus": [-2.25, 3.8, 0.2], "offset": [-1.15, -5.4, 8.7]}
+{"label": "grip_side", "tick": 19045, "view": "Gazebo", "focus": [0.7099632786766493, 2.856392295467957, 0.6218914896111281], "offset": [-0.58, -0.18, 0.11]}
+{"label": "grip_oblique", "tick": 19045, "view": "Gazebo", "focus": [0.7099632786766493, 2.856392295467957, 0.6218914896111281], "offset": [-0.38, 0.44, 0.25]}
+{"label": "grip_overhead", "tick": 19045, "view": "Gazebo", "focus": [0.7099632786766493, 2.856392295467957, 0.6218914896111281], "offset": [0.2, 0.27, 0.58]}
+{"label": "grip_rviz", "tick": 19045, "view": "RViz", "focus": null, "offset": null}
+{"label": "navigation_map", "tick": 31141, "view": "Gazebo", "focus": [-2.45, 4.8, 0.0], "offset": [1.5, -4.1, 10.4]}
+{"label": "navigation_rviz", "tick": 31141, "view": "RViz", "focus": null, "offset": null}
+{"label": "navigation_carry", "tick": 31141, "view": "Gazebo", "focus": [-3.995763, 4.485444, 0.35], "offset": [-1.06, -1.1, 0.7]}
+{"label": "release", "tick": 61305, "view": "Gazebo", "focus": [-5.31, 6.54, 0.55], "offset": [0.52, 0.33, 0.225]}
+{"label": "place_close", "tick": 68625, "view": "Gazebo", "focus": [-5.31, 6.54, 0.525], "offset": [0.52, 0.44, 0.245]}
+{"label": "place_table", "tick": 68625, "view": "Gazebo", "focus": [-5.278499999999999, 6.415, 0.47], "offset": [-0.68, 0.68, 0.62]}
+{"label": "place_top", "tick": 68625, "view": "Gazebo", "focus": [-5.247, 6.41, 0.49], "offset": [0.15, 0.32, 0.97]}
+{"label": "place_retreat", "tick": 68625, "view": "Gazebo", "focus": [-5.31, 6.54, 0.43], "offset": [1.33, 1.2, 1.02]}
+{"label": "home", "tick": 93366, "view": "Gazebo", "focus": [0.0, 0.0, 0.44], "offset": [0.91, -0.93, 0.45]}

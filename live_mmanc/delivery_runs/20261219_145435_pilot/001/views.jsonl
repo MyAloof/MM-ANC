@@ -1,0 +1,11 @@
+{"label": "model", "tick": 1100, "view": "Gazebo", "focus": [0.0, 0.0, 0.45], "offset": [0.88, -0.84, 0.31]}
+{"label": "model_rviz", "tick": 1100, "view": "RViz", "focus": null, "offset": null}
+{"label": "scene", "tick": 1100, "view": "Gazebo", "focus": [0.0, 7.5, 0.0], "offset": [1.0, -9.5, 21.5]}
+{"label": "stations", "tick": 1100, "view": "Gazebo", "focus": [-2.25, 3.8, 0.2], "offset": [-1.15, -5.4, 8.7]}
+{"label": "grip_side", "tick": 18965, "view": "Gazebo", "focus": [0.7419548426685492, 2.856075852404789, 0.6218910107969786], "offset": [-0.58, -0.18, 0.11]}
+{"label": "grip_oblique", "tick": 18965, "view": "Gazebo", "focus": [0.7419548426685492, 2.856075852404789, 0.6218910107969786], "offset": [-0.38, 0.44, 0.25]}
+{"label": "grip_overhead", "tick": 18965, "view": "Gazebo", "focus": [0.7419548426685492, 2.856075852404789, 0.6218910107969786], "offset": [0.2, 0.27, 0.58]}
+{"label": "grip_rviz", "tick": 18965, "view": "RViz", "focus": null, "offset": null}
+{"label": "navigation_map", "tick": 28661, "view": "Gazebo", "focus": [-2.45, 4.8, 0.0], "offset": [1.5, -4.1, 10.4]}
+{"label": "navigation_rviz", "tick": 28661, "view": "RViz", "focus": null, "offset": null}
+{"label": "navigation_carry", "tick": 28661, "view": "Gazebo", "focus": [-1.424641, 3.471258, 0.35], "offset": [-1.06, -1.1, 0.7]}
